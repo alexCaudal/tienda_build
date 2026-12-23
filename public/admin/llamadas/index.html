@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>FinTienda · звонки</title>
+<style>
+  :root{--ink:#13241D;--muted:#56645E;--line:#D8E0DA;--accent:#0E6B4E;--bg:#F2F5F1;--warn:#FFF4CF;--err:#B3261E}
+  *{box-sizing:border-box}
+  body{margin:0;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+  main{max-width:760px;margin:0 auto;padding:24px 16px 60px}
+  h1{font-size:26px;line-height:1.15;margin:0 0 6px}
+  h2{font-size:19px;margin:0 0 8px}
+  p{margin:0 0 10px}
+  .muted{color:var(--muted);font-size:14.5px}
+  section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:14px}
+  label{display:block;font-weight:600;font-size:14.5px;margin-bottom:6px}
+  input[type=password],input[type=number],select{width:100%;min-height:46px;padding:0 12px;border:1.5px solid #BFCAC3;border-radius:10px;font:inherit}
+  input[type=file]{width:100%;font:inherit}
+  button{min-height:46px;padding:0 18px;border:0;border-radius:10px;background:var(--accent);color:#fff;font:600 16px/1 system-ui,sans-serif;cursor:pointer}
+  button.sec{background:#fff;color:var(--accent);border:1.5px solid var(--accent)}
+  button:disabled{background:#BFCAC3;cursor:not-allowed}
+  .row{display:grid;gap:10px;margin-top:10px}
+  @media (min-width:560px){.row{grid-template-columns:1fr 1fr}}
+  table{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:8px}
+  th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line)}
+  .msg{margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--warn);font-size:14.5px;white-space:pre-wrap}
+  .msg.err{background:#FBE9E7;color:var(--err)}
+  .msg:empty{display:none}
+  a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+  <p class="muted"><a href="/admin/">← Админка</a></p>
+  <h1>Звонки: очередь и итоги</h1>
+  <p class="muted">Список людей, которым пора звонить, и загрузка итогов от платформы звонков. Данные лежат в базе сайта; эта страница только скачивает и загружает файлы.</p>
+
+  <section>
+    <label for="token">Ключ колцентра (CC_TOKEN из настроек Netlify)</label>
+    <input id="token" type="password" autocomplete="off" placeholder="Вставьте ключ">
+    <p class="muted" style="margin-top:8px">Ключ нигде не сохраняется: после закрытия вкладки его нужно ввести снова.</p>
+    <div class="row"><button type="button" id="b-res">Показать сводку</button><button type="button" class="sec" id="b-salud">Проверить, всё ли подключено</button></div>
+    <div id="resumen"></div>
+    <div id="salud"></div>
+    <p class="msg" id="m-res"></p>
+  </section>
+
+  <section>
+    <h2>1. Скачать список для обзвона</h2>
+    <p class="muted">Файл CSV для загрузки в FlameReach. Кто попал в файл, помечается «передан» на 24 часа и второй раз в список не попадёт, пока не придёт итог или не выйдет срок. Один телефон попадает в список один раз, даже если у человека две заявки. Файл не открывайте в Excel перед загрузкой: Excel портит номера, которые начинаются с «+».</p>
+    <div class="row">
+      <div><label for="motivo">Кого выгружать</label>
+        <select id="motivo">
+          <option value="">Всех, кому пора звонить</option>
+          <option value="activar_tarjeta">Одобренных: помочь активировать карту</option>
+          <option value="terminar_solicitud">Не закончили заявку на сайте</option>
+          <option value="ayudar_a_avanzar">Заявка у компании, нет движения</option>
+          <option value="conocer_respuesta">Узнать ответ компании</option>
+          <option value="otras_opciones">Отказ + согласие на другие предложения</option>
+        </select></div>
+      <div><label for="limite">Сколько человек, максимум</label><input id="limite" type="number" min="1" max="1000" value="200"></div>
+    </div>
+    <div class="row"><button type="button" id="b-csv">Скачать CSV и пометить «передан»</button><button type="button" class="sec" id="b-ver">Только посмотреть, сколько</button></div>
+    <p class="msg" id="m-cola"></p>
+  </section>
+
+  <section>
+    <h2>2. Загрузить итоги звонков</h2>
+    <p class="muted">Файл итогов из FlameReach (CSV) как есть. Колонки распознаются по названиям: телефон или lead_id, итог, дата обещанного платежа, длительность, резюме разговора. Большой файл уходит частями. Загрузить тот же файл второй раз безопасно: повторы не считаются.</p>
+    <input id="file" type="file" accept=".csv,text/csv">
+    <div class="row"><button type="button" id="b-up" disabled>Загрузить итоги</button></div>
+    <p class="msg" id="m-up"></p>
+  </section>
+  <section>
+    <h2>3. Просьбы людей: не звонить, удалить данные</h2>
+    <p class="muted">«Больше не звонить»: телефон попадает в стоп-лист, все заявки с ним уходят из очереди, новые заявки с этого номера в очередь не попадут. «Удалить данные» (derechos ARCO): удаляет все заявки человека, поиск по ним и записи звонков; отменить нельзя. Стоп-лист при удалении сохраняется (в нём только отпечаток номера).</p>
+    <div class="row">
+      <div><label for="d-correo">Его e-mail</label><input id="d-correo" autocomplete="off" inputmode="email" style="width:100%;min-height:46px;padding:0 12px;border:1.5px solid #BFCAC3;border-radius:10px;font:inherit"></div>
+      <div><label for="d-tel">или телефон (10 цифр)</label><input id="d-tel" autocomplete="off" inputmode="numeric" style="width:100%;min-height:46px;padding:0 12px;border:1.5px solid #BFCAC3;border-radius:10px;font:inherit"></div>
+    </div>
+    <div class="row"><button type="button" class="sec" id="b-nl">Больше не звонить на этот телефон</button><button type="button" class="sec" id="b-del">Удалить данные</button></div>
+    <div class="row"><button type="button" id="b-del-ok" hidden>Да, удалить без возврата</button></div>
+    <p class="msg" id="m-del"></p>
+  </section>
+</main>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var NAMES = { pendiente: "ждут звонка", exportado: "переданы платформе", hecho: "готово", agotado: "не дозвонились, попытки закончились", humano: "нужен человек", no_llamar: "просили не звонить", sin_llamada: "звонок не нужен" };
+  var CHUNK = 200; // rows per request when sending the outcome file
+  function say(id, text, bad) { var el = $(id); el.textContent = text || ""; el.className = "msg" + (bad ? " err" : ""); }
+  // → { status, body } ; body is JSON when the server answers JSON, otherwise a Blob
+  function api(path, opts) {
+    var t = $("token").value.trim();
+    if (!t) return Promise.reject(new Error("Сначала вставьте ключ колцентра."));
+    opts = opts || {}; opts.headers = Object.assign({ authorization: "Bearer " + t }, opts.headers || {});
+    return fetch(path, opts).then(function (r) {
+      var isJson = (r.headers.get("content-type") || "").indexOf("json") >= 0;
+      return (isJson ? r.json().catch(function () { return {}; }) : r.blob()).then(function (body) {
+        if (r.status === 403) throw new Error("Ключ не подошёл.");
+        if (r.status === 503 && body && body.error === "no_configurado") throw new Error("На сайте не задан CC_TOKEN (Netlify → Project configuration → Environment variables). Добавьте его и опубликуйте сайт заново.");
+        if (r.status === 404) throw new Error("Адрес " + path + " не найден: функции сайта не опубликованы.");
+        if (!r.ok && !isJson) throw new Error("Ошибка " + r.status);
+        return { status: r.status, body: body };
+      });
+    }, function () { throw new Error("Нет связи с сайтом."); });
+  }
+  $("b-res").onclick = function () {
+    say("m-res", "");
+    api("/api/cc/cola?formato=resumen").then(function (x) {
+      var j = x.body; if (x.status !== 200) throw new Error(j.message || "Ошибка " + x.status + ". Нажмите «Проверить, всё ли подключено».");
+      var by = {}; j.por_estado.forEach(function (r) { by[r.estado] = (by[r.estado] || 0) + r.n; });
+      var rows = Object.keys(by).map(function (k) { return "<tr><td>" + (NAMES[k] || k) + "</td><td>" + by[k] + "</td></tr>"; }).join("");
+      $("resumen").innerHTML = "<table><tr><th>Пора звонить сейчас</th><th>" + j.listos_para_llamar + "</th></tr>" + rows
+        + "<tr><td>телефонов в стоп-листе</td><td>" + (j.no_llamar || 0) + "</td></tr></table>";
+    }).catch(function (e) { say("m-res", e.message, true); });
+  };
+  $("b-salud").onclick = function () {
+    say("m-res", ""); $("salud").innerHTML = "";
+    api("/api/salud").then(function (x) {
+      var j = x.body, a = j.ajustes || {}, b = j.base || {};
+      function row(name, ok, note) { return "<tr><td>" + name + "</td><td>" + (ok ? "да" : "нет") + (note ? " · " + note : "") + "</td></tr>"; }
+      $("salud").innerHTML = "<table>"
+        + row("База данных отвечает", b.ok, b.ok ? b.ms + " мс" : "см. инструкцию, раздел «База»")
+        + row("Таблицы в базе созданы", b.tablas, b.tablas ? "" : "миграция не применилась")
+        + row("Vexi API подключён", a.vexi_api, a.vexi_api ? "" : "пока заявки Vexi идут по трекинговой ссылке")
+        + row("Секрет постбэка Vexi", a.postback_vexi, "")
+        + row("Секрет постбэка Sync", a.postback_sync, "")
+        + row("Зеркало в Google Таблицу", a.hoja_google, a.hoja_google ? "" : "не обязательно")
+        + "<tr><td>Карточек на сайте</td><td>" + (j.tarjetas || 0) + "</td></tr>"
+        + "<tr><td>Версия текстов согласия</td><td>" + (j.consentimiento || "") + "</td></tr></table>";
+      if (!j.ok) say("m-res", "База не готова: " + (b.error || "таблиц нет") + ". Лиды сейчас не сохраняются.", true);
+    }).catch(function (e) { say("m-res", e.message, true); });
+  };
+  function cola(reservar) {
+    var q = "?formato=" + (reservar ? "csv" : "json") + "&limite=" + encodeURIComponent($("limite").value || 200) + ($("motivo").value ? "&motivo=" + $("motivo").value : "") + (reservar ? "" : "&reservar=0");
+    say("m-cola", "");
+    api("/api/cc/cola" + q).then(function (x) {
+      if (x.status !== 200) throw new Error((x.body && x.body.message) || "Ошибка " + x.status);
+      if (!reservar) return say("m-cola", "Пора звонить: " + x.body.total + " чел. Ничего не помечено.");
+      var a = document.createElement("a"); a.href = URL.createObjectURL(x.body); a.download = "fintienda-llamadas-" + new Date().toISOString().slice(0, 10) + ".csv";
+      document.body.appendChild(a); a.click(); a.remove();
+      say("m-cola", "Файл скачан. Эти люди помечены «переданы платформе» на 24 часа.");
+    }).catch(function (e) { say("m-cola", e.message, true); });
+  }
+  $("b-csv").onclick = function () { cola(true); };
+  $("b-ver").onclick = function () { cola(false); };
+
+  // The outcome file is cut into records here (a quoted cell may contain line breaks) and sent in parts.
+  function records(text) {
+    var out = [], cur = "", inQ = false;
+    text = text.replace(/^﻿/, "");
+    for (var i = 0; i < text.length; i++) {
+      var ch = text[i];
+      if (ch === '"') inQ = !inQ;
+      if (!inQ && (ch === "\n" || ch === "\r")) {
+        if (ch === "\r" && text[i + 1] === "\n") i++;
+        if (cur.trim() !== "") out.push(cur);
+        cur = "";
+      } else cur += ch;
+    }
+    if (cur.trim() !== "") out.push(cur);
+    return out;
+  }
+  $("file").onchange = function () { $("b-up").disabled = !$("file").files.length; };
+  $("b-up").onclick = function () {
+    var f = $("file").files[0]; if (!f) return;
+    $("b-up").disabled = true; say("m-up", "Читаю файл…");
+    f.text().then(function (text) {
+      var rec = records(text), headRow = rec.shift(), parts = [];
+      if (!headRow || !rec.length) throw new Error("В файле нет строк с итогами.");
+      for (var i = 0; i < rec.length; i += CHUNK) parts.push(headRow + "\n" + rec.slice(i, i + CHUNK).join("\n") + "\n");
+      var sum = { recibidos: 0, registrados: 0, duplicados: 0, sin_lead: 0, por_resultado: {}, errores: 0 }, k = 0;
+      function next() {
+        if (k >= parts.length) return sum;
+        say("m-up", "Загружаю часть " + (k + 1) + " из " + parts.length + "…");
+        return api("/api/cc/resultado", { method: "POST", headers: { "content-type": "text/csv" }, body: parts[k] }).then(function (x) {
+          var j = x.body;
+          if (x.status !== 200) throw new Error((j && j.message) || "Ошибка " + x.status + " на части " + (k + 1) + ". Уже загруженное сохранено; файл можно загрузить ещё раз целиком.");
+          ["recibidos", "registrados", "duplicados", "sin_lead"].forEach(function (n) { sum[n] += j[n] || 0; });
+          sum.errores += (j.errores || []).length;
+          Object.keys(j.por_resultado || {}).forEach(function (n) { sum.por_resultado[n] = (sum.por_resultado[n] || 0) + j.por_resultado[n]; });
+          k++; return next();
+        });
+      }
+      return next();
+    }).then(function (j) {
+      var lines = ["Строк в файле: " + j.recibidos, "Записано: " + j.registrados, "Уже были загружены раньше: " + j.duplicados, "Не нашли человека: " + j.sin_lead];
+      Object.keys(j.por_resultado).forEach(function (n) { lines.push("  " + n + ": " + j.por_resultado[n]); });
+      say("m-up", lines.join("\n"), j.registrados === 0 && j.duplicados === 0);
+    }).catch(function (e) { say("m-up", e.message, true); }).then(function () { $("b-up").disabled = !$("file").files.length; });
+  };
+
+  function person() { return { email: $("d-correo").value.trim(), telefono: $("d-tel").value.trim() }; }
+  $("b-nl").onclick = function () {
+    $("b-del-ok").hidden = true;
+    var tel = person().telefono.replace(/\D/g, "").slice(-10);
+    if (tel.length !== 10) return say("m-del", "Укажите телефон: 10 цифр.", true);
+    api("/api/cc/borrar", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ telefono: tel, accion: "no_llamar" }) })
+      .then(function (x) { if (x.status !== 200) throw new Error((x.body && x.body.message) || "Ошибка " + x.status); say("m-del", "Телефон в стоп-листе. Заявок снято с обзвона: " + x.body.leads + "."); })
+      .catch(function (e) { say("m-del", e.message, true); });
+  };
+  $("b-del").onclick = function () {
+    if (!person().email && !person().telefono) return say("m-del", "Укажите e-mail или телефон.", true);
+    say("m-del", "Будут удалены все заявки этого человека. Подтвердите."); $("b-del-ok").hidden = false;
+  };
+  $("b-del-ok").onclick = function () {
+    $("b-del-ok").hidden = true;
+    api("/api/cc/borrar", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(person()) })
+      .then(function (x) { var j = x.body; if (x.status !== 200) throw new Error((j && j.message) || "Ошибка " + x.status); say("m-del", j.borrados ? "Удалено заявок: " + j.borrados : "Заявок этого человека не найдено.", !j.borrados); })
+      .catch(function (e) { say("m-del", e.message, true); });
+  };
+})();
+</script>
+</body>
+</html>

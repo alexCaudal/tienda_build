@@ -1,0 +1,19 @@
+{
+  "name": "fintienda-site-dev",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node run-tests.mjs && node test-sheets.mjs",
+    "test:browser": "node browser-e2e.mjs && node admin-e2e.mjs"
+  },
+  "devDependencies": {
+    "ajv": "^8",
+    "ajv-formats": "^3",
+    "js-yaml": "^4",
+    "pg": "^8",
+    "@netlify/database-dev": "^1",
+    "playwright": "^1",
+    "decap-cms": "3.19.0",
+    "decap-server": "3.12.0"
+  }
+}

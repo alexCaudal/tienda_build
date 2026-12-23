@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Админка FinTienda</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<!-- Вход: через GitHub (по умолчанию) или по e-mail через Netlify Identity: переменная CMS_ACCESO в Netlify.
+     Сборка (seo/build_site.py, admin_access) сама вписывает сюда виджет Identity, если выбран вход по e-mail.
+     Тексты и карточки: config.yml рядом. -->
+<!--acceso--><!--/acceso-->
+<style>
+  /* Decap рассчитан на экран от 800px: на телефоне форма и верхняя панель уезжали вправо.
+     Селекторы по именам компонентов Decap 3.19.0 — при обновлении версии проверить на телефоне. */
+  @media (max-width: 799px) {
+    [class*="-EditorContainer"] { min-width: 0 !important; width: 100% !important; }
+    [class*="-ToolbarContainer"] { min-width: 0 !important; width: 100% !important; overflow-x: auto; overflow-y: hidden; }
+    [class*="-ToolbarContainer"] > * { flex-shrink: 0; }
+    [class*="-AppHeaderSiteLink"] { display: none !important; }
+    [class*="-ToolbarSectionBackLink"] { padding: 0 8px !important; }
+    [class*="-BackArrow"] { margin-right: 6px !important; }
+    [class*="-BackCollection"] { display: none !important; }
+    [class*="-BackStatus"] { font-size: 10px !important; }
+    [class*="-ControlPaneContainer"] { padding-left: 12px !important; padding-right: 12px !important; }
+  }
+</style>
+</head>
+<body>
+<!-- Decap CMS. Версия закреплена, чтобы админка не менялась сама; обновление — README, раздел «Админка». -->
+<script src="https://cdn.jsdelivr.net/npm/decap-cms@3.19.0/dist/decap-cms.js" integrity="sha384-MAdObDadoqoePDQvPhzv1agDE3KloGTIeks4xnidQUtcLLejonvqG0S6cAMuNa2D" crossorigin="anonymous"></script>
+<script>
+  // предпросмотр статей — шрифтами и цветами сайта
+  CMS.registerPreviewStyle("/assets/fintienda.css");
+  CMS.registerPreviewStyle("body{padding:24px 28px;max-width:46rem}h1,h2,h3{font-family:var(--display)}img{max-width:100%}", { raw: true });
+</script>
+<!-- что попало на сайт после последней сборки: /admin/estado/ (генерирует seo/build_site.py) -->
+<a class="ft-estado" href="/admin/estado/" target="_blank" rel="noopener">Статус сайта</a>
+<a class="ft-estado ft-llamadas" href="/admin/llamadas/" target="_blank" rel="noopener">Звонки</a>
+<style>
+  .ft-estado{position:fixed;left:12px;bottom:12px;z-index:300;padding:7px 12px;border-radius:16px;background:#fff;
+    color:#3a69c7;font:600 13px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;text-decoration:none;
+    box-shadow:0 1px 4px rgba(0,0,0,.18)}
+  .ft-llamadas{left:138px}
+  .ft-estado:focus-visible{outline:2px solid #3a69c7;outline-offset:2px}
+</style>
+</body>
+</html>

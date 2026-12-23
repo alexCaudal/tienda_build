@@ -1,0 +1,165 @@
+{
+  "slug": "hsbc-zero",
+  "marca": "HSBC",
+  "tipo": "tarjeta",
+  "publicar": true,
+  "indexar": true,
+  "orden": 60,
+  "pagina": "",
+  "etiqueta": "Sin anualidad con $300 de consumo al mes",
+  "logo": "/assets/logos/hsbc.webp",
+  "imagen": "",
+  "emisor_linea": "",
+  "producto": "Tarjeta de Crédito HSBC Zero",
+  "cta": "Solicitar en HSBC",
+  "cta_sub": "",
+  "sitio": "https://www.hsbc.com.mx/tarjetas-de-credito/productos/zero/",
+  "sitio_txt": "hsbc.com.mx",
+  "tracking_url": "",
+  "sync": [],
+  "empresa": {
+    "razon_social": "HSBC México, S.A., Institución de Banca Múltiple, Grupo Financiero HSBC",
+    "figura": "Banco (institución de banca múltiple), según su razón social",
+    "registro": "",
+    "domicilio": "",
+    "hermana": ""
+  },
+  "titulo": "Tarjeta HSBC Zero: CAT, anualidad y requisitos · FinTienda",
+  "descripcion": "Tarjeta de Crédito HSBC Zero (Visa): CAT promedio 95.6% sin IVA, anualidad $0 con $300 de consumo al mes, ingreso mínimo de $25,000 y 6 meses en Buró.",
+  "h1": "Tarjeta de Crédito HSBC Zero",
+  "lead": "La Tarjeta de Crédito HSBC Zero es una Visa que no cobra anualidad al titular si acumulas al menos $300 en cargos cada mes. Su CAT promedio es de 95.6% sin IVA. HSBC pide un ingreso mínimo mensual de $25,000 ($5,000 con Nómina HSBC) y al menos 6 meses en Buró de Crédito, según su sitio.",
+  "datos": [
+    {
+      "dt": "Anualidad",
+      "dd": "$0",
+      "small": "con $300 en cargos al mes"
+    },
+    {
+      "dt": "CAT promedio",
+      "dd": "95.6%",
+      "small": "sin IVA, informativo"
+    },
+    {
+      "dt": "Tasa de interés",
+      "dd": "48.33%",
+      "small": "promedio ponderada por saldo"
+    },
+    {
+      "dt": "Ingreso mínimo",
+      "dd": "$25,000",
+      "small": "$5,000 con Nómina HSBC"
+    }
+  ],
+  "costos": [
+    {
+      "dt": "Comisión anual del titular",
+      "dd": "$0",
+      "small": "si acumulas $300 en cargos en cada periodo"
+    },
+    {
+      "dt": "Disposición de efectivo",
+      "dd": "Sin comisión",
+      "small": "genera intereses desde el día siguiente"
+    },
+    {
+      "dt": "Reposición de la tarjeta",
+      "dd": "Sin comisión"
+    },
+    {
+      "dt": "Pago tardío",
+      "dd": "Penalización",
+      "small": "si no cubres el pago mínimo a tiempo; la página no publica el monto"
+    }
+  ],
+  "requisitos": [
+    "Ser persona física y tener entre 18 y 74 años 11 meses",
+    "Ingreso mínimo mensual de $25,000; $5,000 si tienes Nómina HSBC",
+    "Al menos 6 meses en Buró de Crédito y buen historial crediticio",
+    "Credencial de elector (extranjeros: FM2 y pasaporte) y comprobante de domicilio de máximo 2 meses",
+    "Comprobante de ingresos: tus 2 últimos recibos de nómina, una tarjeta de otro banco o un estado de cuenta de depósitos o de inversión"
+  ],
+  "bueno": [
+    "Sin anualidad para el titular si acumulas $300 en cargos al mes",
+    "Sin comisión por disponer de efectivo ni por reposición de la tarjeta",
+    "Hasta 5 tarjetas adicionales",
+    "Tarjeta digital con CVV dinámico y bloqueo desde la app"
+  ],
+  "considerar": [
+    "Pide un ingreso mínimo de $25,000 al mes ($5,000 con Nómina HSBC) y al menos 6 meses en Buró de Crédito",
+    "CAT promedio de 95.6% sin IVA: paga el total cada mes para no generar intereses",
+    "La anualidad se exenta solo si acumulas $300 en cargos en cada periodo",
+    "Disponer de efectivo genera intereses desde el día siguiente"
+  ],
+  "faq": [
+    {
+      "q": "¿La Tarjeta de Crédito HSBC Zero cobra anualidad?",
+      "a": "No, si acumulas al menos $300 en cargos en cada periodo mensual, entre fechas de corte. HSBC publica una comisión anual por administración del titular de $0.00 con esa condición."
+    },
+    {
+      "q": "¿Cuál es el CAT de la HSBC Zero?",
+      "a": "CAT promedio de 95.6% sin IVA, informativo, con una tasa de interés promedio ponderada por saldo de 48.33%. HSBC lo calculó el 9 de octubre de 2026 y lo publica como vigente al 9 de abril de 2027."
+    },
+    {
+      "q": "¿Puedo solicitar la HSBC Zero sin historial crediticio?",
+      "a": "No. Entre sus requisitos, HSBC pide tener al menos 6 meses en Buró de Crédito y mantener un buen historial, además de un ingreso mínimo mensual de $25,000 ($5,000 si tienes Nómina HSBC)."
+    },
+    {
+      "q": "¿Qué documentos pide HSBC?",
+      "a": "Credencial de elector (si eres extranjero, FM2 y pasaporte), comprobante de domicilio de no más de 2 meses y un comprobante de ingresos: tus 2 últimos recibos de nómina, una tarjeta de crédito de otra institución, un estado de cuenta de depósitos a la vista o una cuenta de inversión."
+    },
+    {
+      "q": "¿Quién emite la Tarjeta de Crédito HSBC Zero?",
+      "a": "HSBC México, S.A., Institución de Banca Múltiple, Grupo Financiero HSBC. La tarjeta es Visa y se solicita en línea o en sucursal."
+    }
+  ],
+  "leyenda": "CAT Promedio Tarjeta de Crédito HSBC Zero 95.6%, Sin IVA. Informativo. Vigencia al 09 de abril de 2027. Fecha de cálculo 09 de octubre de 2026. Tasa de interés promedio ponderada por saldo 48.33%. Comisión anual $0.00 M.N. Sin IVA. Producto de HSBC México, S.A., Institución de Banca Múltiple, Grupo Financiero HSBC.",
+  "leyenda_corta": "CAT PROMEDIO 95.6% Sin IVA. Informativo. Vigencia al 9 de abril de 2027.",
+  "notas": [],
+  "fuentes": [
+    {
+      "url": "https://www.hsbc.com.mx/tarjetas-de-credito/productos/zero/",
+      "txt": "hsbc.com.mx: beneficios, requisitos, documentos, comisiones y CAT",
+      "tipo": "directa",
+      "claves": [
+        "95.6%",
+        "48.33%",
+        "$25,000",
+        "$300",
+        "09 de abril de 2027",
+        "09 de octubre de 2026"
+      ],
+      "fecha": "2026-12-18",
+      "archivo": "https://web.archive.org/web/20261218070512/https://www.hsbc.com.mx/tarjetas-de-credito/productos/zero/"
+    },
+    {
+      "url": "https://www.hsbc.com.mx/tarjetas-de-credito/comparador-de-tarjetas-de-credito/zero/",
+      "txt": "hsbc.com.mx: comparador de tarjetas, CAT y vigencia",
+      "tipo": "directa",
+      "claves": [
+        "95.6%",
+        "48.33%",
+        "09 de abril de 2027",
+        "09 de octubre de 2026"
+      ],
+      "fecha": "2026-12-18",
+      "archivo": "https://web.archive.org/web/20261218070612/https://www.hsbc.com.mx/tarjetas-de-credito/comparador-de-tarjetas-de-credito/zero/"
+    }
+  ],
+  "schema": {
+    "tipo": "CreditCard",
+    "monto_min": null,
+    "monto_max": null,
+    "plazo_min_dias": null,
+    "plazo_max_dias": null,
+    "cat_min": 95.6,
+    "cat_max": null,
+    "categoria": "Tarjeta de crédito"
+  },
+  "revisado": "2026-12-10",
+  "pendiente": "Falta el logo (se muestra el monograma). La página de HSBC no publica el monto de la penalización por pago tardío.",
+  "para_quien": [
+    "sin_anualidad"
+  ],
+  "alternativa": "",
+  "cambios": []
+}

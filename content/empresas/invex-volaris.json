@@ -1,0 +1,263 @@
+{
+ "slug": "invex-volaris",
+ "marca": "Volaris INVEX",
+ "tipo": "tarjeta",
+ "publicar": true,
+ "indexar": true,
+ "orden": 68,
+ "pagina": "",
+ "etiqueta": "Tres versiones; la INVEX 0 no cobra anualidad",
+ "logo": "",
+ "imagen": "",
+ "emisor_linea": "",
+ "producto": "Tarjeta de crédito Volaris INVEX",
+ "cta": "Solicitar en INVEX",
+ "cta_sub": "",
+ "sitio": "https://www.invextarjetas.com.mx/",
+ "sitio_txt": "invextarjetas.com.mx",
+ "tracking_url": "",
+ "sync": [],
+ "empresa": {
+  "razon_social": "Banco INVEX, S.A., Institución de Banca Múltiple, INVEX Grupo Financiero",
+  "figura": "Banco (institución de banca múltiple)",
+  "registro": "Según su sitio, las tarjetas las emite Banco INVEX, S.A., Institución de Banca Múltiple, INVEX Grupo Financiero, en alianza con Volaris. El sitio remite al Buró de Entidades Financieras de la CONDUSEF para consultar el desempeño del banco.",
+  "domicilio": "Blvd. Manuel Ávila Camacho 40, piso 9, Lomas de Chapultepec Primera Sección, Miguel Hidalgo, Ciudad de México",
+  "hermana": ""
+ },
+ "titulo": "Volaris INVEX: CAT, anualidad y comisiones de las 3 tarjetas",
+ "descripcion": "Volaris INVEX: la INVEX 0 no cobra anualidad (sí $202 si un mes no compras $500); CAT promedio 31.3% sin IVA. INVEX y 2.0 cobran $3,221 y $4,791 al año.",
+ "h1": "Tarjetas de crédito Volaris INVEX",
+ "lead": "Volaris INVEX son tres tarjetas de crédito Mastercard de Banco INVEX en alianza con la aerolínea Volaris: INVEX 0, INVEX e INVEX 2.0. Según sus folletos informativos, la INVEX 0 no cobra anualidad, pero sí una penalización por inactividad de $202 más IVA cada mes en que no hagas una compra mínima de $500; su CAT promedio es de 31.3% sin IVA. La Volaris INVEX cobra $3,221 de anualidad desde el segundo año (CAT promedio 40.8%) y la 2.0, $4,791 (CAT promedio 42.8%). Las tres acumulan Puntos altitude y dan equipaje sin costo al pagar tus vuelos de Volaris con la tarjeta.",
+ "datos": [
+  {
+   "dt": "Anualidad INVEX 0",
+   "dd": "$0",
+   "small": "$202 más IVA el mes en que no compres $500"
+  },
+  {
+   "dt": "CAT promedio",
+   "dd": "31.3% a 42.8%",
+   "small": "sin IVA, según la versión"
+  },
+  {
+   "dt": "Tasa de interés",
+   "dd": "27.9% a 29.1%",
+   "small": "fija anual, promedio ponderada"
+  },
+  {
+   "dt": "Red",
+   "dd": "Mastercard",
+   "small": "tres versiones"
+  }
+ ],
+ "costos": [
+  {
+   "dt": "Volaris INVEX 0: CAT promedio",
+   "dd": "31.3%",
+   "small": "sin IVA; tasa promedio ponderada 27.9%"
+  },
+  {
+   "dt": "Volaris INVEX 0: anualidad",
+   "dd": "$0",
+   "small": "penalización por inactividad de $202 más IVA el mes en que no hagas una compra mínima de $500; tarjeta adicional, $100"
+  },
+  {
+   "dt": "Volaris INVEX: CAT promedio",
+   "dd": "40.8%",
+   "small": "sin IVA; tasa promedio ponderada 27.9%"
+  },
+  {
+   "dt": "Volaris INVEX: anualidad",
+   "dd": "$3,221",
+   "small": "más IVA, desde el segundo año para clientes nuevos; adicional $1,610"
+  },
+  {
+   "dt": "Volaris INVEX 2.0: CAT promedio",
+   "dd": "42.8%",
+   "small": "sin IVA; tasa promedio ponderada 29.1%"
+  },
+  {
+   "dt": "Volaris INVEX 2.0: anualidad",
+   "dd": "$4,791",
+   "small": "más IVA, desde el segundo año para clientes nuevos; adicional $2,396"
+  },
+  {
+   "dt": "Pago tardío",
+   "dd": "$650",
+   "small": "más IVA, por evento; gastos de cobranza $895"
+  },
+  {
+   "dt": "Disposición de efectivo",
+   "dd": "10%",
+   "small": "del monto, en cajeros de otros bancos o del extranjero, más IVA"
+  },
+  {
+   "dt": "Reposición de tarjeta",
+   "dd": "$180",
+   "small": "más IVA, por robo, extravío o desgaste"
+  },
+  {
+   "dt": "Aclaración improcedente",
+   "dd": "$300",
+   "small": "más IVA, por evento"
+  }
+ ],
+ "requisitos": [
+  "Tener 18 años o más",
+  "Identificación oficial vigente",
+  "Comprobante de domicilio",
+  "Sujeto a aprobación de crédito de INVEX"
+ ],
+ "bueno": [
+  "Volaris INVEX 0: no cobra anualidad",
+  "Equipaje de mano y documentado de hasta 25 kg sin costo al pagar tus vuelos de Volaris con la tarjeta (en la INVEX 0, dos veces al año). Aplican condiciones, según el folleto",
+  "Puntos altitude por cada $20: 15 en Volaris y 5 en otros comercios con la INVEX 0; 17 y 7 con la Volaris INVEX",
+  "3 y 6 meses sin intereses en Volaris; 6 meses en compras en el extranjero desde $1,200, que difieres en la app INVEX Now (según el folleto de la INVEX 0)",
+  "Volaris INVEX 2.0: 6 visitas sin costo al año a salas Lounge Key, para titular y acompañantes; desde la séptima, 32 USD más IVA"
+ ],
+ "considerar": [
+  "Volaris INVEX 0: el mes en que no hagas una compra mínima de $500 pagas $202 más IVA de penalización por inactividad",
+  "Volaris INVEX y 2.0: para clientes nuevos, la anualidad se cobra desde el segundo año: $3,221 y $4,791 más IVA",
+  "Los folletos no publican un ingreso mínimo: INVEX evalúa cada solicitud",
+  "Pago tardío de $650 y gastos de cobranza de $895, más IVA, por evento",
+  "El beneficio de bienvenida exige gastar $35,000, $45,000 o $55,000, según la versión, en los primeros tres meses, según los folletos"
+ ],
+ "faq": [
+  {
+   "q": "¿La tarjeta Volaris INVEX 0 cobra anualidad?",
+   "a": "No cobra anualidad. Sí cobra una penalización por inactividad de $202 más IVA cada mes en que no hagas una compra mínima de $500, según su folleto y la tabla de comisiones de INVEX."
+  },
+  {
+   "q": "¿Cuánto cuesta la anualidad de la Volaris INVEX y la 2.0?",
+   "a": "Para clientes nuevos se cobra desde el segundo año: $3,221 la Volaris INVEX y $4,791 la Volaris INVEX 2.0, más IVA, según sus folletos informativos."
+  },
+  {
+   "q": "¿Cuál es el CAT de las tarjetas Volaris INVEX?",
+   "a": "CAT promedio sin IVA: 31.3% la INVEX 0, 40.8% la Volaris INVEX y 42.8% la 2.0. Es informativo, se calculó en agosto de 2026 y los folletos lo dan como vigente al 31 de enero de 2027."
+  },
+  {
+   "q": "¿Qué piden para tramitar una tarjeta Volaris INVEX?",
+   "a": "Tener 18 años o más, identificación oficial vigente y comprobante de domicilio. Los folletos no publican un ingreso mínimo; INVEX revisa tu solicitud y decide."
+  },
+  {
+   "q": "¿Quién emite las tarjetas Volaris INVEX?",
+   "a": "Banco INVEX, S.A., Institución de Banca Múltiple, INVEX Grupo Financiero, en alianza con Volaris. Son tarjetas Mastercard."
+  },
+  {
+   "q": "¿Cuál Volaris INVEX conviene?",
+   "a": "Depende de cuánto vueles con Volaris. La INVEX 0 no cobra anualidad, pero da equipaje sin costo solo dos veces al año y cobra $202 más IVA el mes en que no compres $500. La Volaris INVEX da más puntos y equipaje sin costo en los vuelos que pagues con la tarjeta, y la 2.0 suma salas VIP, a cambio de una anualidad de $3,221 o $4,791 más IVA desde el segundo año."
+  }
+ ],
+ "leyenda": "CAT promedio informativo sin IVA: Volaris INVEX 0, 31.3%; Volaris INVEX, 40.8%; Volaris INVEX 2.0, 42.8%. Fecha de cálculo: agosto de 2026; vigencia al 31 de enero de 2027. Tasa de interés fija anual promedio ponderada por saldo: 27.9%, 27.9% y 29.1%. Comisiones sin IVA. Sujeto a aprobación de crédito. Tarjetas emitidas por Banco INVEX, S.A., Institución de Banca Múltiple, INVEX Grupo Financiero.",
+ "leyenda_corta": "CAT PROMEDIO 31.3% a 42.8% sin IVA, según la versión. Informativo. Calculado en agosto de 2026.",
+ "notas": [],
+ "fuentes": [
+  {
+   "url": "https://www.invextarjetas.com.mx/invex/Documentos/CONDUSEF/FolletoVolaris0.pdf",
+   "txt": "INVEX: folleto informativo de Volaris INVEX 0 (CAT, tasa, inactividad, beneficios y requisitos)",
+   "tipo": "directa",
+   "fecha": "2026-12-17",
+   "claves": [
+    "31.3",
+    "27.9"
+   ],
+   "archivo": "https://web.archive.org/web/20261218025045/https://www.invextarjetas.com.mx/invex/Documentos/CONDUSEF/FolletoVolaris0.pdf",
+   "manual": true
+  },
+  {
+   "url": "https://www.invextarjetas.com.mx/invex/Documentos/CONDUSEF/FolletoVolaris.pdf",
+   "txt": "INVEX: folleto informativo de Volaris INVEX (CAT, tasa y anualidad)",
+   "tipo": "directa",
+   "fecha": "2026-12-17",
+   "claves": [
+    "40.8",
+    "3,221"
+   ],
+   "archivo": "https://web.archive.org/web/20261218025121/https://www.invextarjetas.com.mx/invex/Documentos/CONDUSEF/FolletoVolaris.pdf",
+   "manual": true
+  },
+  {
+   "url": "https://www.invextarjetas.com.mx/invex/Documentos/CONDUSEF/FolletoVolaris2.pdf",
+   "txt": "INVEX: folleto informativo de Volaris INVEX 2.0 (CAT, tasa, anualidad y salas VIP)",
+   "tipo": "directa",
+   "fecha": "2026-12-17",
+   "claves": [
+    "42.8",
+    "4,791"
+   ],
+   "archivo": "https://web.archive.org/web/20261218025203/https://www.invextarjetas.com.mx/invex/Documentos/CONDUSEF/FolletoVolaris2.pdf",
+   "manual": true
+  },
+  {
+   "url": "https://www.invextarjetas.com.mx/invex/Documentos/CONDUSEF/Cuotas.pdf",
+   "txt": "INVEX: tabla de cuotas y comisiones de sus tarjetas de crédito",
+   "tipo": "directa",
+   "fecha": "2026-12-17",
+   "claves": [
+    "Volaris",
+    "650"
+   ],
+   "archivo": "https://web.archive.org/web/20261218025242/https://www.invextarjetas.com.mx/invex/Documentos/CONDUSEF/Cuotas.pdf",
+   "manual": true
+  },
+  {
+   "url": "https://www.invextarjetas.com.mx/index#/tarjetas/volaris0",
+   "txt": "INVEX: página de Volaris INVEX 0 (equipaje dos veces al año, puntos por cada $20, meses sin intereses)",
+   "tipo": "directa",
+   "fecha": "2026-12-17",
+   "claves": [
+    "15 Puntos altitude",
+    "dos veces al año"
+   ],
+   "manual": true
+  },
+  {
+   "url": "https://www.invextarjetas.com.mx/index#/tarjetas/volaris",
+   "txt": "INVEX: página de Volaris INVEX (equipaje, puntos por cada $20)",
+   "tipo": "directa",
+   "fecha": "2026-12-17",
+   "claves": [
+    "17 Puntos altitude"
+   ],
+   "manual": true
+  },
+  {
+   "url": "https://www.invextarjetas.com.mx/index#/tarjetas/volaris2",
+   "txt": "INVEX: página de Volaris INVEX 2.0 (salas VIP)",
+   "tipo": "directa",
+   "fecha": "2026-12-17",
+   "claves": [
+    "6 anuales"
+   ],
+   "manual": true
+  },
+  {
+   "url": "https://www.invextarjetas.com.mx/",
+   "txt": "invextarjetas.com.mx: razón social y domicilio del banco",
+   "tipo": "directa",
+   "fecha": "2026-12-17",
+   "claves": [
+    "INVEX"
+   ],
+   "manual": true,
+   "archivo": "https://web.archive.org/web/20261218025320/https://www.invextarjetas.com.mx/"
+  }
+ ],
+ "schema": {
+  "tipo": "CreditCard",
+  "monto_min": null,
+  "monto_max": null,
+  "plazo_min_dias": null,
+  "plazo_max_dias": null,
+  "cat_min": 31.3,
+  "cat_max": 42.8,
+  "categoria": "Tarjeta de crédito"
+ },
+ "revisado": "2026-12-17",
+ "pendiente": "Falta el logo. CAT vigente al 31.01.2027 — revisar el 1 de febrero. Архив: нет копий страниц версий (адреса с #, архив их не сохраняет) — проверять в браузере. Очки 2.0 за $20 не подтверждены на сайте INVEX — не публикуются. Ingreso mínimo: INVEX no lo publica en los folletos.",
+ "para_quien": [
+  "msi"
+ ],
+ "alternativa": "",
+ "cambios": []
+}

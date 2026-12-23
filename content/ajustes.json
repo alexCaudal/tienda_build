@@ -1,0 +1,13 @@
+{
+  "gtm_id": "GTM-MDC8MXWF",
+  "alternativa_tarjeta": "vexi",
+  "alternativa_prestamo": "",
+  "alternativa_cuenta": "",
+  "aviso_comision": true,
+  "aviso_comision_clientes": true,
+  "revisor": {
+    "nombre": "",
+    "credencial": "",
+    "url": ""
+  }
+}

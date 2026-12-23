@@ -1,0 +1,106 @@
+# FinTienda
+
+> FinTienda es un marketplace de productos financieros en México: tarjetas de crédito, préstamos en línea y cuentas digitales, con su CAT, comisiones, requisitos y quién los ofrece. No es un banco ni otorga créditos; cada empresa evalúa y aprueba sus solicitudes.
+
+Comparar en FinTienda es gratis. Catálogo actual — Tarjeta de crédito: Vexi (GRIBMA S.A.P.I. de C.V.); BanCoppel (BanCoppel, S.A., Institución de Banca Múltiple); Nu (Nubank, S.A., Institución de Banca Múltiple); Klar (Klar Technologies, S.A. de C.V., S.F.P.); Stori (Stori México, S.A. de C.V., S.F.P.); Ualá (Ualá, S.A., Institución de Banca Múltiple); BBVA (BBVA México, S.A., Institución de Banca Múltiple, Grupo Financiero BBVA México); HSBC (HSBC México, S.A., Institución de Banca Múltiple, Grupo Financiero HSBC); Plata Card (Banco Plata, S.A., Institución de Banca Múltiple); DiDi Card (Regigold, S.A. de C.V.); Mercado Pago (Mercado Lending, S.A. de C.V. (Mercado Crédito)); Volaris INVEX (Banco INVEX, S.A., Institución de Banca Múltiple, INVEX Grupo Financiero); Banregio (Banco Regional, S.A., Institución de Banca Múltiple, Banregio Grupo Financiero). Préstamo en línea: Abea (Aureo Lab, S.A. de C.V.); Alvos (ANVL S.A. de C.V.); Credmex (Impulsa tu Rendimiento, S.A.P.I. de C.V., SOFOM, E.N.R.); Finpay (ANVL S.A. de C.V.); Lanu (SOFI Digital MX, S.A. de C.V.); Prestomin (SOFI Digital MX, S.A. de C.V.). Cuenta digital: Mi Clip (Clip AI, S.A. de C.V., Institución de Fondos de Pago Electrónico); Santander (Banco Santander México, S.A., Institución de Banca Múltiple, Grupo Financiero Santander México).
+
+- Legal entity: Consultores Punto Central, S.A.P.I. de C.V.
+- Area served: MX
+- Language: es-MX
+- Contact: privacidad@fintienda.mx
+
+## Inicio
+
+- [Tarjetas, préstamos y cuentas con los costos a la vista](https://fintienda.mx/): Catálogo de tarjetas de crédito, préstamos en línea y cuentas digitales con CAT, comisiones y requisitos a la vista.
+
+## Cómo trabajamos
+
+- [Cómo revisamos los datos de cada producto](https://fintienda.mx/metodologia/): Fuentes (sitios de cada empresa, CONDUSEF y PROFECO), qué revisamos de tarjetas, préstamos y cuentas, y la fecha de cada ficha.
+- [Acerca de FinTienda](https://fintienda.mx/acerca-de/): Quién opera FinTienda (Consultores Punto Central, S.A.P.I. de C.V., Ciudad de México), qué hace y qué no hace.
+- [Contacto](https://fintienda.mx/contacto/): Formulario para escribirle a FinTienda sobre tarjetas, préstamos, cuentas, solicitudes o datos personales.
+- [Cómo funciona FinTienda](https://fintienda.mx/como-funciona/): Cómo gana dinero FinTienda, qué influye en el orden de los productos, de dónde salen los datos y quién aprueba las solicitudes.
+
+## Herramientas
+
+- [¿Qué tarjeta de crédito me conviene?](https://fintienda.mx/tarjetas/cual-me-conviene/): Tres preguntas (historial, ingresos y qué te importa más) para ver qué tarjetas del catálogo encajan contigo, con su CAT y costos.
+
+## Catálogo
+
+- [Empresas en FinTienda](https://fintienda.mx/emisores/): Fichas de las empresas del catálogo: costos, requisitos, quién otorga cada producto y su registro.
+
+## Préstamos
+
+- [Abea: ¿es confiable? Costo, plazos y quién presta](https://fintienda.mx/emisores/abea/): ¿Abea es confiable? Es de Aureo Lab, S.A. de C.V., que según su sitio no es supervisada por autoridades financieras. Presta de $500 a $24,000 a 30–360 días.
+- [Alvos: ¿es confiable? CAT, plazos y quién presta](https://fintienda.mx/emisores/alvos/): ¿Alvos es confiable? Es de ANVL S.A. de C.V., con contrato en el RPCA de la PROFECO. Presta de $200 a $14,000 a 61–90 días; CAT promedio 414.7% sin IVA.
+- [Credmex: ¿es confiable? CAT, plazos y registro](https://fintienda.mx/emisores/credmex/): ¿Credmex es confiable? Es una SOFOM E.N.R. «En operación» en el SIPRES de la CONDUSEF (17 dic 2026). Presta de $300 a $50,000; CAT promedio 875.3% sin IVA.
+- [Finpay: ¿es confiable? CAT, plazos y quién presta](https://fintienda.mx/emisores/finpay/): ¿Finpay es confiable? Es de ANVL S.A. de C.V., con un contrato inscrito en el RPCA de la PROFECO. Presta de $200 a $14,000; CAT promedio 414.7% sin IVA.
+- [Lanu: ¿es confiable? Montos, plazo y quién presta](https://fintienda.mx/emisores/lanu/): ¿Lanu es confiable? Es de SOFI Digital MX, S.A. de C.V.; en diciembre de 2026 no la hallamos en el SIPRES ni en el RPCA. Presta de $500 a $35,000.
+- [Prestomin: ¿es confiable y legal? Requisitos y costos](https://fintienda.mx/emisores/prestomin/): ¿Prestomin es confiable y legal? Qué publica su sitio y qué hallamos en SIPRES y RPCA el 17 de diciembre de 2026. Requisitos, pagos y penalización por atraso.
+- [Marcas de préstamos cuyos registros públicos consultó FinTienda](https://fintienda.mx/prestamos/confiables/): Cómo verificar en el SIPRES de la CONDUSEF y en el RPCA de la PROFECO a la empresa que te ofrece un préstamo en línea, y qué mostraron esos registros sobre las marcas que consultamos.
+- [Préstamos en línea: compara monto, plazo y CAT](https://fintienda.mx/prestamos/): Préstamos en línea del catálogo de FinTienda: monto, plazo, CAT y requisitos que publica cada empresa, con fuente y fecha, y cómo verificar a quien presta.
+
+## Cuentas
+
+- [Mi Clip: costos, requisitos y quién guarda tu dinero](https://fintienda.mx/emisores/mi-clip/): Mi Clip es la billetera digital de Clip: pagas, envías dinero y pagas servicios sin comisiones según su sitio. Requisitos y quién administra tus fondos.
+- [Débito LikeU Santander: costos, cashback y requisitos](https://fintienda.mx/emisores/santander-likeu/): Cuenta digital de Santander que abres desde el celular: $0 de manejo de cuenta, cashback de 1% a 3% y depósitos de hasta unos $25,000 al mes.
+
+## Tarjetas
+
+- [Tarjeta Vexi American Express®: costos y requisitos](https://fintienda.mx/emisores/vexi/): Tarjeta Vexi American Express®: $0 de anualidad de por vida, comisión de apertura de hasta $490 y CAT promedio 95.50%. Solicítala sin historial crediticio.
+- [Tarjeta de Crédito BanCoppel: CAT, anualidad y requisitos](https://fintienda.mx/emisores/bancoppel/): Tarjeta de Crédito BanCoppel Visa sin anualidad: CAT promedio 96.9% sin IVA, tasa de 70.4% y requisitos para solicitarla en línea o en sucursal.
+- [Tarjeta de Crédito Nu: CAT, anualidad y requisitos](https://fintienda.mx/emisores/nu/): Tarjeta de Crédito Nu Mastercard sin anualidad: CAT promedio ponderado 150.1% sin IVA, tasa fija de 94.6% y requisitos (identificación y selfie).
+- [Tarjeta de Crédito Klar: CAT, comisiones y requisitos](https://fintienda.mx/emisores/klar/): Tarjeta de Crédito Klar Mastercard sin anualidad ni apertura: CAT promedio 187.0% sin IVA, tasa fija de 123.10% y línea de hasta $100,000.
+- [Tarjeta de Crédito Stori Green: CAT y comisiones](https://fintienda.mx/emisores/stori/): Stori Green: tarjeta de crédito sin anualidad que puedes solicitar sin historial crediticio. CAT promedio 192.2% sin IVA y comisión de apertura de $500.
+- [Tarjeta de Crédito Ualá: CAT y comisiones](https://fintienda.mx/emisores/uala/): Tarjeta de Crédito Ualá con comisión anual de $0: CAT promedio 172.1% sin IVA y tasa anual de 103.47%. También tiene versión garantizada.
+- [Mi Primera Tarjeta BBVA: CAT, comisiones y requisitos](https://fintienda.mx/emisores/bbva-mi-primera-tarjeta/): Mi Primera Tarjeta BBVA: comisión por administración de $0, CAT promedio 78.5% sin IVA e ingreso mínimo de $6,000. Requisitos y costos.
+- [Tarjeta HSBC Zero: CAT, anualidad y requisitos](https://fintienda.mx/emisores/hsbc-zero/): Tarjeta de Crédito HSBC Zero (Visa): CAT promedio 95.6% sin IVA, anualidad $0 con $300 de consumo al mes, ingreso mínimo de $25,000 y 6 meses en Buró.
+- [Plata Card (Banco Plata): CAT, anualidad y requisitos](https://fintienda.mx/emisores/plata/): Plata Card de Banco Plata: CAT promedio ponderado 169.3% sin IVA, anualidad de $199 más IVA (gratis los primeros 3 meses) y cashback por categorías.
+- [DiDi Card: CAT, anualidad, cashback y requisitos](https://fintienda.mx/emisores/didi-card/): DiDi Card: tarjeta de crédito Mastercard sin anualidad. CAT promedio 133.9% sin IVA, tasa fija de 86.83% y cashback de 2% a 6%. Sujeta a análisis crediticio.
+- [Tarjeta de Crédito Mercado Pago: CAT, costos y requisitos](https://fintienda.mx/emisores/mercado-pago/): Tarjeta de Crédito Mercado Pago (Visa): sin anualidad, CAT promedio 144.9% sin IVA con tasa variable y hasta 24 MSI en productos seleccionados de Mercado Libre.
+- [Volaris INVEX: CAT, anualidad y comisiones de las 3 tarjetas](https://fintienda.mx/emisores/invex-volaris/): Volaris INVEX: la INVEX 0 no cobra anualidad (sí $202 si un mes no compras $500); CAT promedio 31.3% sin IVA. INVEX y 2.0 cobran $3,221 y $4,791 al año.
+- [Tarjeta de crédito Banregio: 5 versiones, CAT y anualidad $0](https://fintienda.mx/emisores/banregio/): Tarjetas de crédito Banregio: Clásica, MÁS, Win, Platinum y Acceso Gold, sin anualidad. CAT promedio de 24.0% a 70.9% sin IVA; ingreso mínimo desde $10,000.
+- [Tarjetas de crédito sin anualidad](https://fintienda.mx/tarjetas/sin-anualidad/): Tarjetas de crédito sin anualidad del catálogo de FinTienda, ordenadas por CAT promedio: costos, condiciones y qué considerar, según cada emisor.
+- [Tarjetas de crédito: compara CAT y anualidad](https://fintienda.mx/tarjetas/): Tarjetas de crédito del catálogo de FinTienda con su CAT promedio, su anualidad y su comisión por apertura, según lo que publica cada emisor, con fuente y fecha.
+
+## Blog
+
+- [Blog de FinTienda: tarjetas, préstamos y cuentas](https://fintienda.mx/blog/): Artículos de FinTienda para elegir tarjeta de crédito, préstamo o cuenta: cómo leer el CAT, qué comisiones revisar y cómo saber si una empresa es legal.
+- [¿Cómo saber si una app de préstamos es legal en México?](https://fintienda.mx/blog/app-de-prestamos-legal-mexico/): Revisa en 10 minutos si quien te presta está en el SIPRES de la CONDUSEF y si su contrato aparece en el RECA o en el RPCA de la PROFECO.
+- [¿Qué es el CAT de publicidad y qué cambia en 2027?](https://fintienda.mx/blog/cat-de-publicidad-2027/): Desde el 16 de noviembre de 2027 los anuncios de crédito mostrarán un solo «CAT de publicidad», con un decimal, «Sin IVA» y la vigencia de la oferta.
+- [¿Vale la pena una tarjeta con comisión por apertura?](https://fintienda.mx/blog/comision-por-apertura-tarjeta/): Si vas a dejar saldo, una comisión por apertura puede costar menos que una tasa más alta. Si pagas el total cada mes, conviene una tarjeta sin comisiones.
+- [¿Qué tarjeta de crédito puedo sacar sin historial?](https://fintienda.mx/blog/tarjeta-de-credito-sin-historial/): Vexi y Stori publican que no piden historial crediticio; ambas cobran una comisión de apertura. Bancos como HSBC piden al menos 6 meses en Buró.
+- [¿La tarjeta Vexi es confiable? Costos y requisitos](https://fintienda.mx/blog/vexi-es-confiable/): Vexi es la marca de GRIBMA S.A.P.I. de C.V., inscrita en el padrón de la CNBV según su sitio. No cobra anualidad; sí una apertura de hasta $490.
+- [¿Crezu es confiable? Qué es y cuánto cuesta](https://fintienda.mx/blog/crezu-es-confiable/): Crezu no presta dinero: es un comparador que te conecta con prestamistas. Es una marca de Fininity OÜ y no cobra al usuario. Qué revisar antes de aceptar.
+- [Finmercado: ¿es confiable? Cómo funciona el comparador](https://fintienda.mx/blog/finmercado-es-confiable/): Finmercado compara préstamos y tarjetas; no otorga créditos. Su propietario es SIA JEFF y no cobra al usuario. Qué publica y qué revisar antes de aceptar.
+- [Solcredito: ¿es confiable este buscador de préstamos?](https://fintienda.mx/blog/solcredito-es-confiable/): Solcredito es un buscador de préstamos, no un prestamista. Su sitio nombra a Fiizy OÜ, de Estonia, y dice que es gratis. Qué revisar antes de aceptar.
+- [¿MexDin es confiable? Registro, CAT y requisitos](https://fintienda.mx/blog/mexdin-es-confiable/): MexDin es de Elaworld, SOFOM E.N.R., «En operación» en el SIPRES al 20 de diciembre de 2026. Su sitio publica un CAT promedio de 500% sin IVA.
+- [¿Baubap es confiable? SOFOM en el SIPRES, CAT de 1355.2% y Buró](https://fintienda.mx/blog/baubap-es-confiable/): Baubap, S.A.P.I. de C.V., SOFOM, E.N.R. aparecía «En operación» en el SIPRES al 21 de diciembre de 2026. Su sitio publica un CAT informativo de 1355.2% sin IVA.
+- [¿Yo Te Presto es confiable? IFC en el SIPRES y CAT de 26.3%](https://fintienda.mx/blog/yo-te-presto-es-confiable/): Yo Te Presto (Comunidad de Préstamos, IFC) aparecía «En operación» en el SIPRES el 22 de diciembre de 2026. Su sitio publica un CAT promedio de 26.3% sin IVA.
+
+## Services
+
+- **Comparación y solicitud de tarjetas de crédito**: Muestra la anualidad, las comisiones y el CAT de cada tarjeta y ayuda a iniciar la solicitud con la empresa que la emite. Gratis para el usuario.
+- **Comparación de préstamos en línea**: Muestra el monto, el plazo, el CAT, las comisiones y quién presta en cada préstamo, y lleva al sitio de la empresa para solicitarlo. Gratis para el usuario.
+- **Comparación de cuentas digitales**: Muestra comisiones, requisitos y quién guarda el dinero en cada cuenta, y lleva al sitio de la empresa para abrirla. Gratis para el usuario.
+
+## FAQ
+
+### ¿Qué es FinTienda?
+
+Un marketplace de productos financieros: te mostramos tarjetas de crédito, préstamos en línea y cuentas digitales con sus costos claros y quién los ofrece, y te ayudamos a solicitarlos. No somos un banco y no otorgamos créditos.
+
+### ¿Cuánto cuesta usar FinTienda?
+
+Nada. Comparar y solicitar aquí es gratis.
+
+### ¿FinTienda aprueba mi solicitud?
+
+No. Cada empresa evalúa tu solicitud y decide. En FinTienda dejas tu nombre, celular y correo (para la Tarjeta Vexi, también tu CURP) y terminas la solicitud en el sitio de la empresa.
+
+### ¿Me van a llamar?
+
+Solo si dejaste tus datos en una solicitud en FinTienda, para ayudarte con ella, por ejemplo si se quedó a medias. Si la empresa no te aprueba, te llamamos con otras opciones únicamente si nos diste permiso. Puedes pedirnos que dejemos de llamarte cuando quieras.
+
+### ¿Qué hacen con mis datos?
+
+Los que dejas en FinTienda los usamos para darte seguimiento y, si marcas la casilla, para mostrarte otras opciones. Solo los compartimos con una empresa cuando tu solicitud lo necesita, como en la Tarjeta Vexi; con otra empresa, únicamente si tú nos lo pides. Cuando terminas tu solicitud en el sitio de una empresa, los datos que ahí escribes los recibe esa empresa directamente. Los detalles están en el Aviso de Privacidad.

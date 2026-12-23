@@ -1,0 +1,467 @@
+# Админка FinTienda (Decap CMS). Что где лежит и как подключить — README.md, раздел «Админка».
+# Сохранили запись → коммит в GitHub → Netlify сам пересобирает сайт (seo/build_site.py) за 1–2 минуты.
+# Вход в админку. Этот блок сборка переписывает сама (seo/build_site.py, admin_access): репозиторий берётся
+# из Netlify, способ входа — из переменной CMS_ACCESO (github по умолчанию, identity — вход по e-mail).
+backend:
+  name: github
+  repo: OWNER/REPO
+  branch: main
+  commit_messages:
+    create: "Админка: новая запись {{collection}} «{{slug}}»"
+    update: "Админка: {{collection}} «{{slug}}»"
+    delete: "Админка: удалена запись {{collection}} «{{slug}}»"
+    uploadMedia: "Админка: загружен файл {{path}}"
+    deleteMedia: "Админка: удалён файл {{path}}"
+
+# Локальная проверка без интернета: npx decap-server в корне проекта и открыть /admin/ на localhost.
+local_backend: true
+
+locale: ru
+site_url: https://fintienda.mx
+display_url: https://fintienda.mx
+logo_url: /assets/fintienda-logo.png
+media_folder: public/uploads
+public_folder: /uploads
+slug:
+  encoding: ascii
+  clean_accents: true
+
+collections:
+  - name: empresas
+    label: Компании и продукты
+    label_singular: компанию
+    description: >-
+      Карточки каталога: кредитные карты, займы, счета. Включили «Показывать на сайте» и сохранили —
+      карточка появится на главной и получит свою страницу /emisores/<адрес>/. Данные — только с сайта компании
+      или из реестров; чего нет, оставляйте пустым.
+    folder: content/empresas
+    extension: json
+    format: json
+    create: true
+    delete: true
+    slug: "{{fields.slug}}"
+    identifier_field: marca
+    summary: "{{marca}} — {{tipo}}{{publicar | ternary('', ' (скрыта)')}}"
+    preview_path: "emisores/{{slug}}/"
+    editor:
+      preview: false
+    sortable_fields: [orden, marca, revisado]
+    view_filters:
+      - {label: "Займы", field: tipo, pattern: prestamo}
+      - {label: "Карты", field: tipo, pattern: tarjeta}
+      - {label: "Счета", field: tipo, pattern: cuenta}
+      - {label: "На сайте", field: publicar, pattern: true}
+      - {label: "Скрытые", field: publicar, pattern: false}
+    fields:
+      - {label: "Бренд", name: marca, widget: string, hint: "Как пишет сама компания: Credmex, Mi Clip"}
+      - label: "Адрес страницы"
+        name: slug
+        widget: string
+        pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', "Только латиница, цифры и дефисы, например mi-clip"]
+        hint: "Страница: /emisores/<адрес>/, ссылка на оффер: /go/<адрес>/. После публикации не меняйте — сломаются ссылки."
+      - label: "Тип продукта"
+        name: tipo
+        widget: select
+        options:
+          - {label: "Кредитная карта", value: tarjeta}
+          - {label: "Займ", value: prestamo}
+          - {label: "Счёт или кошелёк", value: cuenta}
+      - {label: "Показывать на сайте", name: publicar, widget: boolean, default: false, hint: "Выключите — карточка и её страница исчезнут при следующей сборке."}
+      - {label: "Пускать в Google", name: indexar, widget: boolean, default: true, hint: "Выключите, пока данные не проверены: страница будет с noindex и не попадёт в sitemap."}
+      - {label: "Порядок в каталоге", name: orden, widget: number, value_type: int, default: 100, hint: "Меньше — выше внутри своего раздела."}
+      - {label: "Дата проверки данных", name: revisado, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false, required: false, hint: "Показывается на сайте рядом с данными. Обновляйте, когда сверили цифры."}
+      - {label: "Трекинг-ссылка Sync", name: tracking_url, widget: string, required: false, pattern: ['^(https://.+)?$', "Ссылка должна начинаться с https://"], hint: "Пусто — человек уходит на сайт компании, и клик не оплачивается. На сайте не видна: кнопки ведут на /go/<адрес>/, после формы в Sync уходит sub1 = номер лида."}
+      - label: "Форма перед переходом"
+        name: pedir_datos
+        widget: select
+        default: "si"
+        required: false
+        options:
+          - {label: "Да: человек оставляет имя, телефон и почту, лид попадает в таблицу", value: "si"}
+          - {label: "Нет: кнопка сразу ведёт на сайт компании", value: "no"}
+          - {label: "A/B-тест: форму видит половина посетителей", value: "ab"}
+        hint: "A/B: в отчёте Sync сравните sub2 = form и sub2 = directo — увидите, сколько конверсий стоит форма. Для компаний с интеграцией по API (Vexi) форма нужна всегда."
+      - label: "Офферы в Sync (внутреннее, на сайт не выводится)"
+        name: sync
+        widget: list
+        required: false
+        collapsed: true
+        summary: "#{{fields.oferta}} {{fields.modelo}} {{fields.pago}}"
+        fields:
+          - {label: "ID оффера", name: oferta, widget: number, value_type: int, required: false}
+          - {label: "Модель", name: modelo, widget: select, options: [CPA, CPL, CPS, CPI, CPQL], required: false}
+          - {label: "Выплата", name: pago, widget: string, required: false, hint: "Например 48 MXN"}
+      - {label: "Своя страница (обычно пусто)", name: pagina, widget: string, required: false, hint: "Адрес страницы, сделанной вручную вне админки. Тогда страницу продукта сборка не делает, а кнопка ведёт туда. Сейчас таких нет: все страницы, включая Vexi, собираются из карточек."}
+      - {label: "Сайт компании", name: sitio, widget: string, pattern: ['^https://', "Начинается с https://"]}
+      - {label: "Сайт, как подписать", name: sitio_txt, widget: string, hint: "Например credmex.mx"}
+      - {label: "Логотип", name: logo, widget: image, required: false, hint: "Квадратная иконка бренда, как значок приложения: от 128×128, PNG или WebP. Без логотипа покажем первую букву бренда."}
+      - {label: "Картинка продукта", name: imagen, widget: image, required: false, hint: "Для карт — изображение карты. Для займов обычно не нужна."}
+      - {label: "Картинка для соцсетей", name: imagen_og, widget: image, required: false, hint: "1200×630. Пусто — общая картинка FinTienda."}
+      - {label: "Название продукта", name: producto, widget: string, required: false, hint: "Préstamo personal Credmex, Tarjeta Vexi American Express®"}
+      - {label: "Ярлык", name: etiqueta, widget: string, required: false, hint: "Короткий факт из данных: «Plazos de 3 a 12 meses». Без «лучший»."}
+      - {label: "Строка под названием (для карт)", name: emisor_linea, widget: string, required: false, hint: "Например «Emisor registrado ante la CNBV». Пусто — покажем razón social."}
+      - {label: "Текст кнопки", name: cta, widget: string, default: "Solicitar", hint: "Solicitar en Credmex, Abrir Mi Clip"}
+      - {label: "Подпись под кнопкой", name: cta_sub, widget: string, required: false, hint: "Пусто — подставим стандартную: «Empiezas aquí y terminas en el sitio de …»."}
+      - label: "Тексты формы (необязательно)"
+        name: formulario
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+          - {label: "Заголовок формы", name: titulo, widget: string, required: false, hint: "Пусто — «Solicita en <бренд>»."}
+          - {label: "Подзаголовок", name: sub, widget: string, required: false}
+          - {label: "Строка под кнопкой шага 2", name: nota, widget: string, required: false, hint: "Только для компаний с интеграцией по API."}
+      - label: "Заголовки под баннеры"
+        name: variantes
+        widget: list
+        required: false
+        collapsed: true
+        summary: "?ang={{fields.clave}} — {{fields.h1}}"
+        hint: "Страница покажет этот заголовок, если человек пришёл по ссылке с ?ang=<ключ> или с utm_content вида xx_<ключ>_… Так баннер и страница говорят одно и то же."
+        fields:
+          - {label: "Ключ", name: clave, widget: string, pattern: ['^[a-z0-9]{1,12}$', "Латиница и цифры, до 12 знаков"]}
+          - {label: "Заголовок (H1)", name: h1, widget: string}
+          - {label: "Подзаголовок", name: lead, widget: text, required: false}
+      - label: "Компания"
+        name: empresa
+        widget: object
+        fields:
+          - {label: "Razón social", name: razon_social, widget: string}
+          - {label: "Тип компании", name: figura, widget: string, required: false, hint: "Banco, SOFOM E.N.R., IFPE, sociedad anónima…"}
+          - {label: "Регистр (CONDUSEF / PROFECO)", name: registro, widget: string, required: false, hint: "Что нашли и где. Не нашли — так и пишите."}
+          - {label: "Адрес", name: domicilio, widget: string, required: false}
+          - {label: "Та же компания, что и…", name: hermana, widget: relation, collection: empresas, value_field: slug, search_fields: [marca], display_fields: [marca], required: false}
+      - {label: "SEO: заголовок вкладки (title)", name: titulo, widget: string, required: false, hint: "До 65 символов, в конце « · FinTienda». Нужен, если нет своей страницы."}
+      - {label: "SEO: описание (description)", name: descripcion, widget: text, required: false, hint: "До 160 символов: главные цифры и кто выдаёт."}
+      - {label: "Заголовок страницы (H1)", name: h1, widget: string, required: false}
+      - {label: "Первый абзац", name: lead, widget: text, required: false, hint: "Прямой ответ: сколько, на какой срок, CAT, кто выдаёт. Его цитируют Google и ChatGPT."}
+      - label: "Главные цифры"
+        name: datos
+        widget: list
+        summary: "{{fields.dt}}: {{fields.dd}}"
+        hint: "На странице — 4 плитки, на главной — первые 3. Сноска: ^1."
+        fields:
+          - {label: "Подпись", name: dt, widget: string}
+          - {label: "Значение", name: dd, widget: string}
+          - {label: "Пояснение", name: small, widget: string, required: false}
+      - label: "Сколько стоит"
+        name: costos
+        widget: list
+        required: false
+        summary: "{{fields.dt}}: {{fields.dd}}"
+        fields:
+          - {label: "Подпись", name: dt, widget: string}
+          - {label: "Значение", name: dd, widget: string}
+          - {label: "Пояснение", name: small, widget: string, required: false}
+      - {label: "Требования", name: requisitos, widget: list, required: false, field: {label: "Требование", name: item, widget: string}, hint: "Первые 3 — в зелёном блоке у кнопки."}
+      - {label: "Плюсы", name: bueno, widget: list, required: false, field: {label: "Плюс", name: item, widget: string}}
+      - {label: "Что учесть", name: considerar, widget: list, required: false, field: {label: "Минус", name: item, widget: string}}
+      - label: "Вопросы и ответы"
+        name: faq
+        widget: list
+        required: false
+        summary: "{{fields.q}}"
+        fields:
+          - {label: "Вопрос", name: q, widget: string}
+          - {label: "Ответ", name: a, widget: text}
+      - {label: "Юридический текст (CAT и условия)", name: leyenda, widget: text, required: false, hint: "Как публикует компания: CAT, дата расчёта, ставки."}
+      - {label: "Короткий юр. текст", name: leyenda_corta, widget: text, required: false, hint: "Под кнопкой на главной и в плашке на телефоне."}
+      - {label: "Сноски и юр. абзацы", name: notas, widget: list, required: false, field: {label: "Абзац", name: item, widget: text}, hint: "^1 — номер сноски, [текст](https://…) — ссылка."}
+      - label: "Источники"
+        name: fuentes
+        widget: list
+        required: false
+        summary: "{{fields.txt}}"
+        fields:
+          - {label: "Ссылка", name: url, widget: string, pattern: ['^https?://', "Полная ссылка"]}
+          - {label: "Что оттуда взяли", name: txt, widget: string}
+          - {label: "Тип", name: tipo, widget: select, required: false, options: [{label: "Прямая ссылка на документ или страницу", value: directa}, {label: "Реестр с формой поиска (нужны запрос и скриншот)", value: buscador}]}
+          - {label: "Что вводить в поиск (для реестра)", name: consulta, widget: string, required: false, hint: "Пример: escribe «Alvos» en «Buscar Instituciones»."}
+          - {label: "Дата проверки", name: fecha, widget: string, required: false, hint: "ГГГГ-ММ-ДД"}
+          - {label: "Архивная копия (web.archive.org)", name: archivo, widget: string, required: false}
+          - {label: "Дата архивной копии", name: archivo_fecha, widget: string, required: false, hint: "ГГГГ-ММ-ДД"}
+          - {label: "Ключи для сверки (цифры и названия со страницы)", name: claves, widget: list, required: false}
+          - {label: "Сайт не отвечает роботу — проверять в браузере", name: manual, widget: boolean, required: false}
+          - label: "Скриншоты проверки"
+            name: capturas
+            widget: list
+            required: false
+            summary: "{{fields.txt}}"
+            fields:
+              - {label: "Файл", name: src, widget: string, hint: "/assets/evidencia/<компания>/<файл>.png"}
+              - {label: "Подпись", name: txt, widget: string}
+      - label: "CAT для подборок (если самый низкий CAT — у карты с гарантией)"
+        name: lista
+        widget: object
+        collapsed: true
+        required: false
+        fields:
+          - {label: "CAT для сортировки, %", name: cat, widget: number, value_type: float, required: false, hint: "Самый низкий CAT среди карт без гарантии. Пусто — берётся «CAT от» ниже."}
+          - {label: "Текст в ячейке", name: cat_txt, widget: string, required: false, hint: "Например: 34.6% a 70.9%"}
+          - {label: "Мелкая строка под ним", name: cat_small, widget: text, required: false}
+          - {label: "Пояснение в вопросе «у какой карты CAT ниже»", name: nota, widget: text, required: false}
+      - label: "Для поисковиков (schema.org)"
+        name: schema
+        widget: object
+        collapsed: true
+        required: false
+        fields:
+          - {label: "Тип", name: tipo, widget: select, required: false, options: [LoanOrCredit, CreditCard, FinancialProduct]}
+          - {label: "Сумма от, MXN", name: monto_min, widget: number, value_type: float, required: false}
+          - {label: "Сумма до, MXN", name: monto_max, widget: number, value_type: float, required: false}
+          - {label: "Срок от, дней", name: plazo_min_dias, widget: number, value_type: int, required: false}
+          - {label: "Срок до, дней", name: plazo_max_dias, widget: number, value_type: int, required: false}
+          - {label: "CAT от, %", name: cat_min, widget: number, value_type: float, required: false}
+          - {label: "CAT до, %", name: cat_max, widget: number, value_type: float, required: false}
+          - {label: "Категория", name: categoria, widget: string, required: false}
+      - label: "Вести посетителей на клиента"
+        name: alternativa
+        widget: string
+        required: false
+        pattern: ['^([a-z0-9]+(-[a-z0-9]+)*)?$', "Адрес карточки (латиница, цифры, дефисы), no или пусто"]
+        hint: >-
+          Только для компаний, с которыми мы не работаем (нет ссылки Sync и нет API). Пусто — как задано в
+          «Настройках сайта» для этого типа продукта. Адрес карточки клиента (например vexi) — вести на неё.
+          no — не вести. На такой странице форма и кнопки относятся к продукту клиента и он прямо назван;
+          данные компании и ссылка на её официальный сайт остаются.
+      - label: "Довод для страниц других брендов"
+        name: gancho
+        widget: object
+        collapsed: true
+        required: false
+        hint: "Для карточки клиента: что показывать о нём на страницах других брендов. Только факты, которые есть в этой карточке."
+        fields:
+          - {label: "Общий", name: general, widget: text, required: false}
+          - {label: "Если у человека нет кредитной истории", name: sin_historial, widget: text, required: false}
+          - {label: "Если история есть", name: con_historial, widget: text, required: false}
+      - label: "Кому подходит (для подбора карты)"
+        name: para_quien
+        widget: select
+        multiple: true
+        required: false
+        options:
+          - {label: "Не требует кредитной истории", value: sin_historial}
+          - {label: "Без подтверждения дохода", value: sin_comprobante}
+          - {label: "Без годовой комиссии", value: sin_anualidad}
+          - {label: "Кэшбэк", value: cashback}
+          - {label: "Рассрочка без процентов", value: msi}
+        hint: "Отмечайте только то, что прямо написано на сайте компании. По этим отметкам работает страница «¿Qué tarjeta me conviene?»."
+      - label: "История изменений данных"
+        name: cambios
+        widget: list
+        required: false
+        collapsed: true
+        summary: "{{fields.fecha}} · {{fields.texto}}"
+        hint: "Что и когда изменилось у компании (CAT, комиссия, требования). Показывается на странице под источниками."
+        fields:
+          - {label: "Дата", name: fecha, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false}
+          - {label: "Что изменилось", name: texto, widget: string, hint: "El CAT promedio pasó de 95.6% a 97.1%."}
+      - label: "Отзывы клиентов"
+        name: opiniones
+        widget: list
+        required: false
+        collapsed: true
+        summary: "{{fields.autor}}"
+        hint: "Только настоящие отзывы с указанием источника (сайт компании, App Store, Google Play)."
+        fields:
+          - {label: "Текст", name: texto, widget: text}
+          - {label: "Автор и где опубликован", name: autor, widget: string, hint: "Victor C., Apple App Store"}
+          # no default here: a default inside a list makes the admin add a half-empty item to every new card
+          - {label: "Звёзды", name: estrellas, widget: number, value_type: int, min: 1, max: 5, required: false, hint: "Пусто — 5."}
+      - {label: "Источник отзывов", name: opiniones_fuente, widget: string, required: false, hint: "Opiniones publicadas por Vexi en vexi.mx."}
+      - {label: "Заметка (внутренняя)", name: pendiente, widget: text, required: false}
+
+  - name: articulos
+    label: Блог
+    label_singular: статью
+    description: >-
+      Статьи в разделе /blog/. Первый абзац — прямой ответ на заголовок; подзаголовки — вопросами; каждая цифра —
+      со ссылкой на первоисточник; 2+ ссылки на страницы сайта; в конце «## Preguntas frecuentes» и вопросы «### ¿…?».
+      Сборка оценивает статью: ниже 70 — публикуется с noindex, с заглушками [FUENTE] — не публикуется.
+    folder: content/articulos
+    extension: md
+    format: frontmatter
+    create: true
+    delete: true
+    slug: "{{fields.slug}}"
+    identifier_field: title
+    summary: "{{title}}{{draft | ternary(' (черновик)', '')}}"
+    preview_path: "blog/{{slug}}/"
+    sortable_fields: [date, title]
+    view_filters:
+      - {label: "Черновики", field: draft, pattern: true}
+      - {label: "Опубликованные", field: draft, pattern: false}
+    fields:
+      - {label: "Заголовок", name: title, widget: string, hint: "Вопрос клиента, 30–65 символов: ¿Qué es el CAT y cómo se calcula?"}
+      - {label: "Заголовок на странице (H1)", name: h1, widget: string, required: false, hint: "Необязательно. Если пусто — на странице показывается «Заголовок». Делайте его отличным от «Заголовка»: аудит ругается, когда H1 и title совпадают."}
+      - {label: "Описание", name: description, widget: text, hint: "70–160 символов: короткий ответ."}
+      - label: "Адрес"
+        name: slug
+        widget: string
+        pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', "Только латиница, цифры и дефисы"]
+        hint: "Статья будет /blog/<адрес>/"
+      - {label: "Автор", name: author, widget: string, default: "Equipo editorial FinTienda", hint: "«Equipo editorial FinTienda» (по умолчанию) или реальный человек, если он согласен подписываться."}
+      - {label: "Профиль автора", name: author_url, widget: string, required: false, hint: "LinkedIn или страница автора"}
+      - {label: "Дата публикации", name: date, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false, default: "{{now}}"}
+      - {label: "Обновлено", name: updated, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false, required: false}
+      - {label: "Ключевые слова", name: keywords, widget: string, required: false}
+      - label: "Тема (ссылки на каталог)"
+        name: tema
+        widget: select
+        required: false
+        options:
+          - {label: "Займы", value: prestamos}
+          - {label: "Кредитные карты", value: tarjetas}
+        hint: "В конце статьи появится блок «En el catálogo de FinTienda»: ссылка на раздел каталога по теме, на его подборки и до 3 карточек компаний, с которыми работаем (со строкой «Publicidad»). Ссылки, которые уже есть в тексте, не повторяются. Пусто — блока нет."
+      - {label: "Картинка для соцсетей", name: image, widget: image, required: false}
+      - {label: "Черновик", name: draft, widget: boolean, default: true, hint: "Пока включено, статья не публикуется."}
+      - label: "Текст"
+        name: body
+        widget: markdown
+        modes: [raw, rich_text]
+        hint: >-
+          Markdown: ## подзаголовок, **жирный**, [текст](/emisores/credmex/) — ссылка, | таблица |. Без H1 (он из поля
+          «Заголовок»). Разделы — H2 вопросами, сравнения — таблицей, шаги — списком. Переключатель «Форматированный текст» — визуальный
+          режим. Нет данных — пишите [FUENTE]: сборка не опубликует статью, пока заглушка в тексте. Оценку статьи и что
+          исправить показывает «Статус сайта» (кнопка внизу слева) после сборки.
+
+  - name: paginas
+    label: Служебные страницы
+    label_singular: страницу
+    description: >-
+      Тексты «Aviso de Privacidad», «Acerca de» и «Cómo funciona FinTienda». Разделы — «## Заголовок», списки — «- пункт», рамка с цитатой — «> текст».
+      В Aviso строки [[rastreo]] и [[publicidad]] — тексты про cookies, рекламу и измерение: сборка подставляет их сама по настройке GTM, удалять эти строки нельзя.
+    folder: content/paginas
+    extension: md
+    format: frontmatter
+    create: false
+    delete: false
+    identifier_field: title
+    summary: "{{title}}"
+    editor:
+      preview: false
+    fields:
+      - {label: "Заголовок страницы", name: title, widget: string}
+      - {label: "Подзаголовок", name: lead, widget: text, required: false, hint: "Для «Acerca de» и «Cómo funciona»."}
+      - {label: "Описание для поисковиков", name: description, widget: text, required: false}
+      - {label: "Дата обновления", name: actualizado, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false, required: false, hint: "Показывается в Aviso de Privacidad."}
+      - {label: "Черновик для юриста", name: borrador, widget: boolean, default: false, required: false, hint: "Включено — вверху страницы плашка «BORRADOR». Выключите после проверки юристом."}
+      - {label: "Текст", name: body, widget: markdown, modes: [raw, rich_text]}
+
+  - name: sitio
+    label: Главная и настройки
+    editor:
+      preview: false
+    files:
+      - name: ajustes
+        label: Настройки сайта
+        file: content/ajustes.json
+        fields:
+          - label: "Google Tag Manager: ID контейнера"
+            name: gtm_id
+            widget: string
+            required: false
+            pattern: ['^(GTM-[A-Z0-9]{4,12})?$', "Вид GTM-XXXXXXX, или пусто"]
+            hint: >-
+              Пусто — на сайте нет счётчиков и пикселей. С ID сайт на всех страницах подключает контейнер GTM
+              (в нём настраиваются GA4, Meta, TikTok, Google Ads), показывает уведомление о cookies с кнопкой
+              «No medir mi visita» и меняет пункт 7 в Aviso de Privacidad. События уже отправляются в dataLayer:
+              offer_click, form_step1, form_step2, form_error, redirect_offer, ab_arm.
+          - label: "Чужие бренды: на какую карту клиента вести (кредитные карты)"
+            name: alternativa_tarjeta
+            widget: string
+            required: false
+            hint: "Адрес карточки клиента, например vexi. Пусто — страницы чужих карт никуда не ведут. В самой карточке можно задать своё."
+          - {label: "Чужие бренды: займы", name: alternativa_prestamo, widget: string, required: false, hint: "Адрес карточки клиента-займа или пусто."}
+          - {label: "Чужие бренды: счета", name: alternativa_cuenta, widget: string, required: false, hint: "Адрес карточки клиента или пусто."}
+          - label: "Строка о комиссии на страницах клиентов"
+            name: aviso_comision_clientes
+            widget: boolean
+            default: true
+            required: false
+            hint: "«Publicidad: FinTienda puede recibir una comisión de … si solicitas o contratas con ella desde este sitio» под формой на странице компании, с которой работаем."
+          - label: "Строка о комиссии на страницах чужих брендов"
+            name: aviso_comision
+            widget: boolean
+            default: false
+            required: false
+            hint: "«Publicidad: FinTienda puede recibir una comisión de … por tu solicitud» рядом с формой, со ссылкой на «Cómo funciona FinTienda»."
+          - label: "Рецензент (эксперт, который проверяет тексты)"
+            name: revisor
+            widget: object
+            collapsed: true
+            required: false
+            hint: "Только реальный человек, который действительно читает страницы. Пока имя пустое, строка «Revisado por» нигде не показывается."
+            fields:
+              - {label: "Имя и фамилия", name: nombre, widget: string, required: false}
+              - {label: "Квалификация", name: credencial, widget: string, required: false, hint: "asesor financiero certificado (AMIB) / contador público"}
+              - {label: "Профиль (LinkedIn)", name: url, widget: string, required: false}
+      - name: portada
+        label: Главная
+        file: content/portada.json
+        fields:
+          - {label: "SEO: заголовок вкладки", name: seo_titulo, widget: string}
+          - {label: "SEO: описание", name: seo_descripcion, widget: text}
+          - {label: "Главный заголовок", name: h1, widget: string}
+          - {label: "Подзаголовок", name: lead, widget: text}
+          - {label: "Мелкая строка под ним", name: nota, widget: string, required: false}
+          - {label: "Картинка справа", name: hero_imagen, widget: image, required: false}
+          - {label: "Ярлык на картинке", name: hero_etiqueta, widget: string, required: false}
+          - {label: "Ярлык, вторая строка", name: hero_etiqueta_small, widget: string, required: false}
+          - {label: "Над кнопками разделов", name: buscar_titulo, widget: string, default: "¿Qué buscas?"}
+          - {label: "Раздел карт: заголовок", name: tarjetas_titulo, widget: string}
+          - {label: "Раздел карт: пояснение", name: tarjetas_nota, widget: text, required: false}
+          - {label: "Раздел займов: заголовок", name: prestamos_titulo, widget: string}
+          - {label: "Раздел займов: пояснение", name: prestamos_nota, widget: text, required: false, hint: "Если меняете порядок карточек, поправьте и фразу про порядок."}
+          - {label: "Раздел счетов: заголовок", name: cuentas_titulo, widget: string}
+          - {label: "Раздел счетов: пояснение", name: cuentas_nota, widget: text, required: false}
+          - {label: "«Pronto en FinTienda»", name: pronto, widget: list, required: false, field: {label: "Что скоро", name: item, widget: string}}
+          - label: "Вопросы и ответы"
+            name: faq
+            widget: list
+            summary: "{{fields.q}}"
+            hint: "[текст](/privacidad/) — ссылка."
+            fields:
+              - {label: "Вопрос", name: q, widget: string}
+              - {label: "Ответ", name: a, widget: text}
+      - name: selecciones
+        label: Подборки (списки по отметке)
+        file: content/selecciones.json
+        fields:
+          - label: "Подборки"
+            name: listas
+            widget: list
+            summary: "{{fields.slug}} — {{fields.h1}}"
+            hint: "Страница вида /tarjetas/<адрес>/. В список попадают карты с выбранной отметкой «Кому подходит»; меньше 3 карт — страница закрыта от поиска. Цифры берутся из карточек."
+            fields:
+              - {label: "Адрес (латиница, цифры, дефис)", name: slug, widget: string, pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', "Только строчная латиница, цифры и дефис"]}
+              - label: "Отметка «Кому подходит»"
+                name: tag
+                widget: select
+                options:
+                  - {label: "Sin anualidad", value: sin_anualidad}
+                  - {label: "No pide historial crediticio", value: sin_historial}
+                  - {label: "Sin comprobante de ingresos", value: sin_comprobante}
+                  - {label: "Con cashback", value: cashback}
+                  - {label: "Meses sin intereses", value: msi}
+              - {label: "Показывать на сайте", name: publicar, widget: boolean, default: false}
+              - {label: "Заголовок (H1)", name: h1, widget: string}
+              - {label: "SEO: заголовок вкладки (до 65 знаков)", name: titulo, widget: string}
+              - {label: "SEO: описание (до 160 знаков)", name: descripcion, widget: text}
+              - {label: "Продолжение фразы «tarjetas …»", name: que, widget: string, hint: "Например: que no cobran anualidad"}
+              - {label: "То же, если у части карт есть условие", name: que_cond, widget: string, required: false}
+              - {label: "Вопрос-подзаголовок", name: pregunta, widget: string}
+              - {label: "Вопрос для FAQ", name: pregunta_faq, widget: string, required: false}
+              - {label: "Фраза в конце первого абзаца", name: remate, widget: text, required: false}
+              - {label: "Как отбираем карты (критерий)", name: criterio, widget: text}
+              - {label: "Заголовок блока «что проверить»", name: revisar_titulo, widget: string, required: false}
+              - {label: "Что проверить (по абзацу)", name: revisar, widget: list, required: false, field: {label: "Абзац", name: texto, widget: text}}
+              - {label: "Добавить вопросы о стоимости в FAQ", name: faq_costos, widget: boolean, required: false, default: true}
+              - label: "Ссылки «читать также»"
+                name: relacionados
+                widget: list
+                required: false
+                summary: "{{fields.txt}}"
+                fields:
+                  - {label: "Адрес на сайте", name: href, widget: string, hint: "Например /blog/cat-de-publicidad-2027/"}
+                  - {label: "Текст ссылки", name: txt, widget: string}

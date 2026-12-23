@@ -1,0 +1,139 @@
+{
+  "site_url": "https://fintienda.mx",
+  "name": "FinTienda",
+  "legal_name": "Consultores Punto Central, S.A.P.I. de C.V.",
+  "language": "es-MX",
+  "alternate_languages": {},
+  "title": "FinTienda · Tarjetas, préstamos y cuentas con los costos a la vista",
+  "description": "Compara tarjetas de crédito, préstamos en línea y cuentas digitales con su CAT, comisiones y requisitos a la vista. FinTienda es gratis para ti.",
+  "summary": "FinTienda es un marketplace de productos financieros en México: tarjetas de crédito, préstamos en línea y cuentas digitales, con su CAT, comisiones, requisitos y quién los ofrece. No es un banco ni otorga créditos; cada empresa evalúa y aprueba sus solicitudes.",
+  "details": "Comparar y solicitar en FinTienda es gratis. El catálogo de tarjetas, préstamos y cuentas se arma en cada compilación desde content/empresas (admin /admin/).",
+  "logo": "https://fintienda.mx/assets/fintienda-logo.png",
+  "og_image": "https://fintienda.mx/assets/og-fintienda.png",
+  "twitter": "",
+  "same_as": [],
+  "email": "privacidad@fintienda.mx",
+  "phone": "",
+  "address": {
+    "streetAddress": "Av. Ciudad Universitaria 286, piso 1, col. Jardines del Pedregal",
+    "addressLocality": "Álvaro Obregón",
+    "addressRegion": "Ciudad de México",
+    "postalCode": "01900",
+    "addressCountry": "MX"
+  },
+  "area_served": [
+    "MX"
+  ],
+  "org_type": "Organization",
+  "blog_path": "/blog/",
+  "robots_policy": "open",
+  "disallow": [
+    "/api/",
+    "/*?utm_",
+    "/go/",
+    "/admin/"
+  ],
+  "article_template": "https://fintienda.mx/metodologia/",
+  "pages": [
+    {
+      "url": "/",
+      "title": "Tarjetas, préstamos y cuentas con los costos a la vista",
+      "description": "Catálogo de tarjetas de crédito, préstamos en línea y cuentas digitales con CAT, comisiones y requisitos a la vista.",
+      "section": "Inicio",
+      "priority": 1.0,
+      "changefreq": "weekly"
+    },
+    {
+      "url": "/metodologia/",
+      "title": "Cómo revisamos los datos de cada producto",
+      "description": "Fuentes (sitios de cada empresa, CONDUSEF y PROFECO), qué revisamos de tarjetas, préstamos y cuentas, y la fecha de cada ficha.",
+      "section": "Cómo trabajamos",
+      "priority": 0.5,
+      "changefreq": "monthly"
+    },
+    {
+      "url": "/acerca-de/",
+      "title": "Acerca de FinTienda",
+      "description": "Quién opera FinTienda (Consultores Punto Central, S.A.P.I. de C.V., Ciudad de México), qué hace y qué no hace.",
+      "section": "Cómo trabajamos",
+      "priority": 0.4,
+      "changefreq": "yearly"
+    },
+    {
+      "url": "/contacto/",
+      "title": "Contacto",
+      "description": "Formulario para escribirle a FinTienda sobre tarjetas, préstamos, cuentas, solicitudes o datos personales.",
+      "section": "Cómo trabajamos",
+      "priority": 0.3,
+      "changefreq": "yearly"
+    },
+    {
+      "url": "/como-funciona/",
+      "title": "Cómo funciona FinTienda",
+      "section": "Cómo trabajamos",
+      "priority": 0.4,
+      "changefreq": "yearly",
+      "description": "Cómo gana dinero FinTienda, qué influye en el orden de los productos, de dónde salen los datos y quién aprueba las solicitudes."
+    },
+    {
+      "url": "/tarjetas/cual-me-conviene/",
+      "title": "¿Qué tarjeta de crédito me conviene?",
+      "section": "Herramientas",
+      "priority": 0.7,
+      "changefreq": "monthly",
+      "description": "Tres preguntas (historial, ingresos y qué te importa más) para ver qué tarjetas del catálogo encajan contigo, con su CAT y costos."
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es FinTienda?",
+      "a": "Un marketplace de productos financieros: te mostramos tarjetas de crédito, préstamos en línea y cuentas digitales con sus costos claros y quién los ofrece, y te ayudamos a solicitarlos. No somos un banco y no otorgamos créditos."
+    },
+    {
+      "q": "¿Cuánto cuesta usar FinTienda?",
+      "a": "Nada. Comparar y solicitar aquí es gratis."
+    },
+    {
+      "q": "¿FinTienda aprueba mi solicitud?",
+      "a": "No. Cada empresa evalúa tu solicitud y decide. En FinTienda dejas tu nombre, celular y correo (para la Tarjeta Vexi, también tu CURP) y terminas la solicitud en el sitio de la empresa."
+    },
+    {
+      "q": "¿Me van a llamar?",
+      "a": "Solo si dejaste tus datos en una solicitud en FinTienda, para ayudarte con ella, por ejemplo si se quedó a medias. Si la empresa no te aprueba, te llamamos con otras opciones únicamente si nos diste permiso. Puedes pedirnos que dejemos de llamarte cuando quieras."
+    },
+    {
+      "q": "¿Qué hacen con mis datos?",
+      "a": "Los que dejas en FinTienda los usamos para darte seguimiento y, si marcas la casilla, para mostrarte otras opciones. Solo los compartimos con una empresa cuando tu solicitud lo necesita, como en la Tarjeta Vexi; con otra empresa, únicamente si tú nos lo pides. Cuando terminas tu solicitud en el sitio de una empresa, los datos que ahí escribes los recibe esa empresa directamente. Los detalles están en el Aviso de Privacidad."
+    }
+  ],
+  "services": [
+    {
+      "name": "Comparación y solicitud de tarjetas de crédito",
+      "description": "Muestra la anualidad, las comisiones y el CAT de cada tarjeta y ayuda a iniciar la solicitud con la empresa que la emite. Gratis para el usuario."
+    },
+    {
+      "name": "Comparación de préstamos en línea",
+      "description": "Muestra el monto, el plazo, el CAT, las comisiones y quién presta en cada préstamo, y lleva al sitio de la empresa para solicitarlo. Gratis para el usuario."
+    },
+    {
+      "name": "Comparación de cuentas digitales",
+      "description": "Muestra comisiones, requisitos y quién guarda el dinero en cada cuenta, y lleva al sitio de la empresa para abrirla. Gratis para el usuario."
+    }
+  ],
+  "pseo": {
+    "min_score": 60,
+    "min_products_tipo": 3,
+    "comparisons": [],
+    "author": "Equipo editorial FinTienda",
+    "labels": {}
+  },
+  "_pendiente": "Falta (solo datos reales): phone, same_as (perfiles oficiales, cuando existan). email = privacidad@fintienda.mx (crear el buzón al comprar el dominio). Autor de fichas y guías: «Equipo editorial FinTienda» (decisión del 10.12.2026: sin nombre de persona). details y faq se sobrescriben al compilar con content/empresas y content/portada.json; las páginas de productos y el catálogo salen de content/ (admin /admin/); aquí solo van las páginas fijas.",
+  "blog_title": "Blog de FinTienda: tarjetas, préstamos y cuentas",
+  "article_ext": "/",
+  "article_markup": {
+    "faq": "faq",
+    "faq_answer": "answer"
+  },
+  "article_min_score": 70,
+  "blog_description": "Artículos de FinTienda para elegir tarjeta de crédito, préstamo o cuenta: cómo leer el CAT, qué comisiones revisar y cómo saber si una empresa es legal."
+}

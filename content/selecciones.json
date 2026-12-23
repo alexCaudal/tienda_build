@@ -1,0 +1,123 @@
+{
+  "listas": [
+    {
+      "slug": "sin-anualidad",
+      "tag": "sin_anualidad",
+      "publicar": true,
+      "h1": "Tarjetas de crédito sin anualidad",
+      "titulo": "Tarjetas de crédito sin anualidad: CAT y costos · FinTienda",
+      "descripcion": "Tarjetas de crédito sin anualidad del catálogo de FinTienda, ordenadas por CAT promedio: costos, condiciones y qué considerar, según cada emisor.",
+      "que": "que no cobran anualidad",
+      "pregunta": "¿Qué tarjetas de crédito no cobran anualidad?",
+      "remate": "No pagar anualidad no significa no pagar nada: revisa el CAT, la comisión por apertura y las condiciones de cada una.",
+      "criterio": "Incluimos las tarjetas del catálogo cuyo emisor publica una anualidad o comisión anual por administración de $0, y las que la exentan si cumples una condición, que indicamos en la tabla.",
+      "revisar_titulo": "¿Qué revisar además de la anualidad?",
+      "revisar": [
+        "El CAT promedio resume intereses y comisiones y sirve para comparar. Si pagas el total de tu estado de cuenta cada mes, tus compras no generan intereses; disponer de efectivo puede generarlos desde el día del retiro.",
+        "Los cargos por pago tardío y por disponer de efectivo: cuando el emisor los publica, están en la ficha de cada tarjeta; si no aparecen, consúltalos con el emisor."
+      ],
+      "faq_costos": true,
+      "relacionados": [
+        {
+          "href": "/blog/comision-por-apertura-tarjeta/",
+          "txt": "¿Vale la pena una tarjeta con comisión por apertura?"
+        },
+        {
+          "href": "/blog/cat-de-publicidad-2027/",
+          "txt": "¿Qué es el CAT de publicidad y qué cambia en 2027?"
+        }
+      ],
+      "que_cond": "que no cobran anualidad o la exentan con una condición",
+      "pregunta_faq": "¿Qué tarjetas de crédito no cobran anualidad en México?"
+    },
+    {
+      "slug": "sin-historial",
+      "tag": "sin_historial",
+      "publicar": false,
+      "h1": "Tarjetas de crédito sin historial crediticio",
+      "titulo": "Tarjetas de crédito sin historial crediticio · FinTienda",
+      "descripcion": "Tarjetas de crédito del catálogo de FinTienda que puedes solicitar sin historial crediticio, según sus emisores: CAT promedio, costos y qué considerar.",
+      "que": "que puedes solicitar aunque no tengas historial crediticio, según sus emisores",
+      "pregunta": "¿Qué tarjetas de crédito puedes solicitar sin historial crediticio?",
+      "remate": "Que puedas solicitarlas sin historial no garantiza la aprobación: cada emisor evalúa tu solicitud.",
+      "criterio": "Incluimos las tarjetas del catálogo cuyo emisor dice en su sitio que puedes solicitarla aunque no tengas historial crediticio.",
+      "revisar_titulo": "¿Qué revisar antes de pedir tu primera tarjeta?",
+      "revisar": [
+        "El CAT promedio resume intereses y comisiones y sirve para comparar. Si pagas el total de tu estado de cuenta cada mes, tus compras no generan intereses; disponer de efectivo puede generarlos desde el día del retiro.",
+        "Los cargos por pago tardío y por disponer de efectivo: cuando el emisor los publica, están en la ficha de cada tarjeta; si no aparecen, consúltalos con el emisor."
+      ],
+      "faq_costos": false,
+      "relacionados": [
+        {
+          "href": "/blog/tarjeta-de-credito-sin-historial/",
+          "txt": "¿Qué tarjeta de crédito puedo sacar sin historial?"
+        }
+      ]
+    },
+    {
+      "slug": "confiables",
+      "tipo": "prestamo",
+      "publicar": true,
+      "marcas": [
+        "abea",
+        "alvos",
+        "credmex",
+        "finpay",
+        "lanu",
+        "prestomin"
+      ],
+      "h1": "¿Cómo saber si un préstamo en línea es confiable? Qué mostraron los registros públicos de 6 marcas",
+      "nombre_lista": "Marcas de préstamos cuyos registros públicos consultó FinTienda",
+      "titulo": "¿Un préstamo en línea es confiable? Cómo verificarlo · FinTienda",
+      "descripcion": "Cómo verificar en el SIPRES de la CONDUSEF y en el RPCA de la PROFECO a la empresa que te ofrece un préstamo en línea, y qué mostraron esos registros sobre las marcas que consultamos.",
+      "lead": "Puedes verificar a quien te ofrece un préstamo en línea cuando muestra su razón social, dice cuánto cuesta (CAT) y aparece en un registro público. Ese registro es el SIPRES de la CONDUSEF, si es una entidad financiera, o el RPCA de la PROFECO, donde se inscriben los contratos de las empresas que dan crédito sin serlo. Abajo explicamos cómo revisarlo en 3 pasos y qué mostró cada registro, con la fecha, sobre las empresas que buscamos.",
+      "remate": "Estar en esta lista no significa que una empresa sea confiable ni que no lo sea: FinTienda no califica a las empresas; aquí decimos qué mostró cada registro el día en que lo consultamos. Aparecer en un registro no hace barato un préstamo, y no aparecer en una búsqueda no prueba que una empresa sea ilegal: revisa el costo total y el contrato antes de aceptar.",
+      "pregunta": "¿Qué mostraron los registros públicos sobre cada empresa?",
+      "pregunta_faq": "¿Qué marcas de préstamos en línea buscó FinTienda en registros públicos?",
+      "criterio": "Incluimos los préstamos del catálogo de FinTienda cuyas empresas buscamos en los registros públicos: el SIPRES de la CONDUSEF y, cuando la empresa no es una entidad financiera, el RPCA de la PROFECO. Guardamos la captura de cada búsqueda. Están todas las que buscamos, también las que no aparecieron en la búsqueda.",
+      "pasos_titulo": "¿Cómo verificar a una empresa de préstamos en 3 pasos?",
+      "pasos": [
+        "Busca la razón social. La marca casi nunca es el nombre legal de la empresa: lo encuentras al pie del sitio, en el aviso de privacidad o en los términos y condiciones.",
+        "Busca esa razón social en los registros. Si dice ser una entidad financiera (banco, SOFOM, SOFIPO), búscala en el [SIPRES de la CONDUSEF](https://webapps.condusef.gob.mx/SIPRES/jsp/pub/index.jsp) y compara domicilio, teléfonos y sitio. Las entidades financieras ponen en la carátula del contrato su número de registro en el [RECA de la CONDUSEF](https://phpapps.condusef.gob.mx/reca/_index.php); búscalo ahí. Si es una sociedad que presta sin ser entidad financiera, busca su contrato en el [RPCA de la PROFECO](https://rpca.profeco.gob.mx/).",
+        "Lee cuánto vas a pagar antes de aceptar. El CAT, las comisiones y el total a pagar deben estar claros antes de aceptar. Pide el contrato y su carátula; si no te los muestran, no firmes."
+      ],
+      "alertas_titulo": "¿Qué señales son de alerta?",
+      "alertas_intro": "Las explicamos, con sus fuentes, en [¿Cómo saber si una app de préstamos es legal en México?](/blog/app-de-prestamos-legal-mexico/). Las más claras:",
+      "alertas": [
+        "Te pide un pago por adelantado para «liberar» el préstamo.",
+        "Pide permisos que no necesita: contactos, galería de fotos, archivos o micrófono.",
+        "No dice con claridad cuánto pagarás de intereses, comisiones o en total.",
+        "No muestra una razón social ni un domicilio.",
+        "No la encuentras en ningún registro y, cuando le pides su número de registro o el contrato, no te los da."
+      ],
+      "faq": [
+        {
+          "q": "¿Qué préstamos en línea están regulados?",
+          "a": "Depende de quién presta. Un banco, una SOFOM o una SOFIPO es una entidad financiera: se busca en el SIPRES y las quejas contra ella se presentan ante la CONDUSEF. Si quien presta es una sociedad que no es entidad financiera, la queja se presenta ante la PROFECO, como con cualquier proveedor, y su contrato de adhesión se busca en el RPCA. El detalle de cada registro está en [¿Cómo saber si una app de préstamos es legal en México?](/blog/app-de-prestamos-legal-mexico/)."
+        },
+        {
+          "q": "¿Qué significa que una empresa no aparezca en el SIPRES?",
+          "a": "Que esa búsqueda, ese día y con ese nombre, no dio resultados. El SIPRES lista entidades financieras: una sociedad que presta sin serlo no tiene por qué aparecer ahí, y su contrato se busca en el RPCA de la PROFECO. Una búsqueda sin resultados no prueba que falte el registro; pide a la empresa su número de registro y la carátula del contrato antes de firmar. Si la empresa dice ser una entidad financiera y no la encuentras en el SIPRES, pídele su clave de registro y búscala con esa clave antes de contratar; si no te la da, es una señal de alerta."
+        },
+        {
+          "q": "¿Cómo denuncio una app de préstamos?",
+          "a": "Si es una entidad financiera, presenta la queja ante la [CONDUSEF](https://www.condusef.gob.mx/); si es una empresa que presta sin serlo, ante la PROFECO. Si recibes amenazas o intentos de extorsión, no hagas pagos adicionales, guarda capturas de los mensajes y denuncia: los pasos y sus fuentes están en [¿Cómo saber si una app de préstamos es legal en México?](/blog/app-de-prestamos-legal-mexico/)."
+        }
+      ],
+      "relacionados": [
+        {
+          "href": "/blog/app-de-prestamos-legal-mexico/",
+          "txt": "¿Cómo saber si una app de préstamos es legal en México?"
+        },
+        {
+          "href": "/emisores/",
+          "txt": "Todas las empresas del catálogo de FinTienda"
+        },
+        {
+          "href": "/metodologia/",
+          "txt": "Metodología: cómo revisamos los datos"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,345 @@
+{
+ "slug": "banregio",
+ "marca": "Banregio",
+ "tipo": "tarjeta",
+ "publicar": true,
+ "indexar": true,
+ "orden": 70,
+ "pagina": "",
+ "etiqueta": "Cinco versiones sin anualidad, según su folleto",
+ "logo": "",
+ "imagen": "",
+ "emisor_linea": "",
+ "producto": "Tarjeta de crédito Banregio",
+ "cta": "Solicitar en Banregio",
+ "cta_sub": "",
+ "sitio": "https://www.banregio.com/personas/tarjetas-credito",
+ "sitio_txt": "banregio.com",
+ "tracking_url": "",
+ "sync": [],
+ "empresa": {
+  "razon_social": "Banco Regional, S.A., Institución de Banca Múltiple, Banregio Grupo Financiero",
+  "figura": "Banco (institución de banca múltiple)",
+  "registro": "Según su folleto informativo, las tarjetas las emite Banco Regional, S.A., Institución de Banca Múltiple, Banregio Grupo Financiero. El folleto indica su Unidad Especializada de Atención a Usuarios (UNE), en Av. Rómulo Garza No. 555, Col. Industrias del Vidrio, San Nicolás de los Garza, Nuevo León, y los datos de contacto de la CONDUSEF.",
+  "domicilio": "Av. Pedro Ramírez Vázquez 200-12, Col. Parque Corporativo Uccaly, San Pedro Garza García, Nuevo León, C.P. 66278, según su aviso de privacidad",
+  "hermana": ""
+ },
+ "titulo": "Tarjeta de crédito Banregio: 5 versiones, CAT y anualidad $0",
+ "descripcion": "Tarjetas de crédito Banregio: Clásica, MÁS, Win, Platinum y Acceso Gold, sin anualidad. CAT promedio de 24.0% a 70.9% sin IVA; ingreso mínimo desde $10,000.",
+ "h1": "Tarjetas de crédito Banregio",
+ "lead": "Banregio tiene cinco tarjetas de crédito Visa: Clásica, MÁS, Win Banregio, Platinum y Acceso Gold. Según su folleto, ninguna cobra anualidad. La más accesible, la Clásica, pide un ingreso mínimo de $10,000 al mes y su CAT promedio es de 70.9% sin IVA.",
+ "datos": [
+  {
+   "dt": "Anualidad",
+   "dd": "$0",
+   "small": "en todas las versiones, según el folleto"
+  },
+  {
+   "dt": "CAT promedio",
+   "dd": "24.0% a 70.9%",
+   "small": "sin IVA; 24.0% es la Acceso Gold, con garantía; 70.9%, la Clásica"
+  },
+  {
+   "dt": "Ingreso mínimo",
+   "dd": "$10,000",
+   "small": "al mes, Clásica (CAT promedio 70.9%); hasta $75,000 en Platinum"
+  },
+  {
+   "dt": "Recompensas",
+   "dd": "0.75% a 2%",
+   "small": "de tus compras, según la versión"
+  }
+ ],
+ "costos": [
+  {
+   "dt": "Clásica: CAT promedio",
+   "dd": "70.9%",
+   "small": "sin IVA; tasa promedio ponderada 54.7%; tasa variable de TIIE + 45.00% a TIIE + 60.00%"
+  },
+  {
+   "dt": "MÁS: CAT promedio",
+   "dd": "39.2%",
+   "small": "sin IVA; tasa promedio ponderada 33.2%; tasa variable de TIIE + 32.00% a TIIE + 47.00%"
+  },
+  {
+   "dt": "Win Banregio: CAT promedio",
+   "dd": "40.3%",
+   "small": "sin IVA; tasa promedio ponderada 34.1%; tasa variable de TIIE + 27.00% a TIIE + 42.00%"
+  },
+  {
+   "dt": "Platinum: CAT promedio",
+   "dd": "34.6%",
+   "small": "sin IVA; tasa promedio ponderada 30.0%; tasa variable de TIIE + 23.00% a TIIE + 35.00%"
+  },
+  {
+   "dt": "Acceso Gold: CAT promedio",
+   "dd": "24.0%",
+   "small": "sin IVA; tasa promedio ponderada 21.7%; tasa variable de TIIE + 15.00%; con garantía: saldo bloqueado en tu cuenta Banregio"
+  },
+  {
+   "dt": "Anualidad",
+   "dd": "$0",
+   "small": "comisión anual de $0 en las cinco versiones, según el folleto"
+  },
+  {
+   "dt": "Tarjeta adicional",
+   "dd": "$200",
+   "small": "por emisión, más IVA; emitir una tarjeta titular personalizada cuesta $250"
+  },
+  {
+   "dt": "Pago tardío",
+   "dd": "$300",
+   "small": "o el monto del pago mínimo, lo que sea menor (en la Acceso Gold, $300); más IVA, por evento"
+  },
+  {
+   "dt": "Disposición de efectivo",
+   "dd": "4% a 6%",
+   "small": "del monto: 6% en la Clásica, 4% en la Platinum y 5% en las demás; más IVA"
+  },
+  {
+   "dt": "Reposición de tarjeta",
+   "dd": "$190",
+   "small": "más IVA, por robo, extravío o desgaste"
+  },
+  {
+   "dt": "Aclaración improcedente",
+   "dd": "$250",
+   "small": "más IVA, por evento"
+  },
+  {
+   "dt": "Consulta de saldo en cajero del extranjero",
+   "dd": "$10",
+   "small": "más IVA, por consulta"
+  },
+  {
+   "dt": "Alertas por SMS",
+   "dd": "$1.50",
+   "small": "por mensaje, más IVA, en compras de hasta $1,000; en la MÁS no se cobran. Las alertas por correo no tienen costo"
+  },
+  {
+   "dt": "Diferir compras o saldo",
+   "dd": "18% o 29%",
+   "small": "tasa fija anual, hasta 24 meses: 18% en MÁS y Platinum; 29% en Clásica, Win Banregio y Acceso Gold, según sus páginas"
+  }
+ ],
+ "requisitos": [
+  "Tener entre 18 y 79 años 11 meses; Acceso Gold, hasta 84 años 11 meses, según su página",
+  "Ingreso mínimo mensual: $10,000 la Clásica, $25,000 la MÁS, $50,000 la Win Banregio y $75,000 la Platinum",
+  "INE o pasaporte vigente; si eres extranjero, tu FM. Si no eres cliente Banregio o llevas menos de 6 meses, otra identificación oficial: cédula profesional o licencia de manejo",
+  "Comprobante de domicilio de no más de 3 meses y comprobante de ingresos: recibos de nómina de los últimos dos meses o estados de cuenta de cheques de los últimos 3 meses",
+  "Acceso Gold: en lugar de un ingreso mínimo, una cuenta Banregio en pesos con un saldo bloqueado de $10,000 a $300,000",
+  "Historial crediticio satisfactorio; sujeto a aprobación de crédito de Banregio"
+ ],
+ "bueno": [
+  "Sin anualidad en todas las tarjetas, según el folleto de Banregio",
+  "Recompensas por tus compras: 0.75% con la Clásica; 1% con la MÁS y la Acceso Gold; 1.25% con la Platinum (1.5% en línea con la tarjeta virtual y en el extranjero); 2% en línea con la tarjeta virtual de la Win Banregio y 1% con la física",
+  "Puedes pagar con tu línea de crédito o con tus recompensas",
+  "Tarjeta virtual para comprar en línea y alertas de movimientos por correo sin costo",
+  "Clásica: el programa de pagos oportunos baja tu tasa hasta 6 puntos si compras y pagas puntualmente 3 meses consecutivos, según su página",
+  "Meses sin intereses, según el folleto, que no detalla comercios ni plazos",
+  "Se contratan en sucursales Banregio y en la app Banregio"
+ ],
+ "considerar": [
+  "La Clásica, la de menor ingreso mínimo ($10,000), es la de CAT promedio más alto: 70.9% sin IVA",
+  "Las versiones con CAT más bajo piden más ingreso: $25,000 la MÁS, $50,000 la Win Banregio y $75,000 la Platinum, que además pide experiencia con una tarjeta de crédito bancaria con línea de $50,000",
+  "Acceso Gold funciona con garantía: tu línea es de hasta 70% del saldo que dejas bloqueado en tu cuenta de cheques Banregio. No revisamos las comisiones de esa cuenta",
+  "La tasa es variable y está ligada a la TIIE: «TIIE + 45.00%» significa la TIIE vigente más 45 puntos porcentuales, así que si la TIIE sube, tu tasa sube. El folleto la define como «TIIE de Fondeo compuesta por adelantado a 28 días» y advierte que los intereses pueden aumentar",
+  "Disponer de efectivo cuesta de 4% a 6% del monto, más IVA; el pago tardío, $300 o el monto del pago mínimo, lo que sea menor",
+  "Diferir compras o saldo hasta 24 meses sí genera intereses: tasa fija de 18% o 29% anual, según la versión",
+  "El folleto pide historial crediticio satisfactorio, aunque la página de la Clásica la presenta como «tu primera tarjeta de crédito»"
+ ],
+ "faq": [
+  {
+   "q": "¿Cuál es el CAT de las tarjetas de crédito Banregio?",
+   "a": "CAT promedio sin IVA, según el folleto: Acceso Gold (con garantía: saldo bloqueado en tu cuenta Banregio), 24.0%; Platinum, 34.6%; MÁS, 39.2%; Win Banregio, 40.3%; Clásica, 70.9%. Es informativo y de tasa variable. Banregio lo calculó el 31 de agosto de 2026 y lo publica con vigencia al 28 de febrero de 2027."
+  },
+  {
+   "q": "¿Cuánto cuesta la anualidad de una tarjeta Banregio?",
+   "a": "$0. El folleto de tarjetas personales dice «Sin anualidad» para todas sus tarjetas de crédito y publica una comisión anual de $0 para cada versión. Sí hay otros cargos: emitir una tarjeta adicional cuesta $200 y una tarjeta titular personalizada, $250, más IVA."
+  },
+  {
+   "q": "¿Qué ingreso mínimo pide Banregio para una tarjeta de crédito?",
+   "a": "Depende de la versión: $10,000 al mes la Clásica, $25,000 la MÁS, $50,000 la Win Banregio y $75,000 la Platinum, según el folleto. La Acceso Gold no pide un ingreso mínimo: pide una cuenta Banregio en pesos con un saldo bloqueado de $10,000 a $300,000."
+  },
+  {
+   "q": "¿Quién emite las tarjetas de crédito Banregio?",
+   "a": "Banco Regional, S.A., Institución de Banca Múltiple, Banregio Grupo Financiero. Su aviso de privacidad señala domicilio en San Pedro Garza García, Nuevo León. Las cinco tarjetas son Visa."
+  },
+  {
+   "q": "¿Cuál tarjeta Banregio me conviene?",
+   "a": "Depende de tu ingreso y de cómo compras. La Clásica pide el ingreso más bajo ($10,000), da 0.75% de recompensas y tiene el CAT promedio más alto (70.9%). La MÁS ($25,000) da 1%. La Win Banregio ($50,000) da 2% en compras en línea con la tarjeta virtual. La Platinum ($75,000) tiene el CAT promedio más bajo entre las que no piden garantía (34.6%) y suma seguros y servicios de viaje de Visa. La Acceso Gold es para quien puede dejar un saldo bloqueado en su cuenta Banregio."
+  },
+  {
+   "q": "¿Cómo se tramita una tarjeta de crédito Banregio? ¿Tengo que ser cliente?",
+   "a": "Según el folleto, se contratan en sucursales Banregio y en la app Banregio; el sitio también tiene una solicitud en línea. No tienes que ser cliente: si no lo eres o llevas menos de 6 meses, te piden otra identificación oficial. La excepción es la Acceso Gold, que exige una cuenta Banregio en pesos. Banregio revisa tu historial y decide."
+  },
+  {
+   "q": "¿Qué comisiones cobran las tarjetas Banregio?",
+   "a": "Además de los intereses, el folleto publica, sin IVA: pago tardío, $300 o el monto del pago mínimo, lo que sea menor; disposición de efectivo, de 4% a 6% del monto, según la versión; reposición de tarjeta, $190; aclaración improcedente, $250; alertas por SMS, $1.50 por mensaje (sin costo en la MÁS)."
+  }
+ ],
+ "leyenda": "CAT promedio informativo sin IVA, tasa variable: Tarjeta Acceso Gold, 24.0%; Tarjeta Platinum, 34.6%; Tarjeta MÁS, 39.2%; Tarjeta Win Banregio, 40.3%; Tarjeta Clásica, 70.9%. Cálculo realizado el 31 de agosto de 2026; vigencia de la oferta al 28 de febrero de 2027. Tasa anual de interés promedio ponderada: 21.7%, 30.0%, 33.2%, 34.1% y 54.7%. Comisión anual $0. Comisiones sin IVA. Sujeto a aprobación de crédito. Tarjetas emitidas por Banco Regional, S.A., Institución de Banca Múltiple, Banregio Grupo Financiero.",
+ "leyenda_corta": "CAT PROMEDIO 24.0% a 70.9% sin IVA, según la versión. Informativo. Vigencia al 28 de febrero de 2027.",
+ "notas": [
+  "Banregio también ofrece la Tarjeta Básica (CAT promedio de 70.9% sin IVA e ingreso mínimo de $10,000, según el folleto), que no tiene página propia en banregio.com, y la Tarjeta Empresario, para negocios. No las detallamos en esta ficha."
+ ],
+ "fuentes": [
+  {
+   "url": "https://portalbanregio.s3.amazonaws.com/assets/naranja/img/Tarjetas-Credito.pdf",
+   "txt": "Banregio: folleto informativo de sus tarjetas de crédito (requisitos, ingreso mínimo, comisiones, CAT y vigencia)",
+   "tipo": "directa",
+   "fecha": "2026-12-22",
+   "claves": [
+    "CAT PROMEDIO 70.9%",
+    "CAT PROMEDIO 39.2%",
+    "CAT PROMEDIO 40.3%",
+    "CAT PROMEDIO 34.6%",
+    "CAT PROMEDIO 24.0%",
+    "28 de febrero de 2027",
+    "31 de agosto de 2026",
+    "comisión anual $0",
+    "Tarjeta Clásica: $10,000",
+    "Tarjeta MÁS: $25,000",
+    "Tarjeta Win Banregio: $50,000",
+    "Tarjeta Platinum: $75,000",
+    "18 y 79 años 11 meses",
+    "300.00 M.N.",
+    "190.00 M.N.",
+    "250.00 M.N.",
+    "200.00 M.N.",
+    "1.50 M.N."
+   ],
+   "archivo": "https://web.archive.org/web/20261222162640/https://portalbanregio.s3.amazonaws.com/assets/naranja/img/Tarjetas-Credito.pdf"
+  },
+  {
+   "url": "https://portalbanregio.s3.amazonaws.com/assets/naranja/img/Tarifario-Web.pdf",
+   "txt": "Banregio: tarifario de costos y comisiones (tasas, comisiones y CAT de cada tarjeta)",
+   "tipo": "directa",
+   "fecha": "2026-12-22",
+   "claves": [
+    "70.9% Sin IVA",
+    "39.2% Sin IVA",
+    "40.3% Sin IVA",
+    "34.6% Sin IVA",
+    "24.0% Sin IVA",
+    "TIIE + 45.00%",
+    "TIIE + 60.00%",
+    "TIIE + 15.00%",
+    "54.7%"
+   ],
+   "archivo": "https://web.archive.org/web/20261222162725/https://portalbanregio.s3.amazonaws.com/assets/naranja/img/Tarifario-Web.pdf"
+  },
+  {
+   "url": "https://www.banregio.com/personas/tarjetas-credito",
+   "txt": "banregio.com: tarjetas de crédito disponibles y solicitud en línea",
+   "tipo": "directa",
+   "fecha": "2026-12-22",
+   "claves": [
+    "Win Banregio",
+    "Acceso Gold",
+    "Tarjeta Básica",
+    "sin anualidad"
+   ],
+   "archivo": "https://web.archive.org/web/20261222162812/https://www.banregio.com/personas/tarjetas-credito",
+   "manual": true
+  },
+  {
+   "url": "https://www.banregio.com/personas/tarjetas-credito/clasica",
+   "txt": "banregio.com: Tarjeta Clásica (recompensas, requisitos y CAT)",
+   "tipo": "directa",
+   "fecha": "2026-12-22",
+   "claves": [
+    "70.9%",
+    "0.75%",
+    "$10,000 de ingreso mínimo mensual",
+    "hasta 6 puntos"
+   ],
+   "manual": true
+  },
+  {
+   "url": "https://www.banregio.com/personas/tarjetas-credito/mas",
+   "txt": "banregio.com: Tarjeta MÁS (recompensas, requisitos y CAT)",
+   "tipo": "directa",
+   "fecha": "2026-12-22",
+   "claves": [
+    "39.2%",
+    "$25,000 de ingreso mínimo mensual",
+    "18% anual"
+   ],
+   "manual": true
+  },
+  {
+   "url": "https://www.banregio.com/personas/tarjetas-credito/win",
+   "txt": "banregio.com: Tarjeta Win Banregio (recompensas, requisitos y CAT)",
+   "tipo": "directa",
+   "fecha": "2026-12-22",
+   "claves": [
+    "40.3%",
+    "$50,000 de ingreso mínimo mensual",
+    "2% de recompensas"
+   ],
+   "manual": true
+  },
+  {
+   "url": "https://www.banregio.com/personas/tarjetas-credito/platinum",
+   "txt": "banregio.com: Tarjeta Platinum (recompensas, requisitos y CAT)",
+   "tipo": "directa",
+   "fecha": "2026-12-22",
+   "claves": [
+    "34.6%",
+    "$75,000.00",
+    "1.25%",
+    "línea de crédito por $50,000"
+   ],
+   "manual": true
+  },
+  {
+   "url": "https://www.banregio.com/personas/tarjetas-credito/acceso-gold",
+   "txt": "banregio.com: Tarjeta Acceso Gold (saldo bloqueado, requisitos y CAT)",
+   "tipo": "directa",
+   "fecha": "2026-12-22",
+   "claves": [
+    "24.0%",
+    "hasta 70% de tu saldo bloqueado",
+    "$300,000",
+    "84 años 11 meses"
+   ],
+   "manual": true
+  },
+  {
+   "url": "https://www.banregio.com/conoce-mas/transparencia/aviso-de-privacidad",
+   "txt": "banregio.com: aviso de privacidad (razón social y domicilio)",
+   "tipo": "directa",
+   "fecha": "2026-12-22",
+   "claves": [
+    "Pedro Ramírez Vázquez",
+    "66278"
+   ],
+   "manual": true
+  }
+ ],
+ "schema": {
+  "tipo": "CreditCard",
+  "monto_min": null,
+  "monto_max": null,
+  "plazo_min_dias": null,
+  "plazo_max_dias": null,
+  "cat_min": 24.0,
+  "cat_max": 70.9,
+  "categoria": "Tarjeta de crédito"
+ },
+ "revisado": "2026-12-22",
+ "pendiente": "Falta el logo (se muestra el monograma). Архив: PDF folleto и tarifario и страница списка карт сохранены 22.12; страницы отдельных карт и aviso de privacidad архив сохранил пустыми (сайт на скриптах) — поля archivo у них нет, храним копии в evidencia/copias/banregio/; попробовать пересохранить позже. В подборках CAT берётся из поля lista (карты без гарантии, 34.6–70.9%) — решение Алекса 22.12; при смене CAT обновить и lista. CAT vigente al 28.02.2027 — revisar el 1 de marzo. banregio.com отдаёт роботу страницу проверки Imperva — страницы сайта проверять в браузере (manual). Адреса /personas/terjetas-credito/… из sitemap.xml банка — черновики с CAT 2024 года, источником не служат.",
+ "para_quien": [
+  "sin_anualidad",
+  "msi"
+ ],
+ "alternativa": "",
+ "cambios": [],
+ "lista": {
+  "cat": 34.6,
+  "cat_txt": "34.6% a 70.9%",
+  "cat_small": "sin IVA, sin garantía: Platinum 34.6%, MÁS 39.2%, Win Banregio 40.3% y Clásica 70.9%. La Acceso Gold, con garantía, 24.0%",
+  "nota": "la Platinum, que pide un ingreso mínimo de $75,000 al mes; su Clásica, de $10,000 de ingreso, tiene 70.9%, y su Acceso Gold, con saldo bloqueado como garantía, 24.0%"
+ }
+}

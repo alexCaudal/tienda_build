@@ -1,0 +1,141 @@
+{
+  "slug": "santander-likeu",
+  "marca": "Santander",
+  "tipo": "cuenta",
+  "publicar": true,
+  "indexar": true,
+  "orden": 20,
+  "pagina": "",
+  "etiqueta": "Cuenta digital con cashback",
+  "logo": "/assets/logos/santander.webp",
+  "imagen": "",
+  "emisor_linea": "",
+  "producto": "Cuenta Débito LikeU",
+  "cta": "Abrir Débito LikeU",
+  "cta_sub": "",
+  "sitio": "https://www.santander.com.mx/personas/cuentas/debito-likeu/",
+  "sitio_txt": "santander.com.mx",
+  "tracking_url": "https://track.s17y02n20c25.space/click?pid=455&offer_id=1321",
+  "sync": [
+    {
+      "oferta": 1321,
+      "modelo": "CPA",
+      "pago": "150 MXN (apertura de cuenta de débito)"
+    },
+    {
+      "oferta": 1314,
+      "modelo": "CPS",
+      "pago": "120 MXN (apertura de cuenta), запасной"
+    }
+  ],
+  "empresa": {
+    "razon_social": "Banco Santander México, S.A., Institución de Banca Múltiple, Grupo Financiero Santander México",
+    "figura": "Banco",
+    "registro": "Banco; según su sitio, los depósitos están garantizados por el IPAB hasta 400 mil UDIS por cliente.",
+    "domicilio": "",
+    "hermana": ""
+  },
+  "titulo": "Débito LikeU Santander: costos, cashback y requisitos · FinTienda",
+  "descripcion": "Cuenta digital de Santander que abres desde el celular: $0 de manejo de cuenta, cashback de 1% a 3% y depósitos de hasta unos $25,000 al mes.",
+  "h1": "Débito LikeU, la cuenta digital de Santander",
+  "lead": "Débito LikeU es la cuenta digital de Banco Santander México que abres desde tu celular, sin ir a sucursal. No cobra administración ni manejo de cuenta, da cashback de 1% a 3% en ciertos giros y, por ser cuenta de nivel 2, recibe depósitos de hasta 3,000 UDIS al mes, unos $25,000.",
+  "datos": [
+    {
+      "dt": "Manejo de cuenta",
+      "dd": "$0",
+      "small": "por administración, según su sitio"
+    },
+    {
+      "dt": "Cashback",
+      "dd": "1% a 3%",
+      "small": "telecomunicaciones, restaurantes y farmacias"
+    },
+    {
+      "dt": "Depósitos al mes",
+      "dd": "Hasta 3,000 UDIS",
+      "small": "unos $25,000 MXN"
+    },
+    {
+      "dt": "Protección",
+      "dd": "IPAB",
+      "small": "hasta 400 mil UDIS por cliente"
+    }
+  ],
+  "costos": [
+    {
+      "dt": "Administración o manejo de cuenta",
+      "dd": "$0.00 MXN",
+      "small": ""
+    },
+    {
+      "dt": "Comisión por inactividad",
+      "dd": "$9.90 + IVA",
+      "small": "exenta por lanzamiento, según su sitio"
+    },
+    {
+      "dt": "Retiros en cajeros Santander",
+      "dd": "Sin costo",
+      "small": "con o sin tarjeta"
+    },
+    {
+      "dt": "Tarjeta física y virtual",
+      "dd": "Sin costo",
+      "small": "envío a un domicilio en México"
+    }
+  ],
+  "requisitos": [
+    "Ser mayor de 18 años",
+    "Nacionalidad mexicana",
+    "Celular con número vigente y cámara de al menos 5 megapíxeles",
+    "Correo electrónico"
+  ],
+  "bueno": [
+    "Se abre desde el celular, sin ir a sucursal",
+    "$0 por administración o manejo de cuenta",
+    "Cashback en telecomunicaciones, restaurantes y farmacias",
+    "Depósitos garantizados por el IPAB"
+  ],
+  "considerar": [
+    "Recibe depósitos de hasta 3,000 UDIS al mes: es una cuenta de nivel 2",
+    "El cashback pide inscribirte y cumplir requisitos",
+    "Solo para personas de nacionalidad mexicana",
+    "La comisión por inactividad está exenta por lanzamiento y puede cambiar"
+  ],
+  "faq": [
+    {
+      "q": "¿Cuánto cuesta la cuenta Débito LikeU?",
+      "a": "Según el sitio de Santander, no cobra administración ni manejo de cuenta ($0.00 MXN). La comisión por inactividad de $9.90 más IVA está exenta por lanzamiento. Las demás comisiones están en su folleto informativo."
+    },
+    {
+      "q": "¿Cuánto dinero puedo depositar al mes?",
+      "a": "Hasta 3,000 UDIS al mes, unos $25,000 MXN, porque es una cuenta de nivel 2 abierta sin ir a sucursal."
+    },
+    {
+      "q": "¿Mi dinero está protegido?",
+      "a": "Sí. Santander indica que el producto está garantizado por el IPAB hasta 400 mil UDIS por cliente por institución."
+    }
+  ],
+  "leyenda": "Débito LikeU es un producto de Banco Santander México, S.A., Institución de Banca Múltiple, Grupo Financiero Santander México. No es un producto financiero de ahorro o inversión. Garantizado por el IPAB hasta 400 mil UDIS por cliente por institución. Consulta requisitos, comisiones y el folleto informativo en santander.com.mx.",
+  "leyenda_corta": "$0 de manejo de cuenta. Depósitos de hasta 3,000 UDIS al mes. Garantizado por el IPAB hasta 400 mil UDIS.",
+  "notas": [],
+  "fuentes": [
+    {
+      "url": "https://www.santander.com.mx/personas/cuentas/debito-likeu/",
+      "txt": "santander.com.mx: comisiones, cashback, límite de depósitos, requisitos e IPAB",
+      "tipo": "directa",
+      "claves": [
+        "9.90",
+        "3,000 UDIS",
+        "400 mil UDIS"
+      ],
+      "fecha": "2026-12-18",
+      "archivo": "https://web.archive.org/web/20261218065350/https://www.santander.com.mx/personas/cuentas/debito-likeu/"
+    }
+  ],
+  "schema": {
+    "tipo": "FinancialProduct",
+    "categoria": "Cuenta de débito digital"
+  },
+  "revisado": "2026-12-10",
+  "pendiente": ""
+}

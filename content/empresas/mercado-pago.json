@@ -1,0 +1,174 @@
+{
+ "slug": "mercado-pago",
+ "marca": "Mercado Pago",
+ "tipo": "tarjeta",
+ "publicar": true,
+ "indexar": true,
+ "orden": 66,
+ "pagina": "",
+ "etiqueta": "Sin anualidad; hasta 24 MSI en productos seleccionados",
+ "logo": "/assets/logos/mercado-pago.webp",
+ "imagen": "",
+ "emisor_linea": "",
+ "producto": "Tarjeta de Crédito Mercado Pago",
+ "cta": "Solicitar en Mercado Pago",
+ "cta_sub": "",
+ "sitio": "https://www.mercadopago.com.mx/tarjeta-de-credito",
+ "sitio_txt": "mercadopago.com.mx",
+ "tracking_url": "",
+ "sync": [],
+ "empresa": {
+  "razon_social": "Mercado Lending, S.A. de C.V. (Mercado Crédito)",
+  "figura": "Empresa que otorga el crédito; la oferta se hace en la plataforma de MP Agregador, S. de R.L. de C.V.",
+  "registro": "Según Mercado Pago, Mercado Lending, S.A. de C.V. («Mercado Crédito») otorga la tarjeta, sujeta a su análisis de riesgo, y la oferta se realiza en la plataforma operada por MP Agregador, S. de R.L. de C.V.",
+  "domicilio": "",
+  "hermana": ""
+ },
+ "titulo": "Tarjeta de Crédito Mercado Pago: CAT, costos y requisitos · FinTienda",
+ "descripcion": "Tarjeta de Crédito Mercado Pago (Visa): sin anualidad, CAT promedio 144.9% sin IVA con tasa variable y hasta 24 MSI en productos seleccionados de Mercado Libre.",
+ "h1": "Tarjeta de Crédito Mercado Pago",
+ "lead": "La Tarjeta de Crédito Mercado Pago es una Visa sin anualidad que se solicita con tu cuenta de Mercado Pago. Su CAT promedio es de 144.9% sin IVA, con tasa variable y una tasa anual de interés promedio de 89% (oferta vigente hasta el 31 de diciembre de 2026), según Mercado Pago. El crédito lo otorga Mercado Lending, S.A. de C.V. («Mercado Crédito») después de revisar tu historial crediticio.",
+ "datos": [
+  {
+   "dt": "Anualidad",
+   "dd": "$0",
+   "small": "sin IVA"
+  },
+  {
+   "dt": "CAT promedio",
+   "dd": "144.9%",
+   "small": "sin IVA, tasa variable"
+  },
+  {
+   "dt": "Tasa de interés",
+   "dd": "89%",
+   "small": "anual promedio"
+  },
+  {
+   "dt": "Meses sin intereses",
+   "dd": "Hasta 24",
+   "small": "en productos seleccionados de Mercado Libre"
+  }
+ ],
+ "costos": [
+  {
+   "dt": "Comisión anual",
+   "dd": "$0",
+   "small": "sin IVA"
+  },
+  {
+   "dt": "Envío y reposición de la tarjeta",
+   "dd": "$0",
+   "small": "según su sitio"
+  },
+  {
+   "dt": "Uso en el extranjero",
+   "dd": "$0",
+   "small": "según su sitio"
+  }
+ ],
+ "requisitos": [
+  "Ser mayor de edad y tener nacionalidad mexicana",
+  "Domicilio en México",
+  "Identificación oficial vigente con foto y firma, y tu CURP",
+  "Aprobación según tu historial crediticio y tu capacidad de pago"
+ ],
+ "bueno": [
+  "Sin anualidad y sin costo por envío, reposición o uso en el extranjero",
+  "Hasta 24 meses sin intereses en productos seleccionados de Mercado Libre",
+  "Puedes pausar y reactivar la tarjeta desde la app y usar tu tarjeta digital para comprar en línea",
+  "Visa, aceptada en México y en el extranjero"
+ ],
+ "considerar": [
+  "CAT promedio de 144.9% sin IVA con tasa variable: paga el total cada mes para no generar intereses",
+  "La aprobación depende de tu historial en Buró de Crédito y de tu actividad en Mercado Libre y Mercado Pago",
+  "La respuesta a tu solicitud puede tardar hasta 3 meses",
+  "Mercado Pago no publica en la página de la tarjeta la comisión por pago tardío ni por disposición de efectivo",
+  "El CAT publicado corresponde a una oferta vigente hasta el 31 de diciembre de 2026"
+ ],
+ "faq": [
+  {
+   "q": "¿La Tarjeta de Crédito Mercado Pago cobra anualidad?",
+   "a": "No. Mercado Pago publica una comisión anual de $0 sin IVA y no cobra por enviar la tarjeta, reponerla ni usarla en el extranjero."
+  },
+  {
+   "q": "¿Cuál es el CAT de la Tarjeta de Crédito Mercado Pago?",
+   "a": "CAT promedio de 144.9% sin IVA, con tasa variable y una tasa anual de interés promedio de 89%. Mercado Pago lo calculó el 21 de julio de 2026 y la oferta está vigente hasta el 31 de diciembre de 2026."
+  },
+  {
+   "q": "¿Qué necesito para solicitarla?",
+   "a": "Ser mayor de edad, tener nacionalidad mexicana y domicilio en México, una identificación oficial vigente con foto y firma, y tu CURP."
+  },
+  {
+   "q": "¿Cómo deciden si me aprueban la tarjeta?",
+   "a": "Se basa principalmente en tu capacidad de pago: Mercado Crédito revisa tu historial en Buró de Crédito, tus transacciones en Mercado Libre o Mercado Pago y, si tienes un préstamo con ellos, tu historial en Mercado Crédito. La respuesta puede tardar hasta 3 meses y te llega por correo electrónico y como notificación en tu celular."
+  },
+  {
+   "q": "¿Quién otorga la Tarjeta de Crédito Mercado Pago?",
+   "a": "Mercado Lending, S.A. de C.V. («Mercado Crédito»). La oferta se hace en la plataforma de MP Agregador, S. de R.L. de C.V., y la tarjeta es Visa."
+  }
+ ],
+ "leyenda": "CAT PROMEDIO 144.9% sin IVA. Tasa variable. Vigencia de la oferta al 31 de diciembre de 2026. Cálculo realizado el 21 de julio de 2026. Tasa anual de interés promedio de 89%. Comisión anual $0 sin IVA. Crédito otorgado por Mercado Lending, S.A. de C.V.",
+ "leyenda_corta": "CAT PROMEDIO 144.9% sin IVA. Tasa variable. Vigente al 31 de diciembre de 2026.",
+ "notas": [],
+ "fuentes": [
+  {
+   "url": "https://www.mercadopago.com.mx/tarjeta-de-credito",
+   "txt": "mercadopago.com.mx: costos, meses sin intereses, requisitos, aprobación y quién otorga la tarjeta",
+   "tipo": "directa",
+   "fecha": "2026-12-17",
+   "claves": [
+    "Mercado Lending"
+   ],
+   "archivo": "https://web.archive.org/web/20261218022704/https://www.mercadopago.com.mx/tarjeta-de-credito"
+  },
+  {
+   "url": "https://www.mercadopago.com.mx/ayuda/38916",
+   "txt": "Mercado Pago: CAT, tasa y vigencia de la Tarjeta de Crédito",
+   "tipo": "directa",
+   "fecha": "2026-12-17",
+   "claves": [
+    "144.9"
+   ],
+   "archivo": "https://web.archive.org/web/20261218023205/https://www.mercadopago.com.mx/ayuda/38916"
+  },
+  {
+   "url": "https://www.mercadopago.com.mx/tarjeta-de-credito/lista-de-espera",
+   "txt": "Mercado Pago: preguntas frecuentes de la tarjeta (requisitos, capacidad de pago, tiempo de respuesta)",
+   "tipo": "directa",
+   "fecha": "2026-12-17",
+   "claves": [
+    "3 meses"
+   ],
+   "archivo": "https://web.archive.org/web/20261218023126/https://www.mercadopago.com.mx/tarjeta-de-credito/lista-de-espera"
+  },
+  {
+   "url": "https://www.mercadopago.com.mx/blog/intereses-reales-tarjeta-credito",
+   "txt": "Mercado Pago: la tarjeta se solicita con tu cuenta digital Mercado Pago",
+   "tipo": "directa",
+   "fecha": "2026-12-17",
+   "claves": [
+    "Mercado Pago"
+   ],
+   "archivo": "https://web.archive.org/web/20261218022622/https://www.mercadopago.com.mx/blog/intereses-reales-tarjeta-credito"
+  }
+ ],
+ "schema": {
+  "tipo": "CreditCard",
+  "monto_min": null,
+  "monto_max": null,
+  "plazo_min_dias": null,
+  "plazo_max_dias": null,
+  "cat_min": 144.9,
+  "cat_max": null,
+  "categoria": "Tarjeta de crédito"
+ },
+ "revisado": "2026-12-17",
+ "pendiente": "Falta el logo (se muestra el monograma). Mercado Pago no publica en la página de la tarjeta la comisión por pago tardío ni por disposición de efectivo. El CAT publicado vence el 31 de diciembre de 2026: revisarlo el 2 de enero.",
+ "para_quien": [
+  "sin_anualidad",
+  "msi"
+ ],
+ "alternativa": "",
+ "cambios": []
+}

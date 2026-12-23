@@ -1,0 +1,12 @@
+# Netlify's own address and the .com domain → the real domain; path and query string are kept
+https://fintienda.netlify.app/*  https://fintienda.mx/:splat  301!
+https://fintienda.com/*          https://fintienda.mx/:splat  301!
+https://www.fintienda.com/*      https://fintienda.mx/:splat  301!
+http://fintienda.com/*           https://fintienda.mx/:splat  301!
+http://www.fintienda.com/*       https://fintienda.mx/:splat  301!
+
+# old addresses → new ones (301 keeps campaign parameters)
+/tarjetas/vexi/            /emisores/vexi/   301
+/tarjetas/vexi             /emisores/vexi/   301
+/aviso-de-privacidad.html  /privacidad/      301
+/aviso-de-privacidad       /privacidad/      301

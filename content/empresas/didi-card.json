@@ -1,0 +1,155 @@
+{
+ "slug": "didi-card",
+ "marca": "DiDi Card",
+ "tipo": "tarjeta",
+ "publicar": true,
+ "indexar": true,
+ "orden": 64,
+ "pagina": "",
+ "etiqueta": "Sin anualidad, con cashback de 2% a 6%",
+ "logo": "/assets/logos/didi.webp",
+ "imagen": "",
+ "emisor_linea": "",
+ "producto": "DiDi Card",
+ "cta": "Solicitar en DiDi",
+ "cta_sub": "",
+ "sitio": "https://didifinance.com/tarjeta-de-credito",
+ "sitio_txt": "didifinance.com",
+ "tracking_url": "",
+ "sync": [],
+ "empresa": {
+  "razon_social": "Regigold, S.A. de C.V.",
+  "figura": "Según su sitio, regulada por la PROFECO; no es un banco",
+  "registro": "Según su contrato, Regigold, S.A. de C.V. otorga el crédito de la DiDi Card. Su sitio indica que Regigold y DiDi Pay, S.A. de C.V. están reguladas por la Procuraduría Federal del Consumidor (PROFECO).",
+  "domicilio": "Paseo de la Reforma 509, pisos 23 y 24, col. Cuauhtémoc, C.P. 06500, Ciudad de México",
+  "hermana": ""
+ },
+ "titulo": "DiDi Card: CAT, anualidad, cashback y requisitos · FinTienda",
+ "descripcion": "DiDi Card: tarjeta de crédito Mastercard sin anualidad. CAT promedio 133.9% sin IVA, tasa fija de 86.83% y cashback de 2% a 6%. Sujeta a análisis crediticio.",
+ "h1": "DiDi Card, la tarjeta de crédito de DiDi",
+ "lead": "DiDi Card es la tarjeta de crédito Mastercard de DiDi: no cobra anualidad, da 2% de cashback en supermercados, gasolineras y DiDi, y 6% en la categoría que elijas. Su CAT promedio es de 133.9% sin IVA y su tasa fija anual promedio ponderada, de 86.83%, según DiDi. El crédito lo otorga Regigold, S.A. de C.V.; se solicita en la app de DiDi y está sujeta a análisis crediticio.",
+ "datos": [
+  {
+   "dt": "Anualidad",
+   "dd": "$0",
+   "small": "de por vida, según DiDi"
+  },
+  {
+   "dt": "CAT promedio",
+   "dd": "133.9%",
+   "small": "sin IVA, informativo"
+  },
+  {
+   "dt": "Tasa de interés",
+   "dd": "86.83%",
+   "small": "fija anual promedio ponderada"
+  },
+  {
+   "dt": "Cashback",
+   "dd": "2% a 6%",
+   "small": "según la categoría"
+  }
+ ],
+ "costos": [
+  {
+   "dt": "Anualidad",
+   "dd": "$0",
+   "small": "de por vida, según su sitio"
+  },
+  {
+   "dt": "Pago tardío",
+   "dd": "$300",
+   "small": "más IVA, por evento, según su contrato"
+  },
+  {
+   "dt": "Disposición de efectivo",
+   "dd": "8%",
+   "small": "del monto, más la comisión del cajero; genera intereses desde el día del retiro"
+  }
+ ],
+ "requisitos": [
+  "Ser mayor de edad",
+  "Autorizar la consulta de tu historial crediticio",
+  "Solicitud en la app de DiDi, sujeta a análisis crediticio"
+ ],
+ "bueno": [
+  "Sin anualidad de por vida, según DiDi",
+  "2% de cashback en supermercados, gasolineras y DiDi, y 6% en la categoría que elijas",
+  "Meses sin intereses en comercios participantes",
+  "Tarjeta digital con CVV dinámico para compras en línea"
+ ],
+ "considerar": [
+  "CAT promedio de 133.9% sin IVA: paga el total cada mes para no generar intereses",
+  "Pago tardío: $300 más IVA por evento",
+  "Disposición de efectivo: 8% del monto, más la comisión del cajero, y genera intereses desde el día del retiro",
+  "Las compras a meses sin intereses no generan cashback",
+  "La reposición de la tarjeta tiene comisión; el monto viene en la carátula de tu contrato, no en el sitio",
+  "Regigold está regulada por la PROFECO, según su sitio; no es un banco"
+ ],
+ "faq": [
+  {
+   "q": "¿DiDi Card cobra anualidad?",
+   "a": "No. DiDi la anuncia sin anualidad de por vida. La reposición de la tarjeta sí tiene comisión, según su contrato; el monto viene en la carátula."
+  },
+  {
+   "q": "¿Cuál es el CAT de DiDi Card?",
+   "a": "CAT promedio informativo de 133.9% sin IVA, calculado al 31 de agosto de 2026, con una tasa de interés promedio ponderada anual fija de 86.83%, según DiDi."
+  },
+  {
+   "q": "¿Cómo funciona el cashback de DiDi Card?",
+   "a": "Según DiDi, recibes 2% en supermercados, gasolineras y DiDi, y 6% en una categoría que tú eliges. Las compras a meses sin intereses no generan cashback."
+  },
+  {
+   "q": "¿Qué pasa si pago tarde la DiDi Card?",
+   "a": "Su contrato marca una comisión de $300 más IVA por cada pago tardío, y el saldo que no pagues genera intereses."
+  },
+  {
+   "q": "¿Quién otorga la DiDi Card?",
+   "a": "Regigold, S.A. de C.V., según el contrato. DiDi indica que Regigold y DiDi Pay, S.A. de C.V. están reguladas por la PROFECO. La tarjeta es Mastercard."
+  }
+ ],
+ "leyenda": "CAT promedio informativo 133.9% sin IVA. Fecha de cálculo: 31 de agosto de 2026. Tasa de interés promedio ponderada anual fija de 86.83%. Comisión anual $0. Sujeto a análisis crediticio. Crédito otorgado por Regigold, S.A. de C.V.",
+ "leyenda_corta": "CAT PROMEDIO 133.9% sin IVA. Informativo. Calculado al 31 de agosto de 2026.",
+ "notas": [],
+ "fuentes": [
+  {
+   "url": "https://didifinance.com/tarjeta-de-credito",
+   "txt": "didifinance.com: CAT, tasa, anualidad, cashback y empresas que ofrecen la tarjeta",
+   "tipo": "directa",
+   "fecha": "2026-12-17",
+   "claves": [
+    "133.9",
+    "86.83"
+   ],
+   "archivo": "https://web.archive.org/web/20261218022505/https://didifinance.com/tarjeta-de-credito"
+  },
+  {
+   "url": "https://web.didiglobal.com/mx/tarjeta-de-credito/contrato.pdf",
+   "txt": "DiDi: contrato de la DiDi Card (pago tardío, disposición de efectivo, acreditante)",
+   "tipo": "directa",
+   "fecha": "2026-12-17",
+   "claves": [
+    "Regigold"
+   ]
+  }
+ ],
+ "schema": {
+  "tipo": "CreditCard",
+  "monto_min": null,
+  "monto_max": null,
+  "plazo_min_dias": null,
+  "plazo_max_dias": null,
+  "cat_min": 133.9,
+  "cat_max": null,
+  "categoria": "Tarjeta de crédito"
+ },
+ "revisado": "2026-12-17",
+ "pendiente": "Falta el logo (se muestra el monograma). El monto de la reposición está solo en la carátula del contrato; DiDi no lo publica. Topes de cashback sin verificar.",
+ "para_quien": [
+  "sin_anualidad",
+  "cashback",
+  "msi"
+ ],
+ "alternativa": "",
+ "cambios": []
+}

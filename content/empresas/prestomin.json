@@ -1,0 +1,266 @@
+{
+  "slug": "prestomin",
+  "marca": "Prestomin",
+  "tipo": "prestamo",
+  "publicar": true,
+  "indexar": true,
+  "orden": 70,
+  "pagina": "",
+  "etiqueta": "Sin anticipos",
+  "logo": "/assets/logos/prestomin.webp",
+  "imagen": "",
+  "emisor_linea": "",
+  "producto": "Préstamo personal Prestomin",
+  "cta": "Solicitar en Prestomin",
+  "cta_sub": "",
+  "sitio": "https://www.prestomin.mx/",
+  "sitio_txt": "prestomin.mx",
+  "tracking_url": "https://track.s17y02n20c25.space/click?pid=455&offer_id=1355",
+  "sync": [
+    {
+      "oferta": 1355,
+      "modelo": "CPS",
+      "pago": "16 EUR (выданный займ)"
+    }
+  ],
+  "empresa": {
+    "razon_social": "SOFI Digital MX, S.A. de C.V.",
+    "figura": "Sociedad anónima",
+    "registro": "El 17 de diciembre de 2026 buscamos a SOFI Digital MX, S.A. de C.V. en el Registro Público de Contratos de Adhesión (RPCA) de la PROFECO y en el SIPRES de la CONDUSEF, que lista entidades financieras, y no obtuvimos resultados. Eso no prueba que no esté registrada. Su sitio no publica un número de registro.",
+    "domicilio": "Shakespeare 21, piso 5, despacho 501 B, col. Anzures, alcaldía Miguel Hidalgo, C.P. 11590, Ciudad de México",
+    "hermana": "lanu"
+  },
+  "titulo": "Prestomin: ¿es confiable y legal? Requisitos y costos · FinTienda",
+  "descripcion": "¿Prestomin es confiable y legal? Qué publica su sitio y qué hallamos en SIPRES y RPCA el 17 de diciembre de 2026. Requisitos, pagos y penalización por atraso.",
+  "h1": "Prestomin: qué es, requisitos, pagos y si es confiable",
+  "lead": "Prestomin es la marca de préstamos en línea de SOFI Digital MX, S.A. de C.V. Su simulador va de $500 a $35,000 pesos y, según su sitio, el préstamo se liquida en tu siguiente pago de nómina; no publica el CAT. El 17 de diciembre de 2026 no la encontramos en el SIPRES ni en el RPCA, lo que no prueba que no esté registrada.",
+  "datos": [
+    {
+      "dt": "Monto",
+      "dd": "$500 a $35,000",
+      "small": "según su simulador"
+    },
+    {
+      "dt": "Plazo",
+      "dd": "Hasta tu siguiente nómina",
+      "small": "según su sitio, se liquida en tu siguiente fecha de pago de nómina; se puede extender con un pago"
+    },
+    {
+      "dt": "CAT",
+      "dd": "No lo publica",
+      "small": "revísalo en la carátula del contrato"
+    },
+    {
+      "dt": "Anticipo",
+      "dd": "$0",
+      "small": "según su sitio, no pide pagos por adelantado"
+    }
+  ],
+  "costos": [
+    {
+      "dt": "CAT",
+      "dd": "No lo publica",
+      "small": "no lo vimos en su sitio; revísalo en la carátula del contrato antes de aceptar"
+    },
+    {
+      "dt": "Tasa de interés y comisiones",
+      "dd": "No las publica",
+      "small": "revísalas antes de aceptar"
+    },
+    {
+      "dt": "Atraso en el pago",
+      "dd": "2% diario",
+      "small": "penalización sobre el saldo total («balance total», en palabras de su sitio), según sus preguntas frecuentes"
+    },
+    {
+      "dt": "Extender la fecha de pago",
+      "dd": "Requiere un pago",
+      "small": "el «pago por extensión» se retira de forma automática de tu cuenta en tu fecha de corte; su sitio no publica el monto ni si se abona a tu deuda"
+    },
+    {
+      "dt": "Abonos a capital",
+      "dd": "Mayores a $100",
+      "small": "cada abono debe ser mayor a $100; las condiciones se consultan con servicio al cliente, según sus preguntas frecuentes"
+    },
+    {
+      "dt": "Anticipos",
+      "dd": "$0",
+      "small": "su sitio indica que no pide anticipos"
+    }
+  ],
+  "requisitos": [
+    "Tener de 21 a 70 años",
+    "INE (su sitio dice «INE / IFE») o pasaporte",
+    "CLABE interbancaria de una cuenta bancaria a tu nombre",
+    "Conectar tu información bancaria; su sitio dice que tu ingreso no tiene que ser por nómina",
+    "Indicar con qué frecuencia recibes tus ingresos: de eso depende tu fecha de pago"
+  ],
+  "bueno": [
+    "Montos de $500 a $35,000 en su simulador",
+    "Según su sitio, no pide anticipos",
+    "Según su sitio, tu ingreso no tiene que ser por nómina; pide identificación y conectar tu información bancaria",
+    "Varias formas de pago: ventanilla o Practicaja de BBVA, transferencia y tiendas con Paynet"
+  ],
+  "considerar": [
+    "Su sitio no publica el CAT, la tasa ni las comisiones: revísalos en la carátula del contrato antes de aceptar",
+    "Si te atrasas, su sitio indica una penalización de 2% diario sobre el saldo total",
+    "El plazo es corto: según su sitio, el préstamo se liquida en tu siguiente fecha de pago de nómina",
+    "Si extiendes la fecha, el pago por extensión se retira de forma automática de tu cuenta bancaria",
+    "Revisa tu historial: su sitio dice que la causa más común de rechazo es una respuesta negativa de las sociedades de información crediticia",
+    "El 17 de diciembre de 2026 no encontramos a la empresa en el SIPRES ni su contrato en el RPCA; eso no prueba que no esté registrada",
+    "Es la misma empresa que Lanu (SOFI Digital MX)"
+  ],
+  "faq": [
+    {
+      "q": "¿Prestomin es confiable?",
+      "a": "FinTienda no califica a las empresas; esto es lo que pudimos comprobar. Prestomin es una marca de SOFI Digital MX, S.A. de C.V., la misma empresa de Lanu. Su sitio publica teléfono y correo, y los términos y condiciones de la empresa dan un domicilio en la Ciudad de México. El 17 de diciembre de 2026 buscamos a la empresa en el SIPRES de la CONDUSEF, que lista entidades financieras, y su contrato en el RPCA de la PROFECO, y no obtuvimos resultados; eso no prueba que no esté registrada. Su sitio no publica el CAT, indica una penalización de 2% diario por atraso y dice que no pide anticipos. Antes de aceptar, pide la carátula del contrato con el CAT y el total a pagar; si no te la muestran, no firmes."
+    },
+    {
+      "q": "¿Prestomin es legal?",
+      "a": "No nos corresponde afirmarlo ni negarlo; te decimos qué encontramos. El préstamo lo otorga SOFI Digital MX, S.A. de C.V. El 17 de diciembre de 2026 buscamos «Prestomin» y «SOFI Digital» en el SIPRES de la CONDUSEF (registro de entidades financieras) y «SOFI Digital» en el RPCA de la PROFECO (contratos de adhesión): sin resultados. Una búsqueda sin resultados no demuestra que falte el registro. Antes de firmar, pídele a la empresa su número de registro y la carátula del contrato."
+    },
+    {
+      "q": "¿Qué requisitos pide Prestomin?",
+      "a": "Según su sitio: tener de 21 a 70 años, INE (su sitio dice «INE / IFE») o pasaporte y una CLABE interbancaria de una cuenta a tu nombre. Tu ingreso no tiene que ser por nómina, pero sí pide que conectes tu información bancaria y que indiques con qué frecuencia recibes tus ingresos."
+    },
+    {
+      "q": "¿Prestomin revisa el Buró de Crédito?",
+      "a": "Su sitio no lo dice con esas palabras. Indica que la causa más común de rechazo es una respuesta negativa de tu historial en las sociedades de información crediticia. En México esas sociedades son Buró de Crédito y Círculo de Crédito; el sitio no aclara cuál consulta."
+    },
+    {
+      "q": "¿Cuánto presta Prestomin?",
+      "a": "Su simulador va de $500 a $35,000 pesos. Según los términos de SOFI Digital MX, la empresa decide el monto después de analizar tu información. Si ya tienes un préstamo activo puedes pedir otro mientras no rebases tu límite; el nuevo monto se suma al vigente, según sus preguntas frecuentes."
+    },
+    {
+      "q": "¿Cuánto cuesta un préstamo de Prestomin?",
+      "a": "Su sitio no publica el CAT, la tasa ni las comisiones. Los términos de SOFI Digital MX solo dicen que el crédito, con comisiones, intereses y accesorios, se paga en la fecha señalada en la carátula del contrato o en el estado de cuenta. Pide la carátula y revisa el CAT y el total a pagar antes de aceptar. Si te atrasas, sus preguntas frecuentes indican una penalización de 2% diario sobre el saldo total."
+    },
+    {
+      "q": "¿En cuánto tiempo se paga?",
+      "a": "El préstamo se liquida en tu siguiente fecha de pago de nómina, según sus preguntas frecuentes. Puedes aplazar la fecha con un «pago por extensión», que Prestomin retira de forma automática de tu cuenta bancaria en tu fecha de corte. Su sitio no publica cuánto cuesta la extensión: pregúntalo antes de usarla. También puedes abonar a capital montos mayores a $100 para reducir tu deuda; las condiciones se consultan con servicio al cliente."
+    },
+    {
+      "q": "¿Qué pasa si me atraso en el pago?",
+      "a": "Sus preguntas frecuentes indican una penalización de 2% diario sobre el saldo total. Como referencia, 2% de un saldo de $2,000 son $40 por cada día de atraso. Es un cálculo de FinTienda, no una cifra de Prestomin, y supone que la penalización no se suma al saldo; su sitio no lo aclara. Si sabes que no vas a pagar a tiempo, avisa antes: su sitio ofrece extender la fecha de pago, lo que requiere un pago."
+    },
+    {
+      "q": "¿Cómo se paga un préstamo de Prestomin?",
+      "a": "Su sitio ofrece tres vías: ventanilla o Practicaja de BBVA con número de convenio y tu referencia, transferencia bancaria, y tiendas con Paynet (Walmart, Sam's Club, Bodega Aurrera, 7-Eleven, Farmacias del Ahorro, Extra y Circle K) con el código de barras de tu perfil. Usa solo los datos de pago que aparecen en tu perfil o en prestomin.mx y guarda tu comprobante: el pago puede tardar hasta 48 horas en reflejarse."
+    },
+    {
+      "q": "¿Qué bancos acepta Prestomin?",
+      "a": "Para la cuenta de tu préstamo, su sitio lista Afirme, Banamex, Banco Azteca, Banco del Bajío, BBVA, BanCoppel, Banjercito, Banorte, Banregio, HSBC, Inbursa, Invex, Mifel, Multiva, Santander y Scotiabank. La cuenta debe estar a tu nombre. Indica que por el momento no acepta tarjetas departamentales (menciona Bancoppel y Famsa) ni cuentas como Broxel, Saldazo o Sabadell."
+    },
+    {
+      "q": "¿Pide un pago por adelantado?",
+      "a": "Según su sitio, no: indica que no pide anticipos ni trabaja con intermediarios y que el préstamo se tramita en su página oficial, prestomin.mx. FinTienda no tramita ni cobra el préstamo: solo te lleva a ese sitio. Si alguien te pide dinero por adelantado a nombre de Prestomin, no pagues."
+    },
+    {
+      "q": "¿Cómo contacto a Prestomin?",
+      "a": "Su sitio publica el teléfono de servicio al cliente 55 85 26 40 07 y el correo info@prestomin.mx, de lunes a sábado de 9:00 a 18:00, y un teléfono de cobranza, 55 90 63 03 73, con el mismo horario."
+    },
+    {
+      "q": "¿Cómo verifico a Prestomin antes de solicitar?",
+      "a": "Busca la razón social (SOFI Digital MX, S.A. de C.V.) en el Registro Público de Contratos de Adhesión (RPCA) de la PROFECO, donde registran sus contratos las empresas comerciales que dan crédito. Entra solo desde prestomin.mx, lee la carátula del contrato (CAT y total a pagar) antes de aceptar y no deposites dinero por adelantado para «liberar» un préstamo. Nosotros no la encontramos el 17 de diciembre de 2026; si a ti tampoco te aparece, pide a la empresa su número de registro."
+    },
+    {
+      "q": "¿Quién otorga el préstamo?",
+      "a": "SOFI Digital MX, S.A. de C.V., la misma empresa que opera Lanu. FinTienda no otorga créditos."
+    }
+  ],
+  "leyenda": "Préstamos otorgados por SOFI Digital MX, S.A. de C.V. (Prestomin). El sitio de Prestomin no publica el CAT, la tasa de interés ni las comisiones. Los términos y condiciones de SOFI Digital MX publicados en lanu.mx indican que el crédito, con comisiones, intereses y accesorios, se paga en la fecha señalada en la carátula del contrato o en el estado de cuenta.",
+  "leyenda_corta": "Su sitio no publica el CAT ni las comisiones: revísalos en la carátula del contrato.",
+  "notas": [],
+  "fuentes": [
+    {
+      "url": "https://www.prestomin.mx/",
+      "txt": "prestomin.mx: simulador, anticipos y contacto",
+      "tipo": "directa",
+      "fecha": "2026-12-19",
+      "claves": [
+        "sin anticipo",
+        "55 85 26 40 07",
+        "SOFI DIGITAL"
+      ],
+      "archivo": "https://web.archive.org/web/20261218022524/https://www.prestomin.mx/"
+    },
+    {
+      "url": "https://www.prestomin.mx/como-pagar-tu-prestamo",
+      "txt": "prestomin.mx: cómo funciona el préstamo (requisitos, bancos aceptados y formas de pago)",
+      "tipo": "directa",
+      "fecha": "2026-12-19",
+      "claves": [
+        "21 a 70 años",
+        "Clabe interbancaria",
+        "Paynet"
+      ],
+      "archivo": "https://web.archive.org/web/20261219190757/https://www.prestomin.mx/como-pagar-tu-prestamo"
+    },
+    {
+      "url": "https://www.prestomin.mx/preguntas-frecuentes",
+      "txt": "prestomin.mx: preguntas frecuentes (penalización, plazo, pagos y rechazo)",
+      "tipo": "directa",
+      "fecha": "2026-12-19",
+      "claves": [
+        "2% diario",
+        "48 horas",
+        "anticipos",
+        "historial crediticio"
+      ],
+      "archivo": "https://web.archive.org/web/20261218022454/https://www.prestomin.mx/preguntas-frecuentes"
+    },
+    {
+      "url": "https://www.lanu.mx/documents/terminos-y-condiciones.pdf",
+      "txt": "Términos y condiciones de SOFI Digital MX (Lanu / Prestomin): razón social y domicilio",
+      "tipo": "directa",
+      "fecha": "2026-12-17",
+      "claves": [
+        "SOFI Digital"
+      ],
+      "archivo": "https://web.archive.org/web/20261218023320/https://www.lanu.mx/documents/terminos-y-condiciones.pdf"
+    },
+    {
+      "url": "https://rpca.profeco.gob.mx/",
+      "txt": "PROFECO: Registro Público de Contratos de Adhesión, RPCA (consulta del 17 de diciembre de 2026)",
+      "tipo": "buscador",
+      "consulta": "en «Por Razón Social» escribe «SOFI DIGITAL» y pulsa «Buscar».",
+      "fecha": "2026-12-17",
+      "capturas": [
+        {
+          "src": "/assets/evidencia/prestomin/2026-12-17-rpca-sofi-digital.png",
+          "txt": "RPCA de la PROFECO, búsqueda por razón social «SOFI DIGITAL»: sin resultados. Captura del 17 de diciembre de 2026, 20:21 h (Ciudad de México)."
+        }
+      ]
+    },
+    {
+      "url": "https://webapps.condusef.gob.mx/SIPRES/jsp/pub/index.jsp",
+      "txt": "CONDUSEF: SIPRES, registro de entidades financieras (consulta del 17 de diciembre de 2026)",
+      "tipo": "buscador",
+      "consulta": "abre «Buscar Instituciones» y escribe «Prestomin» o «SOFI Digital».",
+      "fecha": "2026-12-17",
+      "capturas": [
+        {
+          "src": "/assets/evidencia/prestomin/2026-12-17-sipres-prestomin.png",
+          "txt": "SIPRES, búsqueda «prestomin»: 0 resultados. Captura del 17 de diciembre de 2026, 20:19 h (Ciudad de México)."
+        },
+        {
+          "src": "/assets/evidencia/prestomin/2026-12-17-sipres-sofi-digital.png",
+          "txt": "SIPRES, búsqueda «sofi digital»: 0 resultados. Captura del 17 de diciembre de 2026, 20:20 h (Ciudad de México)."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "tipo": "LoanOrCredit",
+    "monto_min": 500,
+    "monto_max": 35000,
+    "plazo_min_dias": null,
+    "plazo_max_dias": null,
+    "cat_min": null,
+    "cat_max": null,
+    "categoria": ""
+  },
+  "revisado": "2026-12-19",
+  "pendiente": "",
+  "fuentes_nota": "Sitio de Prestomin revisado el 19 de diciembre de 2026; registros consultados el 17 de diciembre de 2026."
+}

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<!--ft:gtm--><script>(function(w,d,s,l,i){var ls=null;try{ls=w.localStorage}catch(e){}try{var u=new URL(location.href),q=u.searchParams.get('interno');if(q!==null){if(q==='0')ls.removeItem('ft_interno');else ls.setItem('ft_interno','1');u.searchParams.delete('interno');history.replaceState(history.state,'',u.pathname+u.search+u.hash)}}catch(e){}try{if(ls.getItem('ft_medicion')==='no'){var h=location.hostname.replace(/^www\./,'');d.cookie.split(';').forEach(function(c){var n=c.split('=')[0].trim();if(/^_(ga|gcl|gac)/.test(n))['',';domain='+h,';domain=.'+h].forEach(function(x){d.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/'+x})});return}}catch(e){}if(!/(^|\.)fintienda\.mx$/.test(location.hostname)||navigator.webdriver)return;w[l]=w[l]||[];try{if(ls.getItem('ft_interno')==='1'){w[l].push({traffic_type:'internal'});w[l].push(function(){return arguments}('set',{traffic_type:'internal'}))}}catch(e){}w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-MDC8MXWF');</script><!--/ft:gtm-->
+<!--ft:gclk--><script>(function(w,d){var K="ft_gclk",N=["gclid","gbraid","wbraid"],R=/^[A-Za-z0-9_-]{1,200}$/;
+var st=function(){try{return w.localStorage}catch(e){return null}},off=function(){var s=st();try{return !s||s.getItem("ft_medicion")==="no"}catch(e){return true}};
+var pick=function(o){var r={},n=0;N.forEach(function(k){var v=o&&o[k];if(v&&R.test(v)){r[k]=v;n++}});return n?r:null};
+var kept=function(){var s=st();try{var v=JSON.parse(s.getItem(K)||"null");if(v&&Date.now()-v.t<7776e6)return pick(v);s.removeItem(K)}catch(e){}return null};
+w.ftGclk=function(u){if(off()){try{st().removeItem(K)}catch(e){}return {}}return pick(u)||kept()||{}};
+try{if(off())st()&&st().removeItem(K);else{var q=new URLSearchParams(location.search),u={};N.forEach(function(k){u[k]=q.get(k)});u=pick(u);if(u){u.t=Date.now();st().setItem(K,JSON.stringify(u))}else kept()}}catch(e){}
+d.addEventListener("click",function(ev){var a=ev.target.closest&&ev.target.closest("a[href]");if(!a)return;try{var l=new URL(a.href,location.href);
+if(l.origin!==location.origin||!/^\/go\//.test(l.pathname)||N.some(function(k){return l.searchParams.get(k)}))return;
+var g=w.ftGclk({});N.forEach(function(k){if(g[k])l.searchParams.set(k,g[k])});if(N.some(function(k){return g[k]}))a.href=l.toString()}catch(e){}},true);
+})(window,document);</script><!--/ft:gclk-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cómo revisamos los datos de cada producto · FinTienda</title>
+<meta name="description" content="De dónde salen los datos de FinTienda: sitios de cada empresa y registros de la CONDUSEF y la PROFECO. Qué revisamos de tarjetas, préstamos y cuentas.">
+<link rel="canonical" href="https://fintienda.mx/metodologia/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="Equipo FinTienda">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FinTienda">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Cómo revisamos los datos de cada producto">
+<meta property="og:description" content="De dónde salen los datos de FinTienda: sitios de cada empresa y registros de la CONDUSEF y la PROFECO. Qué revisamos de tarjetas, préstamos y cuentas.">
+<meta property="og:url" content="https://fintienda.mx/metodologia/">
+<meta property="og:image" content="https://fintienda.mx/assets/og-fintienda.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="text/markdown" title="llms.txt" href="https://fintienda.mx/llms.txt">
+<link rel="preload" href="/assets/fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fintienda.css?v=3f1a43e627">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="FinTienda, inicio">
+      <svg viewBox="0 0 28 28" aria-hidden="true"><g transform="rotate(-18 14 14)"><path d="M6 9.2 11.2 4h11.3A1.5 1.5 0 0 1 24 5.5v17a1.5 1.5 0 0 1-1.5 1.5H11.2L6 18.8z" fill="#FFC93C" stroke="#13241D" stroke-width="1.8" stroke-linejoin="round"/><circle cx="11" cy="14" r="1.9" fill="#fff" stroke="#13241D" stroke-width="1.6"/></g></svg>
+      <b><span>Fin</span>Tienda</b>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a class="hide-sm" href="/tarjetas/">Tarjetas de crédito</a>
+      <a class="hide-sm" href="/prestamos/">Préstamos</a>
+      <a class="hide-sm" href="/cuentas/">Cuentas</a>
+      <a href="/blog/">Blog</a>
+      <a href="/#preguntas">Ayuda</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Ruta"><a href="/">Inicio</a><span aria-hidden="true">/</span><span aria-current="page">Cómo revisamos los datos</span></nav>
+      <span class="tag eyebrow"><time datetime="2026-12-17">Actualizado el 17 de diciembre de 2026</time></span>
+      <h1>Cómo reunimos y revisamos los datos</h1>
+      <p class="lead">Cada cifra que mostramos de una tarjeta, un préstamo o una cuenta viene de la empresa que lo ofrece o de un registro oficial, y lleva la fecha en que la revisamos. Si no pudimos confirmar un dato, lo dejamos en blanco en lugar de estimarlo.</p>
+    </div>
+  </section>
+  <hr class="divider">
+
+  <section class="sec">
+    <div class="wrap"><div class="prose">
+      <h2>¿De dónde salen los datos?</h2>
+      <p>Usamos cuatro fuentes:</p>
+      <ul>
+        <li><b>El sitio oficial de cada empresa</b> y los documentos que publica: CAT, tasas, comisiones, montos, plazos y requisitos.</li>
+        <li><b>El Registro de Contratos de Adhesión (RECA) de la <a href="https://www.condusef.gob.mx/" rel="noopener">CONDUSEF</a></b>, donde bancos, SOFOM y otras entidades financieras inscriben sus contratos.</li>
+        <li><b>El <a href="https://webapps.condusef.gob.mx/SIPRES/jsp/pub/index.jsp" rel="noopener">Sistema de Registro de Prestadores de Servicios Financieros (SIPRES) de la CONDUSEF</a></b>, donde aparecen las entidades financieras y su estatus.</li>
+        <li><b>El <a href="https://rpca.profeco.gob.mx/" rel="noopener">Registro Público de Contratos de Adhesión (RPCA) de la PROFECO</a></b>, donde lo hacen las tiendas departamentales y otras empresas que dan crédito sin ser entidades financieras.</li>
+      </ul>
+      <p>Con los registros confirmamos que la empresa existe y que su contrato está inscrito. Las cifras de cada producto las tomamos de la empresa y enlazamos la página de donde salen.</p>
+
+      <h2>¿Cómo puedes comprobar lo que decimos?</h2>
+      <p>En la sección «Fuentes» de cada ficha hay dos tipos de enlace:</p>
+      <ul>
+        <li><b>Enlace directo.</b> Abre la página o el documento donde está el dato. Cuando podemos, añadimos una copia archivada en web.archive.org, por si la empresa cambia su página después.</li>
+        <li><b>Registro con buscador.</b> El SIPRES y el RPCA no tienen una página por empresa, solo un buscador. Ahí te decimos qué escribir para repetir la consulta y mostramos una captura de pantalla del resultado, con fecha y hora.</li>
+      </ul>
+      <p>Si decimos que no encontramos a una empresa en un registro, eso describe el resultado de esa consulta en esa fecha: la empresa puede inscribirse después o aparecer con otro nombre.</p>
+
+      <h2>¿Qué revisamos de cada tarjeta?</h2>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Dato</th><th>Qué te dice</th></tr></thead>
+          <tbody>
+            <tr><td>CAT promedio</td><td>El Costo Anual Total sin IVA: reúne intereses y comisiones en un porcentaje para comparar créditos. Cada emisor lo calcula con la metodología del <a href="https://www.banxico.org.mx/CATWebTarjetas/" rel="noopener">Banco de México</a>.</td></tr>
+            <tr><td>Tasa de interés anual</td><td>Lo que pagas por financiarte si no cubres el total de tu estado de cuenta.</td></tr>
+            <tr><td>Anualidad y comisiones</td><td>Lo que cuesta tener la tarjeta, aunque no la uses.</td></tr>
+            <tr><td>Ingreso y edad mínimos</td><td>Los requisitos que pide el emisor para solicitarla.</td></tr>
+            <tr><td>Historial crediticio</td><td>Si necesitas historial en el buró de crédito para que te la den.</td></tr>
+            <tr><td>Red</td><td>Visa, Mastercard, American Express o una red propia de la tienda.</td></tr>
+            <tr><td>Tipo de emisor</td><td>Si es un banco, una SOFOM, una cooperativa o una empresa no financiera, según el registro donde aparece.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>¿Qué revisamos de cada préstamo?</h2>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Dato</th><th>Qué te dice</th></tr></thead>
+          <tbody>
+            <tr><td>Monto y plazo</td><td>Cuánto puedes pedir y en cuánto tiempo pagas.</td></tr>
+            <tr><td>CAT</td><td>El costo total del crédito en un porcentaje anual, sin IVA. En préstamos de pocos días o semanas suele ser muy alto porque se anualiza.</td></tr>
+            <tr><td>Tasa de interés y comisiones</td><td>Lo que pagas por el dinero prestado: intereses, comisión por apertura u otras.</td></tr>
+            <tr><td>Tasa moratoria</td><td>Lo que te cobran de más si pagas tarde.</td></tr>
+            <tr><td>Requisitos</td><td>Edad, identificación, cuenta bancaria o ingresos que pide la empresa.</td></tr>
+            <tr><td>Quién presta</td><td>La razón social, si es una entidad financiera (por ejemplo, una SOFOM) o una empresa comercial, y dónde registra sus contratos.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>¿Qué revisamos de cada cuenta?</h2>
+      <p>Las comisiones, lo que necesitas para abrirla y quién guarda tu dinero: un banco, una institución de fondos de pago electrónico u otra entidad. Si los fondos no tienen garantía del gobierno, lo decimos.</p>
+
+      <h2>¿Y si una empresa no publica un dato?</h2>
+      <p>Lo decimos en su ficha; por ejemplo, «No lo publica» en el lugar del CAT. Antes de aceptar un crédito, pide el CAT, las comisiones y el total a pagar: la empresa debe darlos en la carátula del contrato.</p>
+
+      <h2>¿Todas las empresas son entidades financieras?</h2>
+      <p>No. Algunas que prestan dinero son empresas comerciales: no las supervisa la CNBV y registran sus contratos en la PROFECO. En cada ficha indicamos el tipo de empresa y el registro que encontramos.</p>
+
+      <h2>¿Cómo sé qué tan reciente es un dato?</h2>
+      <p>Junto a cada producto mostramos la fecha en que revisamos su información por última vez. Volvemos a revisar una ficha cuando la empresa anuncia cambios y, como máximo, cada seis meses.</p>
+
+      <h2>¿Qué significan las etiquetas?</h2>
+      <p>Resumen un rasgo del producto según sus datos publicados; por ejemplo, «Cero Anualidad» si no cobra anualidad, o «Plazos de 3 a 12 meses». No son una calificación.</p>
+
+      <h2>¿Quién escribe y revisa?</h2>
+      <p>Las fichas y las guías las prepara el equipo editorial de FinTienda. Cada dato lleva su fuente y la fecha en que lo revisamos. Si encuentras un error, escríbenos desde <a href="/contacto/">Contacto</a> y lo corregimos.</p>
+
+      <h2>¿Cómo ordenamos las listas?</h2>
+      <p>Las selecciones, como la de <a href="/tarjetas/sin-anualidad/">tarjetas sin anualidad</a>, se ordenan por CAT promedio, de menor a mayor. Con el mismo CAT, y en el buscador de tarjetas con el mismo puntaje, mostramos primero los productos de empresas con las que trabajamos. Ninguna lista es una recomendación ni un ranking de «los mejores»: cada página explica su criterio.</p>
+
+      <h2>¿Qué no hacemos?</h2>
+      <ul>
+        <li>No publicamos calificaciones ni rankings de «los mejores» productos.</li>
+        <li>No copiamos los textos de las empresas: tomamos los datos y enlazamos la fuente.</li>
+        <li>No estimamos cifras: si un dato no está confirmado, lo dejamos vacío.</li>
+        <li>No aprobamos solicitudes ni otorgamos créditos: cada empresa evalúa y decide.</li>
+      </ul>
+    </div></div>
+  </section>
+
+  <section class="sec white">
+    <div class="wrap"><div class="prose">
+      <h2>Fuentes</h2>
+      <ul class="sources">
+        <li><a href="https://www.condusef.gob.mx/" rel="noopener">CONDUSEF</a>: Registro de Contratos de Adhesión (RECA).</li>
+        <li><a href="https://rpca.profeco.gob.mx/" rel="noopener">PROFECO</a>: Registro Público de Contratos de Adhesión (RPCA).</li>
+        <li><a href="https://www.banxico.org.mx/CATWebTarjetas/" rel="noopener">Banco de México</a>: calculadora del CAT para tarjetas de crédito.</li>
+      </ul>
+    </div></div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="FinTienda, inicio"><svg viewBox="0 0 28 28" aria-hidden="true"><g transform="rotate(-18 14 14)"><path d="M6 9.2 11.2 4h11.3A1.5 1.5 0 0 1 24 5.5v17a1.5 1.5 0 0 1-1.5 1.5H11.2L6 18.8z" fill="#FFC93C" stroke="#13241D" stroke-width="1.8" stroke-linejoin="round"/><circle cx="11" cy="14" r="1.9" fill="#fff" stroke="#13241D" stroke-width="1.6"/></g></svg><b><span>Fin</span>Tienda</b></a>
+    <p class="about">FinTienda es un marketplace de productos financieros. No somos un banco ni una institución financiera y no otorgamos créditos. Cada empresa evalúa y aprueba sus solicitudes.</p>
+    <nav class="links" aria-label="Sobre FinTienda"><!--ft:hubs--><a href="/tarjetas/">Tarjetas de crédito</a><a href="/prestamos/">Préstamos</a><a href="/cuentas/">Cuentas</a><!--/ft:hubs--><a href="/acerca-de/">Acerca de nosotros</a><a href="/metodologia/">Cómo revisamos los datos</a><a href="/como-funciona/">Cómo funciona FinTienda</a><a href="/contacto/">Contacto</a><a href="/privacidad/">Aviso de privacidad</a><a href="/#preguntas">Preguntas frecuentes</a></nav>
+    <p>© 2026 FinTienda. Operado por Consultores Punto Central, S.A.P.I. de C.V., Ciudad de México.</p>
+  </div>
+</footer>
+<!--ft:gtm--><div class="cookie" id="cookie" hidden role="region" aria-label="Aviso de cookies">
+  <p>Usamos cookies para medir las visitas y para mostrar y medir nuestra publicidad. Detalles en el <a href="/privacidad/">Aviso de Privacidad</a>.</p>
+  <div><button type="button" class="btn" id="ck-ok">Entendido</button><button type="button" class="linkbtn" id="ck-no">No medir mi visita</button></div>
+</div>
+<script>(function(){var c=document.getElementById("cookie"),get=function(k){try{return localStorage.getItem(k)}catch(e){return "x"}},set=function(k,v){try{localStorage.setItem(k,v)}catch(e){}};
+if(get("ft_cookies"))return;c.hidden=false;
+document.getElementById("ck-ok").onclick=function(){set("ft_cookies","ok");c.hidden=true};
+document.getElementById("ck-no").onclick=function(){set("ft_cookies","no");set("ft_medicion","no");try{localStorage.removeItem("ft_gclk")}catch(e){}c.hidden=true};})();</script><!--/ft:gtm-->
+</body>
+</html>

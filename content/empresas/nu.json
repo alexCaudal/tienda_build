@@ -1,0 +1,157 @@
+{
+  "slug": "nu",
+  "marca": "Nu",
+  "tipo": "tarjeta",
+  "publicar": true,
+  "indexar": true,
+  "orden": 50,
+  "pagina": "",
+  "etiqueta": "Sin anualidad",
+  "logo": "/assets/logos/nu.webp",
+  "imagen": "",
+  "emisor_linea": "",
+  "producto": "Tarjeta de Crédito Nu",
+  "cta": "Solicitar en Nu",
+  "cta_sub": "",
+  "sitio": "https://nubank.com.mx/credito/",
+  "sitio_txt": "nubank.com.mx",
+  "tracking_url": "",
+  "sync": [],
+  "empresa": {
+    "razon_social": "Nubank, S.A., Institución de Banca Múltiple",
+    "figura": "Banco autorizado y supervisado por la CNBV, según su sitio",
+    "registro": "Según su sitio, entidad financiera autorizada y supervisada por la CNBV bajo la Ley de Instituciones de Crédito.",
+    "domicilio": "Manuel Ávila Camacho 201, piso 9, col. Polanco I Sección, C.P. 11510, Miguel Hidalgo, Ciudad de México",
+    "hermana": ""
+  },
+  "titulo": "Tarjeta de Crédito Nu: CAT, anualidad y requisitos · FinTienda",
+  "descripcion": "Tarjeta de Crédito Nu Mastercard sin anualidad: CAT promedio ponderado 150.1% sin IVA, tasa fija de 94.6% y requisitos (identificación y selfie).",
+  "h1": "Tarjeta de Crédito Nu",
+  "lead": "La Tarjeta de Crédito Nu es una Mastercard sin anualidad que solicitas desde el sitio o la app de Nubank con tu identificación y una selfie. Su CAT promedio ponderado es de 150.1% sin IVA y su tasa fija anual promedio ponderada, de 94.6% sin IVA, según Nubank.",
+  "datos": [
+    {
+      "dt": "Anualidad",
+      "dd": "$0",
+      "small": "comisión anual"
+    },
+    {
+      "dt": "CAT promedio",
+      "dd": "150.1%",
+      "small": "ponderado, sin IVA, informativo"
+    },
+    {
+      "dt": "Tasa de interés",
+      "dd": "94.6%",
+      "small": "fija anual, sin IVA"
+    },
+    {
+      "dt": "Red",
+      "dd": "Mastercard",
+      "small": "también en Apple Pay y Billetera de Google"
+    }
+  ],
+  "costos": [
+    {
+      "dt": "Comisión anual",
+      "dd": "$0"
+    },
+    {
+      "dt": "Uso mínimo",
+      "dd": "$0",
+      "small": "sin penalización"
+    },
+    {
+      "dt": "Reposición",
+      "dd": "$0",
+      "small": "si la pierdes o te la roban"
+    },
+    {
+      "dt": "Compras diferidas",
+      "dd": "Cargo adicional",
+      "small": "ves el total en la app antes de aceptar"
+    }
+  ],
+  "requisitos": [
+    "Ser mayor de edad y vivir en México",
+    "INE, pasaporte o tarjeta de residencia vigente, y una selfie",
+    "Autorizar la consulta de tu historial crediticio; en algunos casos, comprobante de domicilio"
+  ],
+  "bueno": [
+    "Sin anualidad, sin penalización por uso mínimo y sin cobro por reposición",
+    "Eliges en la app el día de tu fecha límite de pago",
+    "Meses sin intereses y Plan de Pagos Fijos desde la app",
+    "Puedes adelantar pagos sin penalización"
+  ],
+  "considerar": [
+    "CAT promedio ponderado de 150.1% sin IVA: paga el total cada mes para no generar intereses",
+    "Las compras diferidas tienen un cargo adicional",
+    "Nubank consulta tu historial crediticio con tu permiso"
+  ],
+  "faq": [
+    {
+      "q": "¿La Tarjeta de Crédito Nu cobra anualidad?",
+      "a": "No. Nubank publica una comisión anual de $0, sin penalizaciones por uso mínimo y sin cobro por reposición si la pierdes o te la roban."
+    },
+    {
+      "q": "¿Cuál es el CAT de la Tarjeta de Crédito Nu?",
+      "a": "CAT promedio ponderado de 150.1% sin IVA, con una tasa fija anual promedio ponderada de 94.6% sin IVA. Nubank lo calculó el 13 de agosto de 2026, para fines informativos y de comparación; la oferta es vigente del 8 de octubre de 2026 al 9 de febrero de 2027."
+    },
+    {
+      "q": "¿Qué necesito para solicitarla?",
+      "a": "Ser mayor de edad y vivir en México, tu INE, pasaporte o tarjeta de residencia vigente y una selfie. Nubank calcula tu CURP y RFC con tus datos, en algunos casos pide comprobante de domicilio y te pide permiso para consultar tu historial crediticio."
+    },
+    {
+      "q": "¿Quién emite la Tarjeta de Crédito Nu?",
+      "a": "Nubank, S.A., Institución de Banca Múltiple, que según su sitio está autorizada y supervisada por la CNBV."
+    }
+  ],
+  "leyenda": "CAT Promedio Ponderado 150.1% sin IVA. Tasa de Interés Fija Anual Promedio Ponderada 94.6% sin IVA. Comisión Anual $0. Vigencia de la oferta del 8 de octubre de 2026 al 9 de febrero de 2027. Estos valores son para fines informativos y de comparación exclusivamente. CAT calculado el 13 de agosto de 2026. Producto de Nubank, S.A., Institución de Banca Múltiple.",
+  "leyenda_corta": "CAT PROMEDIO PONDERADO 150.1% sin IVA. Informativo. Oferta vigente al 9 de febrero de 2027.",
+  "notas": [],
+  "fuentes": [
+    {
+      "url": "https://nubank.com.mx/credito/",
+      "txt": "nubank.com.mx: comisiones, requisitos, beneficios y CAT",
+      "tipo": "directa",
+      "claves": [
+        "150.1%",
+        "94.6%",
+        "9 de febrero de 2027"
+      ],
+      "fecha": "2026-12-18",
+      "archivo": "https://web.archive.org/web/20261218065448/https://nubank.com.mx/credito/"
+    },
+    {
+      "url": "https://nubank.com.mx/cat/",
+      "txt": "nubank.com.mx: CAT, tasa y vigencia de la oferta",
+      "tipo": "directa",
+      "claves": [
+        "150.1%",
+        "94.6%",
+        "9 de febrero de 2027",
+        "8 de octubre de 2026",
+        "13 de agosto de 2026"
+      ],
+      "fecha": "2026-12-18",
+      "archivo": "https://web.archive.org/web/20261218065548/https://nubank.com.mx/cat/"
+    }
+  ],
+  "schema": {
+    "tipo": "CreditCard",
+    "monto_min": null,
+    "monto_max": null,
+    "plazo_min_dias": null,
+    "plazo_max_dias": null,
+    "cat_min": 150.1,
+    "cat_max": null,
+    "categoria": "Tarjeta de crédito"
+  },
+  "revisado": "2026-12-10",
+  "pendiente": "",
+  "para_quien": [
+    "sin_anualidad",
+    "msi"
+  ],
+  "alternativa": "",
+  "cambios": []
+}

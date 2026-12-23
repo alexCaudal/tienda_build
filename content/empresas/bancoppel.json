@@ -1,0 +1,158 @@
+{
+  "slug": "bancoppel",
+  "marca": "BanCoppel",
+  "tipo": "tarjeta",
+  "publicar": true,
+  "indexar": true,
+  "orden": 20,
+  "pagina": "",
+  "etiqueta": "Sin anualidad",
+  "logo": "/assets/logos/bancoppel.webp",
+  "imagen": "",
+  "emisor_linea": "",
+  "producto": "Tarjeta de Crédito BanCoppel",
+  "cta": "Solicitar en BanCoppel",
+  "cta_sub": "",
+  "sitio": "https://www.bancoppel.com/descubre-mas/tarjeta-de-credito-bancoppel/index.html",
+  "sitio_txt": "bancoppel.com",
+  "tracking_url": "https://track.s17y02n20c25.space/click?pid=455&offer_id=1267",
+  "sync": [
+    {
+      "oferta": 1267,
+      "modelo": "CPL",
+      "pago": "270 MXN (одобренная кредитная карта)"
+    }
+  ],
+  "empresa": {
+    "razon_social": "BanCoppel, S.A., Institución de Banca Múltiple",
+    "figura": "Banco (institución de banca múltiple)",
+    "registro": "Banco. Atiende aclaraciones en su Unidad Especializada de Atención a Usuarios (une@bancoppel.com) y en la CONDUSEF.",
+    "domicilio": "",
+    "hermana": ""
+  },
+  "titulo": "Tarjeta de Crédito BanCoppel: CAT, anualidad y requisitos · FinTienda",
+  "descripcion": "Tarjeta de Crédito BanCoppel Visa sin anualidad: CAT promedio 96.9% sin IVA, tasa de 70.4% y requisitos para solicitarla en línea o en sucursal.",
+  "h1": "Tarjeta de Crédito BanCoppel",
+  "lead": "La Tarjeta de Crédito BanCoppel es una Visa sin anualidad: la comisión por administración es de $0 sin IVA. Tiene un CAT promedio de 96.9% sin IVA y una tasa de interés fija de 70.4% sin IVA, según BanCoppel. La solicitas en línea con tu INE o en sucursal.",
+  "datos": [
+    {
+      "dt": "Anualidad",
+      "dd": "$0",
+      "small": "comisión por administración, sin IVA"
+    },
+    {
+      "dt": "CAT promedio",
+      "dd": "96.9%",
+      "small": "sin IVA, informativo"
+    },
+    {
+      "dt": "Tasa de interés",
+      "dd": "70.4%",
+      "small": "ordinaria anual fija, sin IVA"
+    },
+    {
+      "dt": "Red",
+      "dd": "Visa",
+      "small": "tarjeta sin datos impresos"
+    }
+  ],
+  "costos": [
+    {
+      "dt": "Comisión por administración",
+      "dd": "$0",
+      "small": "del titular, sin IVA"
+    },
+    {
+      "dt": "Tarjetas adicionales",
+      "dd": "Hasta 2",
+      "small": "sin anualidad"
+    },
+    {
+      "dt": "Disposición de efectivo",
+      "dd": "Comisión preferencial",
+      "small": "en cajeros Afirme, Scotiabank y BanBajío; el monto no está en la página"
+    }
+  ],
+  "requisitos": [
+    "Tener 18 años o más",
+    "INE para solicitarla en línea",
+    "En sucursal: identificación oficial y comprobante de domicilio; el de ingresos es opcional"
+  ],
+  "bueno": [
+    "Sin anualidad, y hasta 2 tarjetas adicionales sin anualidad",
+    "Meses sin intereses en comercios participantes",
+    "1% en Dinero Electrónico Coppel Max al comprar $500 o más en el periodo (aplican términos)",
+    "Pago sin contacto en Metro y Metrobús de la CDMX"
+  ],
+  "considerar": [
+    "CAT promedio de 96.9% sin IVA: paga el total cada mes para no generar intereses",
+    "El CAT publicado vence el 31 de diciembre de 2026; revisa el vigente en bancoppel.com",
+    "Para usar la banca electrónica debes contratar los servicios digitales en la app o en sucursal"
+  ],
+  "faq": [
+    {
+      "q": "¿La Tarjeta de Crédito BanCoppel cobra anualidad?",
+      "a": "No. BanCoppel publica una comisión por administración de tarjeta del titular de $0 sin IVA, y puedes pedir hasta 2 tarjetas adicionales sin anualidad."
+    },
+    {
+      "q": "¿Cuál es el CAT de la Tarjeta de Crédito BanCoppel?",
+      "a": "CAT promedio de 96.9% sin IVA, con una tasa de interés ordinaria promedio ponderada anual fija de 70.4% sin IVA. BanCoppel lo calculó el 30 de junio de 2026, para fines informativos y de comparación, y es vigente del 1 de agosto al 31 de diciembre de 2026."
+    },
+    {
+      "q": "¿Qué necesito para solicitarla?",
+      "a": "Tener 18 años o más. En línea te pide tu INE; en sucursal, una identificación oficial vigente y un comprobante de domicilio. El comprobante de ingresos es opcional."
+    },
+    {
+      "q": "¿Cuándo pago mi tarjeta?",
+      "a": "La fecha de corte es el día 20 de cada mes y la fecha límite de pago, el 16 del mes siguiente: tienes hasta 26 días para pagar sin generar intereses. Puedes pagar en la app, en sucursal, por transferencia, en OXXO, en Tiendas Coppel y en 7-Eleven."
+    }
+  ],
+  "leyenda": "Tasa de interés ordinaria promedio ponderada anual fija de 70.4% sin IVA. CAT (Costo Anual Total) PROMEDIO 96.9% sin IVA. Comisión por administración de tarjeta del titular: $0.00 sin IVA. Para fines informativos y de comparación exclusivamente. Fecha de cálculo del CAT: 30 de junio de 2026. Fecha de vigencia del CAT: del 1 de agosto de 2026 al 31 de diciembre de 2026. Vigencia del cálculo del CAT no mayor a 6 meses. Producto de BanCoppel, S.A., Institución de Banca Múltiple.",
+  "leyenda_corta": "CAT PROMEDIO 96.9% sin IVA. Informativo. Vigente al 31 de diciembre de 2026.",
+  "notas": [],
+  "fuentes": [
+    {
+      "url": "https://www.bancoppel.com/descubre-mas/tarjeta-de-credito-bancoppel/index.html",
+      "txt": "bancoppel.com: beneficios, requisitos, costos, CAT y fechas de pago",
+      "tipo": "directa",
+      "claves": [
+        "96.9%",
+        "70.4%",
+        "30 de junio de 2026",
+        "31 de diciembre de 2026"
+      ],
+      "fecha": "2026-12-18",
+      "archivo": "https://web.archive.org/web/20261218065029/https://www.bancoppel.com/descubre-mas/tarjeta-de-credito-bancoppel/index.html"
+    },
+    {
+      "url": "https://www.banxico.org.mx/tarjetascat/TarjetasCl%C3%A1sicas4500.pdf",
+      "txt": "Banxico: comparativo de tarjetas clásicas y básicas, datos a junio de 2026",
+      "tipo": "directa",
+      "claves": [
+        "Tarjeta de Crédito BanCoppel",
+        "junio de 2026"
+      ],
+      "fecha": "2026-12-18",
+      "archivo": "https://web.archive.org/web/20261218065206/https://www.banxico.org.mx/tarjetascat/TarjetasCl%C3%A1sicas4500.pdf"
+    }
+  ],
+  "schema": {
+    "tipo": "CreditCard",
+    "monto_min": null,
+    "monto_max": null,
+    "plazo_min_dias": null,
+    "plazo_max_dias": null,
+    "cat_min": 96.9,
+    "cat_max": null,
+    "categoria": "Tarjeta de crédito clásica"
+  },
+  "revisado": "2026-12-10",
+  "pendiente": "Обновить CAT после 31.12.2026 (вигенсия CAT заканчивается).",
+  "para_quien": [
+    "sin_comprobante",
+    "sin_anualidad",
+    "msi"
+  ],
+  "alternativa": "",
+  "cambios": []
+}

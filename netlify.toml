@@ -1,0 +1,36 @@
+# Каждый коммит в main (в том числе из админки /admin/) → Netlify запускает сборку и публикует public/.
+# Перезаливать сайт руками не нужно.
+[build]
+  command = "python3 seo/build_site.py"
+  publish = "public"
+  functions = "netlify/functions"
+
+# Версии закреплены: сайт собирается и работает на том же, на чём проверен.
+# Node 22 нужен базе данных (@netlify/database требует 22.12 или новее).
+[build.environment]
+  PYTHON_VERSION = "3.13"
+  NODE_VERSION = "22"
+
+[functions]
+  node_bundler = "esbuild"
+  included_files = ["netlify/lib/**"]
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Админка не должна попадать в поиск.
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Cache-Control = "no-cache"

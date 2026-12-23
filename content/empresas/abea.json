@@ -1,0 +1,186 @@
+{
+  "slug": "abea",
+  "marca": "Abea",
+  "tipo": "prestamo",
+  "publicar": true,
+  "indexar": true,
+  "orden": 10,
+  "pagina": "",
+  "etiqueta": "Pagos mensuales, sin comisiones",
+  "logo": "/assets/logos/abea.webp",
+  "imagen": "",
+  "emisor_linea": "",
+  "producto": "Crédito simple Abea",
+  "cta": "Solicitar en Abea",
+  "cta_sub": "",
+  "sitio": "https://www.abea.mx/",
+  "sitio_txt": "abea.mx",
+  "tracking_url": "https://track.s17y02n20c25.space/click?pid=455&offer_id=163",
+  "sync": [
+    {
+      "oferta": 163,
+      "modelo": "CPL",
+      "pago": "374 MXN (заявка)"
+    }
+  ],
+  "empresa": {
+    "razon_social": "Aureo Lab, S.A. de C.V.",
+    "figura": "Sociedad anónima. Su sitio indica que no es una entidad supervisada por autoridades financieras.",
+    "registro": "No encontramos a Aureo Lab, S.A. de C.V. en el Registro Público de Contratos de Adhesión (RPCA) de la PROFECO al consultarlo el 17 de diciembre de 2026, ni en el SIPRES de la CONDUSEF al consultarlo el 17 de diciembre de 2026. Su sitio indica que el crédito no es supervisado ni garantizado por ninguna autoridad financiera y muestra los logotipos de la PROFECO y del Buró de Entidades Financieras.",
+    "domicilio": "Chapultepec No. 480, piso 8, col. Roma Norte, alcaldía Cuauhtémoc, C.P. 06700, Ciudad de México",
+    "hermana": ""
+  },
+  "titulo": "Abea: ¿es confiable? Costo, plazos y quién presta · FinTienda",
+  "descripcion": "¿Abea es confiable? Es de Aureo Lab, S.A. de C.V., que según su sitio no es supervisada por autoridades financieras. Presta de $500 a $24,000 a 30–360 días.",
+  "h1": "Préstamos Abea",
+  "lead": "Abea presta de $500 a $24,000 pesos a plazos de 30 a 360 días, en 1 a 12 pagos mensuales y sin comisiones. Cobra una tasa mensual de 11% a 19% según tu perfil. Lo otorga Aureo Lab, S.A. de C.V.",
+  "datos": [
+    {
+      "dt": "Monto",
+      "dd": "$500 a $24,000",
+      "small": "pesos"
+    },
+    {
+      "dt": "Plazo",
+      "dd": "30 a 360 días",
+      "small": "de 1 a 12 pagos mensuales"
+    },
+    {
+      "dt": "Costo mensual",
+      "dd": "25.21%",
+      "small": "total promedio sin IVA; no publica CAT"
+    },
+    {
+      "dt": "Comisiones",
+      "dd": "$0",
+      "small": "por apertura y por servicio"
+    }
+  ],
+  "costos": [
+    {
+      "dt": "Tasa de interés",
+      "dd": "11% a 19%",
+      "small": "mensual, según tu perfil"
+    },
+    {
+      "dt": "Costo mensual total promedio",
+      "dd": "25.21%",
+      "small": "sin IVA, fecha de cálculo publicada: 12/10/2026"
+    },
+    {
+      "dt": "CAT",
+      "dd": "No lo publica",
+      "small": "pídelo en la carátula del contrato"
+    },
+    {
+      "dt": "Comisiones",
+      "dd": "$0",
+      "small": "por apertura, por servicio y por consultar tu historial"
+    },
+    {
+      "dt": "Ejemplo publicado",
+      "dd": "$1,031.26",
+      "small": "pagas en total si pides $750 a 90 días (tasa mensual 12.5%)"
+    }
+  ],
+  "requisitos": [
+    "Ser mayor de edad, de nacionalidad mexicana y vivir en México",
+    "INE o pasaporte vigente",
+    "Abrir una cuenta albo durante la solicitud: ahí se deposita el crédito"
+  ],
+  "bueno": [
+    "Pagos mensuales: de 1 a 12 cuotas",
+    "Sin comisión por apertura ni por servicio",
+    "Ejemplo publicado: pides $750 a 90 días y pagas $1,031.26 en total"
+  ],
+  "considerar": [
+    "No publica un CAT: muestra un costo mensual total promedio de 25.21% sin IVA",
+    "La tasa mensual va de 11% a 19% según tu perfil",
+    "El dinero llega a una cuenta albo que abres en el proceso",
+    "Su sitio indica que no es una entidad supervisada por autoridades financieras"
+  ],
+  "faq": [
+    {
+      "q": "¿Abea es confiable?",
+      "a": "Abea es la marca de Aureo Lab, S.A. de C.V. Su propio sitio aclara que el crédito no es supervisado ni garantizado por ninguna autoridad financiera. No la encontramos en el SIPRES de la CONDUSEF (17 de diciembre de 2026) ni su contrato en el RPCA de la PROFECO (17 de diciembre de 2026). Publica su domicilio, un correo de ayuda, su costo mensual total promedio (25.21% sin IVA) y un ejemplo: $750 a 90 días, $1,031.26 en total. Lee el contrato y el total a pagar antes de aceptar."
+    },
+    {
+      "q": "¿Cómo verifico a Abea antes de solicitar?",
+      "a": "Busca la razón social (Aureo Lab, S.A. de C.V.) en el Registro Público de Contratos de Adhesión (RPCA) de la PROFECO, donde registran sus contratos las empresas comerciales que dan crédito. Entra solo desde abea.mx, lee la carátula del contrato (CAT y total a pagar) antes de aceptar y no deposites dinero por adelantado para «liberar» un préstamo."
+    },
+    {
+      "q": "¿Cuánto presta Abea?",
+      "a": "De $500 a $24,000 pesos, a plazos de 30 a 360 días en 1, 3, 6, 9 o 12 pagos mensuales, según tu solicitud y la aprobación de Abea."
+    },
+    {
+      "q": "¿Cuánto cuesta un crédito de Abea?",
+      "a": "No cobra comisiones por apertura ni por servicio. Su tasa mensual va de 11% a 19% según tu perfil y su costo mensual total promedio es 25.21% sin IVA. Su sitio no publica un CAT."
+    },
+    {
+      "q": "¿Dónde recibo el dinero?",
+      "a": "En una cuenta de albo, su socio comercial, que abres durante la solicitud."
+    },
+    {
+      "q": "¿Quién otorga el crédito?",
+      "a": "Aureo Lab, S.A. de C.V. Su sitio indica que es una empresa no supervisada por autoridades financieras. FinTienda no otorga créditos."
+    }
+  ],
+  "leyenda": "Crédito ofrecido y otorgado por Aureo Lab, S.A. de C.V. (abea). Tasa mensual de 11% a 19% según perfil. Costo mensual total promedio 25.21% sin IVA (fecha de cálculo publicada: 12/10/2026). Ejemplo representativo publicado: $750 a 90 días, pago total $1,031.26, tasa mensual ordinaria 12.5%. Sin comisiones.",
+  "leyenda_corta": "Costo mensual total promedio 25.21% sin IVA. No publica CAT. Tasa mensual de 11% a 19% según perfil.",
+  "notas": [],
+  "fuentes": [
+    {
+      "url": "https://www.abea.mx/",
+      "txt": "abea.mx: monto, plazos, tasa, costo mensual, comisiones, requisitos, ejemplo y domicilio",
+      "tipo": "directa",
+      "fecha": "2026-12-17",
+      "claves": [
+        "Aureo Lab",
+        "25.21"
+      ],
+      "archivo": "https://web.archive.org/web/20261218022336/https://www.abea.mx/"
+    },
+    {
+      "url": "https://rpca.profeco.gob.mx/",
+      "txt": "PROFECO: Registro Público de Contratos de Adhesión, RPCA (consulta del 17 de diciembre de 2026)",
+      "tipo": "buscador",
+      "consulta": "en «Por Razón Social» escribe «AUREO LAB» y pulsa «Buscar».",
+      "fecha": "2026-12-17",
+      "capturas": [
+        {
+          "src": "/assets/evidencia/abea/2026-12-17-rpca-aureo-lab.png",
+          "txt": "RPCA de la PROFECO, búsqueda por razón social «AUREO LAB»: sin resultados. Captura del 17 de diciembre de 2026, 20:21 h (Ciudad de México)."
+        }
+      ]
+    },
+    {
+      "url": "https://webapps.condusef.gob.mx/SIPRES/jsp/pub/index.jsp",
+      "txt": "CONDUSEF: SIPRES, registro de entidades financieras (consulta del 17 de diciembre de 2026)",
+      "tipo": "buscador",
+      "consulta": "abre «Buscar Instituciones» y escribe «Abea» o «Aureo Lab».",
+      "fecha": "2026-12-17",
+      "capturas": [
+        {
+          "src": "/assets/evidencia/abea/2026-12-17-sipres-abea.png",
+          "txt": "SIPRES, búsqueda «abea»: 0 resultados. Captura del 17 de diciembre de 2026, 20:20 h (Ciudad de México)."
+        },
+        {
+          "src": "/assets/evidencia/abea/2026-12-17-sipres-aureo-lab.png",
+          "txt": "SIPRES, búsqueda «aureo lab»: 0 resultados. Captura del 17 de diciembre de 2026, 20:20 h (Ciudad de México)."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "tipo": "LoanOrCredit",
+    "monto_min": 500,
+    "monto_max": 24000,
+    "plazo_min_dias": 30,
+    "plazo_max_dias": 360,
+    "cat_min": null,
+    "cat_max": null,
+    "categoria": ""
+  },
+  "revisado": "2026-12-17",
+  "pendiente": ""
+}

@@ -1,0 +1,12 @@
+{
+  "name": "fintienda-site",
+  "private": true,
+  "type": "module",
+  "description": "FinTienda: static site + Netlify Functions (leads in Postgres, company APIs, postbacks, call-center queue)",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "dependencies": {
+    "@netlify/database": "^2.0.4"
+  }
+}

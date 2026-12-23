@@ -1,0 +1,11 @@
+node_modules/
+seo/__pycache__/
+.build-articulos/
+.lighthouseci/
+.netlify/
+.env
+dev/.store*/
+dev/.admin-site/
+dev/shots/
+
+/evidencia/copias/abea/2026-12-18-www-abea-mx.html

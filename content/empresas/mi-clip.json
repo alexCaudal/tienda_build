@@ -1,0 +1,138 @@
+{
+  "slug": "mi-clip",
+  "marca": "Mi Clip",
+  "tipo": "cuenta",
+  "publicar": true,
+  "indexar": true,
+  "orden": 10,
+  "pagina": "",
+  "etiqueta": "Billetera digital de Clip",
+  "logo": "/assets/logos/mi-clip.webp",
+  "imagen": "",
+  "emisor_linea": "",
+  "producto": "Mi Clip Cuenta",
+  "cta": "Abrir Mi Clip",
+  "cta_sub": "",
+  "sitio": "https://miclip.mx/",
+  "sitio_txt": "miclip.mx",
+  "tracking_url": "https://track.s17y02n20c25.space/click?pid=455&offer_id=1378",
+  "sync": [
+    {
+      "oferta": 1378,
+      "modelo": "CPL",
+      "pago": "80 MXN (первый депозит от 50 MXN)"
+    }
+  ],
+  "empresa": {
+    "razon_social": "Clip AI, S.A. de C.V., Institución de Fondos de Pago Electrónico",
+    "figura": "Institución de fondos de pago electrónico (IFPE). El sitio y la app los opera Clip Cartera Digital, S.A.P.I. de C.V.",
+    "registro": "Según su sitio, Clip AI es una entidad autorizada, regulada y supervisada conforme a la Ley para Regular las Instituciones de Tecnología Financiera.",
+    "domicilio": "",
+    "hermana": ""
+  },
+  "titulo": "Mi Clip: costos, requisitos y quién guarda tu dinero · FinTienda",
+  "descripcion": "Mi Clip es la billetera digital de Clip: pagas, envías dinero y pagas servicios sin comisiones según su sitio. Requisitos y quién administra tus fondos.",
+  "h1": "Mi Clip, la billetera digital de Clip",
+  "lead": "Mi Clip es la billetera digital de Clip: pagas, envías y recibes dinero y pagas servicios desde tu celular, sin comisiones según su sitio. La cuenta la ofrece Clip AI, S.A. de C.V., institución de fondos de pago electrónico.",
+  "datos": [
+    {
+      "dt": "Comisiones",
+      "dd": "$0",
+      "small": "por pagar, enviar dinero y pagar servicios"
+    },
+    {
+      "dt": "Para abrirla",
+      "dd": "Celular e INE",
+      "small": "registro con código y verificación"
+    },
+    {
+      "dt": "Tipo",
+      "dd": "Billetera",
+      "small": "fondos de pago electrónico"
+    },
+    {
+      "dt": "Cashback",
+      "dd": "Sí",
+      "small": "aplican términos y condiciones"
+    }
+  ],
+  "costos": [
+    {
+      "dt": "Pagar y enviar dinero",
+      "dd": "$0",
+      "small": "según su sitio"
+    },
+    {
+      "dt": "Pagar servicios y transporte",
+      "dd": "$0",
+      "small": "según su sitio"
+    },
+    {
+      "dt": "Otras comisiones",
+      "dd": "No las publica",
+      "small": "su sitio no muestra una tabla de comisiones"
+    }
+  ],
+  "requisitos": [
+    "Tu número de celular, para registrarte con un código",
+    "Tu INE, para verificar tu identidad"
+  ],
+  "bueno": [
+    "Pagas, envías dinero y pagas servicios sin comisiones, según su sitio",
+    "Pagas con QR en negocios Clip",
+    "Cashback y premios por usar la app (aplican términos)"
+  ],
+  "considerar": [
+    "No es una cuenta bancaria: los fondos los emite y administra Clip AI, IFPE, y no tienen garantía del gobierno",
+    "Su sitio no menciona una tarjeta física ni virtual",
+    "Cashback y premios sujetos a términos y condiciones"
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es Mi Clip?",
+      "a": "La billetera digital de Clip para pagar, enviar y recibir dinero, pagar servicios y transporte y recargar tu celular desde tu teléfono."
+    },
+    {
+      "q": "¿Cuánto cuesta usar Mi Clip?",
+      "a": "Según su sitio, pagar, enviar dinero y pagar servicios o transporte no tiene comisiones."
+    },
+    {
+      "q": "¿Mi dinero está garantizado?",
+      "a": "Mi Clip Cuenta no es una cuenta bancaria y no tiene garantía del gobierno. Los fondos los emite y administra Clip AI, S.A. de C.V., institución de fondos de pago electrónico."
+    },
+    {
+      "q": "¿Qué necesito para abrirla?",
+      "a": "Tu número de celular y tu INE para verificar tu identidad."
+    }
+  ],
+  "leyenda": "Mi Clip Cuenta es un servicio de Clip AI, S.A. de C.V., Institución de Fondos de Pago Electrónico, que emite y administra los fondos de pago electrónico. El sitio y la app los opera Clip Cartera Digital, S.A.P.I. de C.V. Mi Clip Cuenta no es una cuenta bancaria y no tiene garantía del gobierno. Cashback y premios sujetos a términos y condiciones.",
+  "leyenda_corta": "No es una cuenta bancaria ni tiene garantía del gobierno. Fondos de Clip AI, S.A. de C.V., IFPE.",
+  "notas": [],
+  "fuentes": [
+    {
+      "url": "https://miclip.mx/",
+      "txt": "miclip.mx: qué es, comisiones, requisitos, quién administra los fondos",
+      "tipo": "directa",
+      "claves": [
+        "sin comisiones",
+        "Clip AI",
+        "Clip Cartera Digital",
+        "no es una cuenta bancaria"
+      ],
+      "fecha": "2026-12-18",
+      "archivo": "https://web.archive.org/web/20261218065251/https://miclip.mx/"
+    }
+  ],
+  "schema": {
+    "tipo": "FinancialProduct",
+    "monto_min": null,
+    "monto_max": null,
+    "plazo_min_dias": null,
+    "plazo_max_dias": null,
+    "cat_min": null,
+    "cat_max": null,
+    "categoria": "Billetera digital (fondos de pago electrónico)"
+  },
+  "revisado": "2026-12-05",
+  "pendiente": ""
+}

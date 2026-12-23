@@ -1,0 +1,59 @@
+{
+  "marca": "BBVA",
+  "slug": "bbva",
+  "tipo": "tarjeta",
+  "publicar": false,
+  "indexar": false,
+  "orden": 20,
+  "revisado": "",
+  "tracking_url": "",
+  "sync": [
+    {
+      "oferta": 25,
+      "modelo": "CPA",
+      "pago": "400 MXN"
+    }
+  ],
+  "pagina": "",
+  "sitio": "https://www.bbva.mx/",
+  "sitio_txt": "bbva.mx",
+  "logo": "/assets/logos/bbva.webp",
+  "imagen": "",
+  "producto": "",
+  "etiqueta": "",
+  "emisor_linea": "",
+  "cta": "Solicitar en BBVA",
+  "cta_sub": "",
+  "empresa": {
+    "razon_social": "BBVA México, S.A., Institución de Banca Múltiple, Grupo Financiero BBVA México",
+    "figura": "Banco",
+    "registro": "RECA de la CONDUSEF",
+    "domicilio": "",
+    "hermana": ""
+  },
+  "titulo": "",
+  "descripcion": "",
+  "h1": "",
+  "lead": "",
+  "datos": [],
+  "costos": [],
+  "requisitos": [],
+  "bueno": [],
+  "considerar": [],
+  "faq": [],
+  "leyenda": "",
+  "leyenda_corta": "",
+  "notas": [],
+  "fuentes": [],
+  "schema": {
+    "tipo": "",
+    "monto_min": null,
+    "monto_max": null,
+    "plazo_min_dias": null,
+    "plazo_max_dias": null,
+    "cat_min": null,
+    "cat_max": null,
+    "categoria": ""
+  },
+  "pendiente": "Оффер Sync #25 пропал: «Offer not found» (10.12.2026). Карточку не собираем. Проверка публикации из админки, 14.12.2026."
+}

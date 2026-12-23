@@ -1,0 +1,251 @@
+{
+  "slug": "vexi",
+  "marca": "Vexi",
+  "tipo": "tarjeta",
+  "publicar": true,
+  "indexar": true,
+  "orden": 10,
+  "pagina": "",
+  "etiqueta": "Cero Anualidad",
+  "logo": "/assets/logos/vexi.webp",
+  "imagen": "/assets/tarjeta-vexi-amex.webp",
+  "emisor_linea": "Emisor registrado ante la CNBV",
+  "producto": "Tarjeta Vexi American Express®",
+  "cta": "Solicitar mi tarjeta",
+  "cta_sub": "Empiezas aquí y terminas en el sitio de Vexi. Sujeto a aprobación de crédito.",
+  "sitio": "https://www.vexi.mx/",
+  "sitio_txt": "vexi.mx",
+  "tracking_url": "",
+  "sync": [
+    {
+      "oferta": 204,
+      "modelo": "CPS",
+      "pago": "555 MXN"
+    }
+  ],
+  "empresa": {
+    "razon_social": "GRIBMA S.A.P.I. de C.V.",
+    "figura": "Entidad emisora de tarjetas de crédito inscrita en el Padrón de Entidades Supervisadas por la CNBV",
+    "registro": "Padrón de Entidades Supervisadas de la CNBV",
+    "domicilio": "",
+    "hermana": ""
+  },
+  "titulo": "Tarjeta Vexi American Express®: costos y requisitos · FinTienda",
+  "descripcion": "Tarjeta Vexi American Express®: $0 de anualidad de por vida, comisión de apertura de hasta $490 y CAT promedio 95.50%. Solicítala sin historial crediticio.",
+  "h1": "Compra a meses sin intereses y sin anualidad de por vida",
+  "lead": "Con tu Tarjeta Vexi American Express® tienes 3, 6, 9 y 12 MSI en establecimientos participantes^2 y hasta 5% de cashback^3. Sin comprobante de ingresos.",
+  "datos": [
+    {
+      "dt": "Anualidad",
+      "dd": "$0",
+      "small": "de por vida^1"
+    },
+    {
+      "dt": "Comisión de apertura",
+      "dd": "$490",
+      "small": "máximo, pago único"
+    },
+    {
+      "dt": "Línea de crédito",
+      "dd": "$100,000",
+      "small": "máxima, con buen uso^4"
+    },
+    {
+      "dt": "CAT promedio",
+      "dd": "95.50%",
+      "small": "sin IVA, informativo"
+    }
+  ],
+  "costos": [
+    {
+      "dt": "Anualidad",
+      "dd": "$0",
+      "small": "de por vida"
+    },
+    {
+      "dt": "Comisión por apertura",
+      "dd": "$490",
+      "small": "máximo, una sola vez, IVA incluido"
+    },
+    {
+      "dt": "Uso de la app y administración",
+      "dd": "$0"
+    },
+    {
+      "dt": "CAT promedio",
+      "dd": "95.50%",
+      "small": "sin IVA, informativo"
+    },
+    {
+      "dt": "Tasa de interés promedio anual",
+      "dd": "75.76%",
+      "small": "ponderada"
+    }
+  ],
+  "requisitos": [
+    "No necesitas historial crediticio",
+    "Sin comprobante de ingresos ni de domicilio",
+    "Solo INE o pasaporte vigente",
+    "Ser mayor de 18 años",
+    "Si eres extranjero: pasaporte y documento migratorio (FM2)"
+  ],
+  "bueno": [
+    "$0 de anualidad, de por vida^1, y $0 por usar la app o administrar tu tarjeta",
+    "3, 6, 9 y 12 meses sin intereses en establecimientos participantes^2",
+    "Hasta 5% de cashback, hasta $3,000 al mes^3",
+    "Hasta 40 días de financiamiento sin intereses si pagas el total de tu estado de cuenta"
+  ],
+  "considerar": [
+    "Si te aprueban, pagas una comisión de apertura de hasta $490, una sola vez",
+    "CAT promedio de 95.50%: paga el total cada mes para no generar intereses",
+    "El cashback aplica en los niveles Avanzado y Campeón"
+  ],
+  "faq": [
+    {
+      "q": "¿Cuánto cuesta la tarjeta?",
+      "a": "No tiene anualidad de por vida. Si te aprueban, pagas una comisión por apertura única y no reembolsable de hasta $490 IVA incluido. Usar la app y administrar tu tarjeta cuesta $0."
+    },
+    {
+      "q": "¿Necesito tener historial crediticio?",
+      "a": "No. Puedes solicitarla aunque no tengas historial: empiezas con una línea pensada para construirlo. Tu solicitud está sujeta a aprobación de crédito de Vexi."
+    },
+    {
+      "q": "¿Qué documentos necesito?",
+      "a": "Tu INE o pasaporte vigente. Si eres extranjero, pasaporte y documento migratorio (FM2). No necesitas comprobante de ingresos ni de domicilio."
+    },
+    {
+      "q": "¿Cómo pago la comisión de apertura?",
+      "a": "Cuando Vexi te aprueba, puedes pagarla por transferencia SPEI o en efectivo en OXXO. Después activas tu tarjeta en la app Vexi."
+    },
+    {
+      "q": "¿Cómo funciona el cashback?",
+      "a": "Recibes hasta 5% de cashback, con un máximo de $3,000 al mes, en comercios seleccionados. Aplica en los niveles Avanzado y Campeón."
+    },
+    {
+      "q": "¿Qué es FinTienda?",
+      "a": "Un marketplace de productos financieros: te mostramos tarjetas, préstamos y cuentas con sus costos claros y quién los ofrece, y te ayudamos a solicitarlos. No somos un banco y no otorgamos créditos: Vexi evalúa tu solicitud y emite la tarjeta."
+    },
+    {
+      "q": "¿Me van a llamar?",
+      "a": "Solo para ayudarte con tu solicitud de Vexi, por ejemplo si se quedó a medias. Te llamamos con otras opciones de tarjetas y préstamos únicamente si marcaste esa casilla en el formulario. Puedes pedirnos que dejemos de llamarte cuando quieras."
+    },
+    {
+      "q": "¿Qué hacen con mis datos?",
+      "a": "Los usamos para dar seguimiento a tu solicitud. Tu solicitud la llenas directamente en el sitio de Vexi; no compartimos tus datos con otra empresa, salvo que tú nos lo pidas. Los detalles están en el [Aviso de Privacidad](/privacidad/)."
+    }
+  ],
+  "leyenda": "CAT PROMEDIO 95.50% Sin IVA. Para fines informativos y de comparación. Calculado al 31 de diciembre de 2025 y vigente al 31 de diciembre de 2026. Tasa de interés promedio ponderada anual 75.76%. Comisión por Administración 0% Sin IVA.",
+  "leyenda_corta": "CAT PROMEDIO 95.50% Sin IVA. Informativo. Calculado al 31 de diciembre de 2025; vigente al 31 de diciembre de 2026.",
+  "notas": [
+    "^1 Vexi no cobra Anualidad, únicamente una Comisión por Apertura no reembolsable, de hasta $490.00 IVA incluido: pago único de por vida con el cual podrás acceder a todos los beneficios que Vexi tiene para ti. ^2 Beneficios de Meses Sin Intereses. Consulta establecimientos participantes en [americanexpress.com/es-mx/beneficios/promociones](https://www.americanexpress.com/es-mx/beneficios/promociones/) ^3 Cashback para niveles Avanzado y Campeón, hasta $3,000 MXN mensuales en comercios seleccionados. Consulta Términos y Condiciones del Programa de Recompensas Cashback en [vexi.mx/beneficios/tarjetas-credito-cashback](https://www.vexi.mx/beneficios/tarjetas-credito-cashback) ^4 Línea máxima de hasta $100,000 MXN en el programa de Niveles. Vexi se reserva el derecho de asignar incrementos de línea basados en el análisis de la capacidad de pago, nivel de endeudamiento y comportamiento crediticio de sus clientes con Vexi y con otras instituciones.",
+    "Sujeto a aprobación. Aplican restricciones. Con una Tarjeta de Crédito Vexi podrás mejorar tu historial crediticio con el uso responsable. Consulta Términos y Condiciones en [vexi.mx](https://www.vexi.mx/). La solicitud, evaluación y contratación de la tarjeta se realizan directamente con Vexi. Este sitio no es el sitio oficial de Vexi. Vexi (GRIBMA S.A.P.I. de C.V.) es una entidad emisora de Tarjetas de Crédito inscrita en el Padrón de Entidades Supervisadas por la CNBV. Esta Tarjeta es emitida por Vexi bajo licencia de American Express. American Express® y los logos de American Express son marcas registradas de American Express Company y sus afiliadas."
+  ],
+  "fuentes": [
+    {
+      "url": "https://www.vexi.mx/",
+      "txt": "vexi.mx",
+      "tipo": "directa",
+      "claves": [
+        "GRIBMA S.A.P.I. de C.V.",
+        "$3,000",
+        "CNBV"
+      ],
+      "fecha": "2026-12-18",
+      "archivo": "https://web.archive.org/web/20261218064931/https://www.vexi.mx/"
+    },
+    {
+      "url": "https://www.vexi.mx/costos-y-comisiones",
+      "txt": "vexi.mx: costos y comisiones por nivel (CAT, tasa, comisión por apertura y vigencia)",
+      "tipo": "directa",
+      "claves": [
+        "95.50%",
+        "75.76%",
+        "$490",
+        "31 de diciembre de 2026",
+        "31 de diciembre de 2025"
+      ],
+      "fecha": "2026-12-18",
+      "archivo": "https://web.archive.org/web/20261218070741/https://www.vexi.mx/costos-y-comisiones"
+    },
+    {
+      "url": "https://www.vexi.mx/tarjetas-credito/vexi-american-express",
+      "txt": "vexi.mx: Tarjeta de Crédito Vexi American Express (comisión por apertura y línea)",
+      "tipo": "directa",
+      "claves": [
+        "$490",
+        "$100,000",
+        "American Express"
+      ],
+      "fecha": "2026-12-18",
+      "archivo": "https://web.archive.org/web/20261218070840/https://www.vexi.mx/tarjetas-credito/vexi-american-express"
+    }
+  ],
+  "schema": {
+    "tipo": "CreditCard",
+    "monto_min": null,
+    "monto_max": 100000,
+    "plazo_min_dias": null,
+    "plazo_max_dias": null,
+    "cat_min": 95.5,
+    "cat_max": null,
+    "categoria": ""
+  },
+  "revisado": "2026-12-18",
+  "pendiente": "",
+  "imagen_og": "/assets/og-vexi.png",
+  "pedir_datos": "si",
+  "formulario": {
+    "titulo": "Solicita tu Tarjeta Vexi",
+    "sub": "Déjanos tu nombre, celular y correo. Después terminas tu solicitud en Vexi con tu INE o pasaporte.",
+    "nota": "En Vexi terminas tu solicitud con tu INE o pasaporte."
+  },
+  "variantes": [
+    {
+      "clave": "a",
+      "h1": "Compra a meses sin intereses y sin anualidad de por vida",
+      "lead": "Con tu Tarjeta Vexi American Express® tienes 3, 6, 9 y 12 MSI en establecimientos participantes^2 y hasta 5% de cashback^3. Sin comprobante de ingresos."
+    },
+    {
+      "clave": "b",
+      "h1": "Gana hasta 5% de cashback en tus compras",
+      "lead": "Recompensamos tus compras con hasta 5% de cashback^3 y sin anualidad de por vida^1. Pide tu Tarjeta Vexi American Express® hoy mismo."
+    },
+    {
+      "clave": "c",
+      "h1": "Construye tu historial crediticio con tu primera tarjeta",
+      "lead": "Paga a tiempo, sube de nivel y tu línea puede crecer hasta $100,000.^4"
+    },
+    {
+      "clave": "d",
+      "h1": "Compra a meses sin intereses con tu Vexi",
+      "lead": "3, 6, 9 y 12 MSI en establecimientos participantes^2 y hasta 5% de cashback^3. Sin anualidad de por vida."
+    }
+  ],
+  "opiniones": [
+    {
+      "texto": "2 años con ella sin problemas y mejoró bastante mi historial crediticio. Gracias por darme la confianza.",
+      "autor": "Victor C., Apple App Store",
+      "estrellas": 5
+    },
+    {
+      "texto": "Es una excelente opción, buen crédito inicial y todo super rápido y muy claro.",
+      "autor": "Reynaldo F., Google Play Store",
+      "estrellas": 5
+    }
+  ],
+  "opiniones_fuente": "Opiniones publicadas por Vexi en vexi.mx.",
+  "para_quien": [
+    "sin_historial",
+    "sin_comprobante",
+    "sin_anualidad",
+    "cashback",
+    "msi"
+  ],
+  "alternativa": "",
+  "cambios": [],
+  "gancho": {
+    "general": "La Tarjeta Vexi American Express® no pide historial crediticio ni comprobante de ingresos y no cobra anualidad. Si te aprueban, pagas una comisión de apertura de hasta $490, una sola vez.",
+    "sin_historial": "Para empezar tu historial: Vexi no pide historial crediticio ni comprobante de ingresos, solo tu INE o pasaporte vigente. Si te aprueban, pagas una comisión de apertura de hasta $490, una sola vez.",
+    "con_historial": "Si ya tienes historial: Vexi se solicita en línea con tu INE o pasaporte, sin comprobante de ingresos ni de domicilio, y no cobra anualidad. Si te aprueban, pagas una comisión de apertura de hasta $490, una sola vez."
+  }
+}

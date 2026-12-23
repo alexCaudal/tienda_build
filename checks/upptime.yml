@@ -1,0 +1,26 @@
+# Шаблон для Upptime — мониторинг «сайт жив» каждые 5 минут, страница статуса и письма/issue при падении.
+# Upptime живёт в отдельном репозитории: github.com/upptime/upptime → «Use this template» (Include all branches),
+# потом скопируйте этот файл туда как .upptimerc.yml и поменяйте owner, домен и baseUrl. Шаги — README, «Проверки».
+owner: ВАШ_ЛОГИН_НА_GITHUB
+repo: fintienda-status
+
+sites:
+  - name: Главная
+    url: https://fintienda.mx/
+    maxResponseTime: 3000
+    __dangerous__body_down_if_text_missing: "FinTienda"
+  - name: Каталог компаний
+    url: https://fintienda.mx/emisores/
+    maxResponseTime: 3000
+  - name: Страница Vexi
+    url: https://fintienda.mx/emisores/vexi/
+    maxResponseTime: 3000
+  - name: Приём заявок (функция Netlify)
+    url: https://fintienda.mx/api/lead
+    expectedStatusCodes:
+      - 405
+    __dangerous__body_down_if_text_missing: "method_not_allowed"
+
+status-website:
+  baseUrl: /fintienda-status
+  name: FinTienda — статус

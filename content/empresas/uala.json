@@ -1,0 +1,130 @@
+{
+  "slug": "uala",
+  "marca": "Ualá",
+  "tipo": "tarjeta",
+  "publicar": true,
+  "indexar": true,
+  "orden": 56,
+  "pagina": "",
+  "etiqueta": "Comisión anual $0",
+  "logo": "/assets/logos/uala.webp",
+  "imagen": "",
+  "emisor_linea": "",
+  "producto": "Tarjeta de Crédito Ualá",
+  "cta": "Solicitar en Ualá",
+  "cta_sub": "",
+  "sitio": "https://www.uala.mx/tarjeta-credito",
+  "sitio_txt": "uala.mx",
+  "tracking_url": "",
+  "sync": [],
+  "empresa": {
+    "razon_social": "Ualá, S.A., Institución de Banca Múltiple",
+    "figura": "Banco (institución de banca múltiple)",
+    "registro": "Según su sitio, los productos los opera Ualá, S.A., Institución de Banca Múltiple, que atiende consultas en su Unidad Especializada de Atención.",
+    "domicilio": "",
+    "hermana": ""
+  },
+  "titulo": "Tarjeta de Crédito Ualá: CAT y comisiones · FinTienda",
+  "descripcion": "Tarjeta de Crédito Ualá con comisión anual de $0: CAT promedio 172.1% sin IVA y tasa anual de 103.47%. También tiene versión garantizada.",
+  "h1": "Tarjeta de Crédito Ualá",
+  "lead": "La Tarjeta de Crédito Ualá no cobra comisión anual y la manejas desde la app de Ualá. Su CAT promedio es de 172.1% sin IVA y su tasa de interés anual, de 103.47%, según Ualá. La opera Ualá, S.A., Institución de Banca Múltiple.",
+  "datos": [
+    {
+      "dt": "Comisión anual",
+      "dd": "$0"
+    },
+    {
+      "dt": "CAT promedio",
+      "dd": "172.1%",
+      "small": "sin IVA, informativo"
+    },
+    {
+      "dt": "Tasa de interés",
+      "dd": "103.47%",
+      "small": "anual"
+    },
+    {
+      "dt": "Versión garantizada",
+      "dd": "CAT 240.0%",
+      "small": "sin IVA, informativo"
+    }
+  ],
+  "costos": [
+    {
+      "dt": "Comisión anual",
+      "dd": "$0.00"
+    },
+    {
+      "dt": "Comisión anual, versión garantizada",
+      "dd": "$0.00"
+    }
+  ],
+  "requisitos": [],
+  "bueno": [
+    "Comisión anual de $0",
+    "Difieres compras a meses sin intereses desde la app",
+    "Pagos sin contacto con Google Pay y Apple Pay",
+    "Pagas por SPEI, en efectivo en BBVA o con domiciliación"
+  ],
+  "considerar": [
+    "CAT promedio de 172.1% sin IVA: paga el total cada mes para no generar intereses",
+    "La versión garantizada tiene un CAT promedio de 240.0% sin IVA",
+    "La página del producto no muestra los requisitos"
+  ],
+  "faq": [
+    {
+      "q": "¿La Tarjeta de Crédito Ualá cobra anualidad?",
+      "a": "No: Ualá publica una comisión anual de $0.00, también en su versión garantizada."
+    },
+    {
+      "q": "¿Cuál es el CAT de la Tarjeta de Crédito Ualá?",
+      "a": "CAT promedio de 172.1% sin IVA, con tasa de interés anual de 103.47%. Ualá lo calculó el 28 de agosto de 2026 y es vigente hasta el 28 de febrero de 2027."
+    },
+    {
+      "q": "¿Hay una versión garantizada?",
+      "a": "Sí. La tarjeta de crédito garantizada de Ualá tiene un CAT promedio de 240.0% sin IVA, una tasa de interés anual de 128.69% y comisión anual de $0.00."
+    },
+    {
+      "q": "¿Quién la opera?",
+      "a": "Ualá, S.A., Institución de Banca Múltiple."
+    }
+  ],
+  "leyenda": "Tarjeta de Crédito Ualá: CAT Promedio 172.1% Sin IVA. Tasa de interés anual 103.47%. Comisión anual $0.00. Calculado el 28 de agosto de 2026, vigente hasta el 28 de febrero de 2027. Informativo. Tarjeta de crédito garantizada: CAT promedio 240.0% sin IVA, tasa de interés anual 128.69%, comisión anual $0.00. Productos operados por Ualá, S.A., Institución de Banca Múltiple.",
+  "leyenda_corta": "CAT PROMEDIO 172.1% sin IVA. Informativo. Vigente al 28 de febrero de 2027.",
+  "notas": [],
+  "fuentes": [
+    {
+      "url": "https://www.uala.mx/tarjeta-credito",
+      "txt": "uala.mx: CAT, tasa, comisión anual, beneficios y versión garantizada",
+      "tipo": "directa",
+      "claves": [
+        "172.1%",
+        "103.47%",
+        "240.0%",
+        "128.69%",
+        "28 de febrero de 2027",
+        "28 de agosto de 2026"
+      ],
+      "fecha": "2026-12-18",
+      "archivo": "https://web.archive.org/web/20261218070314/https://www.uala.mx/tarjeta-credito"
+    }
+  ],
+  "schema": {
+    "tipo": "CreditCard",
+    "monto_min": null,
+    "monto_max": null,
+    "plazo_min_dias": null,
+    "plazo_max_dias": null,
+    "cat_min": 172.1,
+    "cat_max": 240.0,
+    "categoria": "Tarjeta de crédito"
+  },
+  "revisado": "2026-12-10",
+  "pendiente": "",
+  "para_quien": [
+    "sin_anualidad",
+    "msi"
+  ],
+  "alternativa": "",
+  "cambios": []
+}

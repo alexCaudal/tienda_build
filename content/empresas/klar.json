@@ -1,0 +1,158 @@
+{
+  "slug": "klar",
+  "marca": "Klar",
+  "tipo": "tarjeta",
+  "publicar": true,
+  "indexar": true,
+  "orden": 52,
+  "pagina": "",
+  "etiqueta": "Sin anualidad ni comisión de apertura",
+  "logo": "/assets/logos/klar.webp",
+  "imagen": "",
+  "emisor_linea": "",
+  "producto": "Tarjeta de Crédito Klar",
+  "cta": "Solicitar en Klar",
+  "cta_sub": "",
+  "sitio": "https://www.klar.mx/tarjeta-de-credito",
+  "sitio_txt": "klar.mx",
+  "tracking_url": "",
+  "sync": [],
+  "empresa": {
+    "razon_social": "Klar Technologies, S.A. de C.V., S.F.P.",
+    "figura": "Sociedad financiera popular autorizada por la CNBV, según su sitio",
+    "registro": "Según su sitio, autorizada por la CNBV. Unidad Especializada de Atención: contacto.une.sofipo@klar.mx.",
+    "domicilio": "",
+    "hermana": ""
+  },
+  "titulo": "Tarjeta de Crédito Klar: CAT, comisiones y requisitos · FinTienda",
+  "descripcion": "Tarjeta de Crédito Klar Mastercard sin anualidad ni apertura: CAT promedio 187.0% sin IVA, tasa fija de 123.10% y línea de hasta $100,000.",
+  "h1": "Tarjeta de Crédito Klar",
+  "lead": "La Tarjeta de Crédito Klar es una Mastercard sin anualidad ni comisión por apertura, con línea de hasta $100,000 según su sitio. Su CAT promedio es de 187.0% sin IVA y su tasa de interés anual fija, de 123.10%. La emite Klar Technologies, S.A. de C.V., S.F.P.",
+  "datos": [
+    {
+      "dt": "Anualidad",
+      "dd": "$0"
+    },
+    {
+      "dt": "CAT promedio",
+      "dd": "187.0%",
+      "small": "sin IVA, informativo"
+    },
+    {
+      "dt": "Tasa de interés",
+      "dd": "123.10%",
+      "small": "anual fija, al 1 de diciembre de 2026"
+    },
+    {
+      "dt": "Línea de crédito",
+      "dd": "Hasta $100,000",
+      "small": "puede crecer con tu historial"
+    }
+  ],
+  "costos": [
+    {
+      "dt": "Anualidad",
+      "dd": "$0"
+    },
+    {
+      "dt": "Comisión por apertura",
+      "dd": "$0"
+    },
+    {
+      "dt": "Mantenimiento y uso mínimo",
+      "dd": "$0"
+    },
+    {
+      "dt": "Disposición de efectivo",
+      "dd": "10% + IVA",
+      "small": "sobre el monto dispuesto"
+    },
+    {
+      "dt": "Gastos de cobranza",
+      "dd": "$300 + IVA",
+      "small": "por pago vencido con más de 4 días de atraso"
+    }
+  ],
+  "requisitos": [
+    "INE o pasaporte",
+    "Autorizar la consulta de tu historial crediticio"
+  ],
+  "bueno": [
+    "Sin anualidad, sin apertura, sin mantenimiento y sin cobro por reposición",
+    "Línea de hasta $100,000 que puede crecer con tu historial",
+    "Cashback en marcas participantes",
+    "Meses sin intereses en más de 240,000 comercios"
+  ],
+  "considerar": [
+    "CAT promedio de 187.0% sin IVA: paga el total cada mes para no generar intereses",
+    "Disponer efectivo cuesta 10% + IVA del monto",
+    "Gastos de cobranza de $300 + IVA por pago vencido"
+  ],
+  "faq": [
+    {
+      "q": "¿La Tarjeta de Crédito Klar cobra anualidad?",
+      "a": "No. Klar publica $0 de anualidad, de comisión por apertura, de mantenimiento, de penalización por uso mínimo y de reposición."
+    },
+    {
+      "q": "¿Cuál es el CAT de la Tarjeta de Crédito Klar?",
+      "a": "CAT promedio de 187.0% sin IVA, calculado el 1 de diciembre de 2026 para fines informativos y de comparación, con vigencia hasta el 1 de junio de 2027. La tasa de interés anual fija es de 123.10% al 1 de diciembre de 2026."
+    },
+    {
+      "q": "¿Qué necesito para solicitarla?",
+      "a": "Tu INE o pasaporte y autorizar que Klar consulte tu historial crediticio. Su sitio no publica una edad o un ingreso mínimo."
+    },
+    {
+      "q": "¿Quién emite la Tarjeta de Crédito Klar?",
+      "a": "Klar Technologies, S.A. de C.V., S.F.P., sociedad financiera popular que según su sitio está autorizada por la CNBV."
+    }
+  ],
+  "leyenda": "CAT promedio 187.0% sin IVA, calculado el 01 de diciembre de 2026 para fines informativos y de comparación. Vigencia del cálculo: del 01 de diciembre de 2026 al 01 de junio de 2027. Tasa de Interés Anual Fija: 123.10% al 01 de diciembre de 2026. Incumplir tus obligaciones te puede generar comisiones e intereses moratorios. Contratar créditos que excedan tu capacidad de pago afecta tu historial crediticio. Realizar sólo el pago mínimo aumenta el tiempo de pago y el costo de la deuda. Tarjeta emitida por Klar Technologies, S.A. de C.V., S.F.P.",
+  "leyenda_corta": "CAT PROMEDIO 187.0% sin IVA. Informativo. Vigente al 1 de junio de 2027.",
+  "notas": [],
+  "fuentes": [
+    {
+      "url": "https://www.klar.mx/tarjeta-de-credito",
+      "txt": "klar.mx: beneficios, línea, requisitos y red",
+      "tipo": "directa",
+      "claves": [
+        "123.10%",
+        "$100,000",
+        "Klar Technologies"
+      ],
+      "fecha": "2026-12-18",
+      "archivo": "https://web.archive.org/web/20261218065808/https://www.klar.mx/tarjeta-de-credito"
+    },
+    {
+      "url": "https://www.klar.mx/cat",
+      "txt": "klar.mx: costos, comisiones, CAT y tasa",
+      "tipo": "directa",
+      "claves": [
+        "187.0%",
+        "123.10%",
+        "01 de junio de 2027",
+        "01 de diciembre de 2026"
+      ],
+      "fecha": "2026-12-18",
+      "archivo": "https://web.archive.org/web/20261218070029/https://www.klar.mx/cat"
+    }
+  ],
+  "schema": {
+    "tipo": "CreditCard",
+    "monto_min": null,
+    "monto_max": 100000,
+    "plazo_min_dias": null,
+    "plazo_max_dias": null,
+    "cat_min": 187.0,
+    "cat_max": null,
+    "categoria": "Tarjeta de crédito"
+  },
+  "revisado": "2026-12-10",
+  "pendiente": "",
+  "para_quien": [
+    "sin_anualidad",
+    "cashback",
+    "msi"
+  ],
+  "alternativa": "",
+  "cambios": []
+}

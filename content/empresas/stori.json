@@ -1,0 +1,160 @@
+{
+  "slug": "stori",
+  "marca": "Stori",
+  "tipo": "tarjeta",
+  "publicar": true,
+  "indexar": true,
+  "orden": 54,
+  "pagina": "",
+  "etiqueta": "Puedes solicitarla sin historial crediticio",
+  "logo": "/assets/logos/stori.webp",
+  "imagen": "",
+  "emisor_linea": "",
+  "producto": "Tarjeta de Crédito Stori Green",
+  "cta": "Solicitar en Stori",
+  "cta_sub": "",
+  "sitio": "https://www.storicard.com/",
+  "sitio_txt": "storicard.com",
+  "tracking_url": "",
+  "sync": [],
+  "empresa": {
+    "razon_social": "Stori México, S.A. de C.V., S.F.P.",
+    "figura": "Sociedad financiera popular",
+    "registro": "Según su sitio, el producto lo ofrece Stori México, S.A. de C.V., Sociedad Financiera Popular.",
+    "domicilio": "Sevilla 40, piso 2, col. Juárez, Ciudad de México",
+    "hermana": ""
+  },
+  "titulo": "Tarjeta de Crédito Stori Green: CAT y comisiones · FinTienda",
+  "descripcion": "Stori Green: tarjeta de crédito sin anualidad que puedes solicitar sin historial crediticio. CAT promedio 192.2% sin IVA y comisión de apertura de $500.",
+  "h1": "Tarjeta de Crédito Stori Green",
+  "lead": "Stori Green es una tarjeta de crédito sin anualidad que puedes solicitar aunque no tengas historial crediticio, según Stori. Su CAT promedio es de 192.2% sin IVA, con tasa anual de 111.2% sin IVA, y su tabla de costos indica una comisión por apertura de $500. La ofrece Stori México, S.A. de C.V., S.F.P.",
+  "datos": [
+    {
+      "dt": "Anualidad",
+      "dd": "$0",
+      "small": "comisión anual, sin IVA"
+    },
+    {
+      "dt": "Comisión de apertura",
+      "dd": "$500",
+      "small": "según su tabla de costos"
+    },
+    {
+      "dt": "CAT promedio",
+      "dd": "192.2%",
+      "small": "sin IVA, informativo"
+    },
+    {
+      "dt": "Cashback",
+      "dd": "Hasta 10%",
+      "small": "según su sitio"
+    }
+  ],
+  "costos": [
+    {
+      "dt": "Comisión anual",
+      "dd": "$0",
+      "small": "sin IVA"
+    },
+    {
+      "dt": "Comisión por apertura",
+      "dd": "$500",
+      "small": "según su tabla de costos"
+    },
+    {
+      "dt": "Disposición de efectivo",
+      "dd": "10%",
+      "small": "en cajeros de otras instituciones"
+    },
+    {
+      "dt": "Falta de pago",
+      "dd": "$300 + IVA",
+      "small": "si no cubres el pago mínimo a tiempo"
+    },
+    {
+      "dt": "Reposición",
+      "dd": "$150 + IVA",
+      "small": "por deterioro, robo o extravío"
+    }
+  ],
+  "requisitos": [
+    "No necesitas historial crediticio, según Stori"
+  ],
+  "bueno": [
+    "Sin anualidad",
+    "Puedes solicitarla aunque no tengas historial crediticio",
+    "Hasta 10% de cashback, según su sitio"
+  ],
+  "considerar": [
+    "Comisión por apertura de $500, según su tabla de costos",
+    "CAT promedio de 192.2% sin IVA: paga el total cada mes para no generar intereses",
+    "Si no cubres el pago mínimo a tiempo, pagas $300 + IVA"
+  ],
+  "faq": [
+    {
+      "q": "¿Stori Green cobra anualidad?",
+      "a": "No: su comisión anual es de $0 sin IVA. Su tabla de costos sí indica una comisión por apertura de $500."
+    },
+    {
+      "q": "¿Cuál es el CAT de Stori Green?",
+      "a": "CAT promedio de 192.2% sin IVA, con tasa de interés anual de 111.2% sin IVA, para Stori Green Nivel 2. Fecha de cálculo: 31 de julio de 2026; vigencia del 1 de septiembre de 2026 al 28 de febrero de 2027."
+    },
+    {
+      "q": "¿Necesito historial crediticio?",
+      "a": "No necesariamente: según Stori, puedes solicitarla aunque aún no tengas historial crediticio."
+    },
+    {
+      "q": "¿Quién ofrece Stori Green?",
+      "a": "Stori México, S.A. de C.V., Sociedad Financiera Popular."
+    }
+  ],
+  "leyenda": "Stori Green Nivel 2: CAT promedio 192.2% sin IVA. Tasa de interés anual 111.2% sin IVA. Comisión anual $0.00 sin IVA. Fecha de cálculo: 31 de julio de 2026. Vigencia: del 1 de septiembre de 2026 al 28 de febrero de 2027. Producto de Stori México, S.A. de C.V., S.F.P.",
+  "leyenda_corta": "CAT PROMEDIO 192.2% sin IVA. Vigente al 28 de febrero de 2027.",
+  "notas": [],
+  "fuentes": [
+    {
+      "url": "https://www.storicard.com/",
+      "txt": "storicard.com: anualidad, cashback, historial crediticio y quién ofrece el producto",
+      "tipo": "directa",
+      "claves": [
+        "Stori México",
+        "10%"
+      ],
+      "fecha": "2026-12-18",
+      "archivo": "https://web.archive.org/web/20261218070128/https://www.storicard.com/"
+    },
+    {
+      "url": "https://www.storicard.com/files/costos-y-comisiones-credito.pdf",
+      "txt": "Stori: tabla de costos y comisiones de tarjetas de crédito (CAT, tasas, apertura)",
+      "tipo": "directa",
+      "claves": [
+        "192.2%",
+        "111.2%",
+        "$500",
+        "28 de febrero de 2027",
+        "31 de julio de 2026"
+      ],
+      "fecha": "2026-12-18",
+      "archivo": "https://web.archive.org/web/20261218070224/https://www.storicard.com/files/costos-y-comisiones-credito.pdf"
+    }
+  ],
+  "schema": {
+    "tipo": "CreditCard",
+    "monto_min": null,
+    "monto_max": null,
+    "plazo_min_dias": null,
+    "plazo_max_dias": null,
+    "cat_min": 192.2,
+    "cat_max": null,
+    "categoria": "Tarjeta de crédito"
+  },
+  "revisado": "2026-12-10",
+  "pendiente": "",
+  "para_quien": [
+    "sin_historial",
+    "sin_anualidad",
+    "cashback"
+  ],
+  "alternativa": "",
+  "cambios": []
+}

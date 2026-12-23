@@ -1,0 +1,1305 @@
+---
+openapi: 3.1.0
+info:
+  title: APISOL-AFILIADOS
+  version: '1.0'
+paths:
+  "/v1/liveness/":
+    get:
+      tags:
+      - liveness
+      summary: Liveness
+      operationId: liveness_v1_liveness__get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+  "/v1/pre-solicitudes/{id}/":
+    get:
+      tags:
+      - Afiliados-externo
+      summary: Get Presolicitud
+      operationId: get_presolicitud_v1_pre_solicitudes__id___get
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: string
+          title: Id
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/PresolicitudResponse"
+        '411':
+          description: Invalid Header Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '412':
+          description: JWT Decode Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '413':
+          description: CSRF Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '414':
+          description: Missing Token Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '415':
+          description: Revoked Token Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '416':
+          description: Access Token Required Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '417':
+          description: Refresh Token Required Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '418':
+          description: Fresh Token Required Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+  "/v1/pre-solicitudes/":
+    post:
+      tags:
+      - Afiliados-externo
+      summary: Add Presolicitud
+      operationId: add_presolicitud_v1_pre_solicitudes__post
+      requestBody:
+        content:
+          application/json:
+            schema:
+              "$ref": "#/components/schemas/PresolicitudRequest"
+        required: true
+      responses:
+        '201':
+          description: Successful Response
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/PresolicitudResponse"
+        '411':
+          description: Invalid Header Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '412':
+          description: JWT Decode Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '413':
+          description: CSRF Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '414':
+          description: Missing Token Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '415':
+          description: Revoked Token Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '416':
+          description: Access Token Required Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '417':
+          description: Refresh Token Required Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '418':
+          description: Fresh Token Required Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+  "/v1/pre-solicitudes/catalogo/paises/":
+    get:
+      tags:
+      - Afiliados-externo
+      summary: Get  Catalogo Paises
+      operationId: get__catalogo_paises_v1_pre_solicitudes_catalogo_paises__get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/CatalogoPaisesResponse"
+        '411':
+          description: Invalid Header Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '412':
+          description: JWT Decode Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '413':
+          description: CSRF Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '414':
+          description: Missing Token Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '415':
+          description: Revoked Token Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '416':
+          description: Access Token Required Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '417':
+          description: Refresh Token Required Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '418':
+          description: Fresh Token Required Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+  "/v1/pre-solicitudes/catalogo/nacionalidades/":
+    get:
+      tags:
+      - Afiliados-externo
+      summary: Catalogo Nacionalidades
+      operationId: catalogo_nacionalidades_v1_pre_solicitudes_catalogo_nacionalidades__get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/CatalogoNacionalidadesResponse"
+        '411':
+          description: Invalid Header Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '412':
+          description: JWT Decode Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '413':
+          description: CSRF Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '414':
+          description: Missing Token Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '415':
+          description: Revoked Token Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '416':
+          description: Access Token Required Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '417':
+          description: Refresh Token Required Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '418':
+          description: Fresh Token Required Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+  "/v1/pre-solicitudes/catalogo/estados-mexico/":
+    get:
+      tags:
+      - Afiliados-externo
+      summary: Catalog Edo Mexico
+      operationId: catalog_edo_mexico_v1_pre_solicitudes_catalogo_estados_mexico__get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/CatalogoEstadosRepublicaMexicana"
+        '411':
+          description: Invalid Header Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '412':
+          description: JWT Decode Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '413':
+          description: CSRF Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '414':
+          description: Missing Token Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '415':
+          description: Revoked Token Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '416':
+          description: Access Token Required Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '417':
+          description: Refresh Token Required Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '418':
+          description: Fresh Token Required Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+  "/v1/pre-solicitudes/catalogo/edo-civil/":
+    get:
+      tags:
+      - Afiliados-externo
+      summary: Catalogo Edo Civil
+      operationId: catalogo_edo_civil_v1_pre_solicitudes_catalogo_edo_civil__get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/CatalogoEstadoCivilResponse"
+        '411':
+          description: Invalid Header Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '412':
+          description: JWT Decode Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '413':
+          description: CSRF Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '414':
+          description: Missing Token Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '415':
+          description: Revoked Token Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '416':
+          description: Access Token Required Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '417':
+          description: Refresh Token Required Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '418':
+          description: Fresh Token Required Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+  "/v1/pre-solicitudes/catalogo/grado-estudios/":
+    get:
+      tags:
+      - Afiliados-externo
+      summary: Catalogo Grado Estudio
+      operationId: catalogo_grado_estudio_v1_pre_solicitudes_catalogo_grado_estudios__get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/CatalogoGradoEstudios"
+        '411':
+          description: Invalid Header Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '412':
+          description: JWT Decode Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '413':
+          description: CSRF Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '414':
+          description: Missing Token Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '415':
+          description: Revoked Token Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '416':
+          description: Access Token Required Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '417':
+          description: Refresh Token Required Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '418':
+          description: Fresh Token Required Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+  "/v1/pre-solicitudes/catalogo/nivel-estudios/":
+    get:
+      tags:
+      - Afiliados-externo
+      summary: Catalogo Nivel Estudio
+      operationId: catalogo_nivel_estudio_v1_pre_solicitudes_catalogo_nivel_estudios__get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/CatalogoNivelEstudios"
+        '411':
+          description: Invalid Header Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '412':
+          description: JWT Decode Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '413':
+          description: CSRF Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '414':
+          description: Missing Token Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '415':
+          description: Revoked Token Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '416':
+          description: Access Token Required Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '417':
+          description: Refresh Token Required Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '418':
+          description: Fresh Token Required Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+  "/v1/pre-solicitudes/catalogo/genero/":
+    get:
+      tags:
+      - Afiliados-externo
+      summary: Catalogo Genero
+      operationId: catalogo_genero_v1_pre_solicitudes_catalogo_genero__get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/CatalogGenero"
+        '411':
+          description: Invalid Header Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '412':
+          description: JWT Decode Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '413':
+          description: CSRF Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '414':
+          description: Missing Token Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '415':
+          description: Revoked Token Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '416':
+          description: Access Token Required Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '417':
+          description: Refresh Token Required Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '418':
+          description: Fresh Token Required Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/ValidationErrorModel"
+ 
+  "/metrics":
+    get:
+      summary: Metrics
+      description: Endpoint that serves Prometheus metrics.
+      operationId: metrics_metrics_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+components:
+  schemas:
+    BurodeCreditoRequest:
+      properties:
+        bc_score:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Bc Score
+        fecha_hora_consulta:
+          anyOf:
+          - type: string
+            format: date-time
+          - type: 'null'
+          title: Fecha Hora Consulta
+      type: object
+      title: BurodeCreditoRequest
+      description: Data model for validating and serializing credit information.
+    CatalogGenero:
+      properties:
+        status:
+          type: integer
+          title: Status
+          default: 200
+        generos:
+          anyOf:
+          - items:
+              "$ref": "#/components/schemas/Genero"
+            type: array
+          - type: 'null'
+          title: lista de generos aceptados
+      type: object
+      title: CatalogGenero
+    CatalogoEstadoCivilResponse:
+      properties:
+        status:
+          type: integer
+          title: Estatus de la operacion catalogo estado civil
+        lista_estado_civil:
+          anyOf:
+          - items:
+              "$ref": "#/components/schemas/EstadoCivil"
+            type: array
+          - type: 'null'
+          title: Estado Civil
+          description: lista de estado civil
+      type: object
+      required:
+      - status
+      title: CatalogoEstadoCivilResponse
+    CatalogoEstadosRepublicaMexicana:
+      properties:
+        status:
+          type: integer
+          title: Estatus de la operacion catalogo estados de México
+        estados_mexico:
+          anyOf:
+          - items:
+              "$ref": "#/components/schemas/EstadoMexico"
+            type: array
+          - type: 'null'
+          title: Estados de la Republica
+          description: lista de Estados de la Republica
+      type: object
+      required:
+      - status
+      title: CatalogoEstadosRepublicaMexicana
+    CatalogoGradoEstudios:
+      properties:
+        status:
+          type: integer
+          title: Estatus de la operacion de estudios
+        grado_estudios:
+          anyOf:
+          - items:
+              "$ref": "#/components/schemas/GradoEstudios"
+            type: array
+          - type: 'null'
+          title: grado estudios
+          description: lista de grado estudios
+      type: object
+      required:
+      - status
+      title: CatalogoGradoEstudios
+    CatalogoNacionalidadesResponse:
+      properties:
+        status:
+          type: integer
+          title: Estatus de la operacion de nacionalidades
+        nacionalidades:
+          anyOf:
+          - items:
+              "$ref": "#/components/schemas/Nacionalidad"
+            type: array
+          - type: 'null'
+          title: nacionalidades
+          description: lista de nacionalidades
+      type: object
+      required:
+      - status
+      title: CatalogoNacionalidadesResponse
+    CatalogoNivelEstudios:
+      properties:
+        status:
+          type: integer
+          title: Estatus de la operacion de estudios
+        nivel_estudios:
+          anyOf:
+          - items:
+              "$ref": "#/components/schemas/NivelEstudios"
+            type: array
+          - type: 'null'
+          title: nivel estudios
+          description: lista de nivel estudios
+      type: object
+      required:
+      - status
+      title: CatalogoNivelEstudios
+    CatalogoPaisesResponse:
+      properties:
+        status:
+          type: integer
+          title: Estatus de la operacion de paises
+        paises:
+          anyOf:
+          - items:
+              "$ref": "#/components/schemas/Pais"
+            type: array
+          - type: 'null'
+          title: Paises
+          description: catalogos de paises
+      type: object
+      required:
+      - status
+      title: CatalogoPaisesResponse
+    CreditosRequest:
+      properties:
+        tarjeta_cred_vigente:
+          anyOf:
+          - type: boolean
+          - type: 'null'
+          title: Tarjeta Cred Vigente
+        ultimos_digitos:
+          anyOf:
+          - type: string
+            maxLength: 5
+          - type: 'null'
+          title: Ultimos Digitos
+        credito_hipotecario:
+          anyOf:
+          - type: boolean
+          - type: 'null'
+          title: Credito Hipotecario
+        credito_automotriz:
+          anyOf:
+          - type: boolean
+          - type: 'null'
+          title: Credito Automotriz
+      type: object
+      title: CreditosRequest
+      description: Data model for validating and serializing credit information.
+    DireccionRequest:
+      properties:
+        cp:
+          anyOf:
+          - type: string
+          - type: 'null'
+          title: Cp
+        calle:
+          anyOf:
+          - type: string
+            maxLength: 100
+          - type: 'null'
+          title: Calle
+        num_ext:
+          anyOf:
+          - type: string
+            maxLength: 15
+          - type: 'null'
+          title: Num Ext
+        num_int:
+          anyOf:
+          - type: string
+            maxLength: 15
+          - type: 'null'
+          title: Num Int
+        mz:
+          anyOf:
+          - type: string
+            maxLength: 10
+          - type: 'null'
+          title: Mz
+        lote:
+          anyOf:
+          - type: string
+            maxLength: 10
+          - type: 'null'
+          title: Lote
+      type: object
+      title: DireccionRequest
+      description: Data model for validating and serializing address information.
+    EstadoCivil:
+      properties:
+        id_edo_civil:
+          type: integer
+          title: id estado civil
+          description: id del estado civil
+        estado_civil:
+          type: string
+          maxLength: 50
+          title: estado civil
+          description: estado civil
+      type: object
+      required:
+      - id_edo_civil
+      - estado_civil
+      title: EstadoCivil
+    EstadoMexico:
+      properties:
+        id_estado:
+          type: integer
+          title: 'id estado '
+          description: id del estado de México
+        nombre_estado:
+          type: string
+          maxLength: 50
+          title: nombre estado
+          description: nombre del estado del México
+        clave:
+          type: string
+          maxLength: 5
+          title: clave estado
+          description: clave del estado del México
+      type: object
+      required:
+      - id_estado
+      - nombre_estado
+      - clave
+      title: EstadoMexico
+    EstudiosRequest:
+      properties:
+        estudias_actualmente:
+          anyOf:
+          - type: boolean
+          - type: 'null'
+          title: Estudias Actualmente
+        id_nivel_estudios:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Id Nivel Estudios
+        id_grado_max_estudios:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Id Grado Max Estudios
+      type: object
+      title: EstudiosRequest
+      description: Data model for validating and serializing education information.
+    Genero:
+      properties:
+        id:
+          type: integer
+          title: id Genero
+        clave:
+          type: string
+          title: Clave
+        descripcion:
+          type: string
+          title: Descripcion
+      type: object
+      required:
+      - id
+      - clave
+      - descripcion
+      title: Genero
+    GradoEstudios:
+      properties:
+        id:
+          type: integer
+          title: id grado estudios
+          description: id grado estudios
+        grado:
+          type: string
+          maxLength: 50
+          title: " grado estudios"
+          description: " grado estudios"
+      type: object
+      required:
+      - id
+      - grado
+      title: GradoEstudios
+    Nacionalidad:
+      properties:
+        id_nacionalidad:
+          type: integer
+          title: id nacionalidad
+          description: id nacionalidad generado por el sistema
+        nacionalidad:
+          type: string
+          maxLength: 50
+          title: nacionalidad
+          description: nombre de la nacionalidad
+        clave:
+          type: string
+          maxLength: 5
+          title: clave nacionalidad
+          description: clave de la nacionalidad
+      type: object
+      required:
+      - id_nacionalidad
+      - nacionalidad
+      - clave
+      title: Nacionalidad
+    NivelEstudios:
+      properties:
+        id:
+          type: integer
+          title: id nivel estudios
+        nivel:
+          type: string
+          maxLength: 50
+          title: " nivel estudios"
+          description: " nivel estudios"
+      type: object
+      required:
+      - id
+      - nivel
+      title: NivelEstudios
+    Pais:
+      properties:
+        id_pais:
+          type: integer
+          title: id pais
+          description: id del pais generado por el sistema
+        pais:
+          type: string
+          maxLength: 50
+          title: pais
+          description: nombre del pais
+        clave:
+          type: string
+          maxLength: 50
+          title: clave del pais
+          description: clave del pais
+      type: object
+      required:
+      - id_pais
+      - pais
+      - clave
+      title: Pais
+    PresolicitudRequest:
+      properties:
+        email:
+          type: string
+          maxLength: 150
+          minLength: 6
+          title: Email
+        fecha_hora_envio:
+          type: string
+          format: date-time
+          title: Fecha Hora Envio
+        cod_ref:
+          type: integer
+          title: Canal Numerico de comunicación
+          description: Canal Numerico de comunicacion
+        id_afiliado_env:
+          anyOf:
+          - type: string
+          - type: 'null'
+          title: identificador por parte del afiliado
+        visible:
+          type: boolean
+          title: Visible
+          description: Campo Exclusivo para Vexi no debe ser enviado
+          default: true
+        prospecto:
+          anyOf:
+          - "$ref": "#/components/schemas/ProspectoRequest"
+          - type: 'null'
+        direccion:
+          anyOf:
+          - "$ref": "#/components/schemas/DireccionRequest"
+          - type: 'null'
+        telefono:
+          anyOf:
+          - "$ref": "#/components/schemas/TelefonoRequest"
+          - type: 'null'
+        creditos:
+          anyOf:
+          - "$ref": "#/components/schemas/CreditosRequest"
+          - type: 'null'
+        estudios:
+          anyOf:
+          - "$ref": "#/components/schemas/EstudiosRequest"
+          - type: 'null'
+        buro:
+          anyOf:
+          - "$ref": "#/components/schemas/BurodeCreditoRequest"
+          - type: 'null'
+      type: object
+      required:
+      - email
+      - cod_ref
+      title: PresolicitudRequest
+      description: Data model for validating and serializing pre-request information.
+      example:
+        buro:
+          bc_score: 123
+          fecha_hora_consulta: '2023-10-14 15:00:00'
+        cod_ref: 123456
+        creditos:
+          credito_automotriz: 1
+          credito_hipotecario: 1
+          tarjeta_cred_vigente: 1
+          ultimos_digitos: '1234'
+        direccion:
+          calle: calle miraFlores
+          cp: '97390'
+          lote: '2'
+          mz: '1'
+          num_ext: '120'
+          num_int: '123'
+        email: donquijote@vexi.mx
+        estudios:
+          estudias_actualmente: 1
+          id_grado_max_estudios: 1
+          id_nivel_estudios: 4
+        id_afiliado_env: asdggjsd19231203
+        prospecto:
+          CURP: QDEM760531HMCRMR04
+          RFC: QDEM760531
+          ap_materno: Perez
+          ap_paterno: de la mancha
+          fecha_nac: '1976-05-31'
+          genero: 1
+          id_entidad_nac: 29
+          id_estado_civil: 1
+          id_nacionalidad: 1
+          id_pais_nacimiento: 1
+          primer_nombre: Don
+          segundo_nombre: Quijote
+        telefono:
+          celular: '5555116161'
+          lada: '52'
+        visible: true
+    PresolicitudResponse:
+      properties:
+        email:
+          anyOf:
+          - type: string
+          - type: 'null'
+          title: Email
+        fecha_hora_envio:
+          anyOf:
+          - type: string
+            format: date-time
+          - type: 'null'
+          title: Fecha Hora Envio
+        cod_ref:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Cod Ref
+        id_afiliado_env:
+          anyOf:
+          - type: string
+          - type: 'null'
+          title: Id Afiliado Env
+        visible:
+          anyOf:
+          - type: boolean
+          - type: 'null'
+          title: Visible
+        prospecto:
+          anyOf:
+          - "$ref": "#/components/schemas/ProspectoRequest"
+          - type: 'null'
+        direccion:
+          anyOf:
+          - "$ref": "#/components/schemas/DireccionRequest"
+          - type: 'null'
+        telefono:
+          anyOf:
+          - "$ref": "#/components/schemas/TelefonoRequest"
+          - type: 'null'
+        creditos:
+          anyOf:
+          - "$ref": "#/components/schemas/CreditosRequest"
+          - type: 'null'
+        estudios:
+          anyOf:
+          - "$ref": "#/components/schemas/EstudiosRequest"
+          - type: 'null'
+        buro:
+          anyOf:
+          - "$ref": "#/components/schemas/BurodeCreditoRequest"
+          - type: 'null'
+        _id:
+          anyOf:
+          - type: string
+          - type: 'null'
+          title: Id
+        url:
+          anyOf:
+          - type: string
+          - type: 'null'
+          title: Url
+      type: object
+      title: PresolicitudResponse
+      description: Data model for serializing pre-request responses.
+      example:
+        buro:
+          bc_score: 123
+          fecha_hora_consulta: '2023-10-14 15:00:00'
+        cod_ref: 123456
+        creditos:
+          credito_automotriz: 1
+          credito_hipotecario: 1
+          tarjeta_cred_vigente: 1
+          ultimos_digitos: '1234'
+        direccion:
+          calle: calle miraFlores
+          cp: '97390'
+          lote: '2'
+          mz: '1'
+          num_ext: '120'
+          num_int: '123'
+        email: donquijote@vexi.mx
+        estudios:
+          estudias_actualmente: 1
+          id_grado_max_estudios: 1
+          id_nivel_estudios: 4
+        id_afiliado_env: asdggjsd19231203
+        prospecto:
+          CURP: QDEM760531HMCRMR04
+          RFC: QDEM760531
+          ap_materno: Perez
+          ap_paterno: de la mancha
+          fecha_nac: '1976-05-31'
+          genero: 1
+          id_entidad_nac: 29
+          id_estado_civil: 1
+          id_nacionalidad: 1
+          id_pais_nacimiento: 1
+          primer_nombre: Don
+          segundo_nombre: Quijote
+        telefono:
+          celular: '5555116161'
+          lada: '52'
+        visible: true
+        _id: "6723f6bcf9ce36ef2b8e92d7"
+        url: "https://solicitud-qa.intravexi.mx?email=donquijote@vexi.mx"
+    ProspectoRequest:
+      properties:
+        primer_nombre:
+          type: string
+          maxLength: 50
+          minLength: 2
+          title: Primer Nombre
+        segundo_nombre:
+          anyOf:
+          - type: string
+            maxLength: 100
+          - type: 'null'
+          title: Segundo Nombre
+        ap_paterno:
+          type: string
+          maxLength: 50
+          minLength: 2
+          title: Ap Paterno
+        ap_materno:
+          anyOf:
+          - type: string
+          - type: 'null'
+          title: Ap Materno
+        fecha_nac:
+          anyOf:
+          - type: string
+          - type: 'null'
+          title: Fecha Nac
+        id_pais_nacimiento:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Id Pais Nacimiento
+        id_nacionalidad:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Id Nacionalidad
+        id_entidad_nac:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Id Entidad Nac
+        id_estado_civil:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Id Estado Civil
+        genero:
+          anyOf:
+          - type: string
+            maxLength: 5
+          - type: 'null'
+          title: Genero
+        CURP:
+          anyOf:
+          - type: string
+            maxLength: 22
+          - type: 'null'
+          title: Curp
+        RFC:
+          anyOf:
+          - type: string
+            maxLength: 15
+          - type: 'null'
+          title: Rfc
+      type: object
+      required:
+      - primer_nombre
+      - ap_paterno
+      title: ProspectoRequest
+      description: Data model for validating and serializing prospect information.
+    TelefonoRequest:
+      properties:
+        celular:
+          anyOf:
+          - type: string
+          - type: 'null'
+          title: Celular
+        lada:
+          anyOf:
+          - type: string
+          - type: 'null'
+          title: Lada
+      type: object
+      title: TelefonoRequest
+      description: Data model for validating and serializing phone information.
+    ValidationErrorModel:
+      properties:
+        message:
+          type: string
+          title: Message
+        status:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Status
+          default: 422
+        details:
+          type: string
+          title: Details
+      type: object
+      required:
+      - message
+      - details
+      title: ValidationErrorModel

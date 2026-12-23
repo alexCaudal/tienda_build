@@ -1,0 +1,137 @@
+{
+  "slug": "plamigo",
+  "marca": "Plamigo",
+  "tipo": "prestamo",
+  "publicar": false,
+  "indexar": false,
+  "orden": 60,
+  "pagina": "",
+  "etiqueta": "SOFOM registrada en SIPRES",
+  "logo": "/assets/logos/plamigo.webp",
+  "imagen": "",
+  "emisor_linea": "",
+  "producto": "Préstamo personal Plamigo",
+  "cta": "Solicitar en Plamigo",
+  "cta_sub": "",
+  "sitio": "https://plamigo.mx/",
+  "sitio_txt": "plamigo.mx",
+  "tracking_url": "",
+  "sync": [
+    {
+      "oferta": 1344,
+      "modelo": "CPS",
+      "pago": "21 USD"
+    }
+  ],
+  "empresa": {
+    "razon_social": "Polinomio Económico de Occidente, S.A.P.I. de C.V., SOFOM, E.N.R.",
+    "figura": "Sociedad financiera de objeto múltiple, entidad no regulada (SOFOM E.N.R.)",
+    "registro": "Según su sitio: registrada ante la CONDUSEF, inscrita en el SIPRES y en el Buró de Entidades Financieras, y supervisada por la CNBV solo para efectos del artículo 56 de la LGOAAC.",
+    "domicilio": "Boulevard de la Santa Cruz 13, int. N-9, col. Boulevares, C.P. 53140, Naucalpan de Juárez, Estado de México",
+    "hermana": ""
+  },
+  "titulo": "Préstamos Plamigo: CAT, plazos y requisitos · FinTienda",
+  "descripcion": "Plamigo presta hasta $10,000 a 61–90 días. Tasa diaria de 2% a 4% y CAT de 329,119% a 13,097,694% sin IVA según producto. Requisitos y quién presta.",
+  "h1": "Préstamos Plamigo",
+  "lead": "Plamigo presta hasta $10,000 pesos a plazos de 61 a 90 días. Su CAT va de 329,119.47% a 13,097,693.75% sin IVA, según el producto. Lo otorga Polinomio Económico de Occidente, S.A.P.I. de C.V., SOFOM, E.N.R.",
+  "datos": [
+    {
+      "dt": "Monto",
+      "dd": "Hasta $10,000",
+      "small": "su sección legal indica de $500 a $20,000"
+    },
+    {
+      "dt": "Plazo",
+      "dd": "61 a 90 días",
+      "small": "de 2 a 3 meses"
+    },
+    {
+      "dt": "CAT",
+      "dd": "Desde 329,119%",
+      "small": "hasta 13,097,694% sin IVA, según producto"
+    },
+    {
+      "dt": "Tasa diaria",
+      "dd": "2% a 4%",
+      "small": "720% a 1,440% anual"
+    }
+  ],
+  "costos": [
+    {
+      "dt": "CAT Distinguido",
+      "dd": "329,119.47%",
+      "small": "sin IVA, tasa fija diaria de 2.00% (720.00% anual)"
+    },
+    {
+      "dt": "CAT Exclusivo",
+      "dd": "2,390,366.02%",
+      "small": "sin IVA, tasa fija diaria de 3.00% (1,080.00% anual)"
+    },
+    {
+      "dt": "CAT Oportuno",
+      "dd": "13,097,693.75%",
+      "small": "sin IVA, tasa fija diaria de 4.00% (1,440.00% anual)"
+    },
+    {
+      "dt": "Fecha de cálculo",
+      "dd": "16 oct 2026",
+      "small": "según su sección legal"
+    }
+  ],
+  "requisitos": [
+    "Ser mexicano, mayor de 18 años y vivir en México",
+    "Tener ingresos regulares",
+    "Celular mexicano y correo electrónico",
+    "Cuenta bancaria a tu nombre",
+    "INE o IFE y verificación de identidad"
+  ],
+  "bueno": [
+    "SOFOM E.N.R. inscrita en el SIPRES y en el Buró de Entidades Financieras, según su sitio",
+    "Sin aval y con respuesta en minutos, según su sitio",
+    "El dinero llega directo a tu cuenta bancaria"
+  ],
+  "considerar": [
+    "CAT de 329,119.47% a 13,097,693.75% sin IVA según el producto, calculado al 16 de octubre de 2026",
+    "Tasa ordinaria fija de 2% a 4% diario",
+    "Pide ingresos regulares y cuenta bancaria a tu nombre"
+  ],
+  "faq": [
+    {
+      "q": "¿Cuánto presta Plamigo?",
+      "a": "Su sitio anuncia préstamos de $1,000 a $10,000 pesos; su sección legal indica montos de $500 a $20,000."
+    },
+    {
+      "q": "¿A qué plazo se paga?",
+      "a": "De 61 a 90 días."
+    },
+    {
+      "q": "¿Cuánto cuesta un préstamo de Plamigo?",
+      "a": "Publica tres productos con tasa ordinaria fija diaria de 2% a 4% (720% a 1,440% anual) y CAT de 329,119.47% a 13,097,693.75% sin IVA, calculados al 16 de octubre de 2026."
+    },
+    {
+      "q": "¿Quién otorga el préstamo?",
+      "a": "Polinomio Económico de Occidente, S.A.P.I. de C.V., SOFOM, E.N.R., que según su sitio está inscrita en el SIPRES de la CONDUSEF. FinTienda no otorga créditos."
+    }
+  ],
+  "leyenda": "CAT de 329,119.47% (Distinguido) a 13,097,693.75% (Oportuno) sin IVA. Para fines informativos y de comparación. Calculado al 16 de octubre de 2026. Tasa ordinaria fija diaria: Distinguido 2.00% (720.00% anual), Exclusivo 3.00% (1,080.00% anual), Oportuno 4.00% (1,440.00% anual). Plamigo es el nombre comercial de Polinomio Económico de Occidente, S.A.P.I. de C.V., SOFOM, E.N.R.",
+  "leyenda_corta": "CAT de 329,119.47% a 13,097,693.75% sin IVA según producto. Informativo. Calculado al 16 de octubre de 2026.",
+  "notas": [],
+  "fuentes": [
+    {
+      "url": "https://plamigo.mx/",
+      "txt": "plamigo.mx: monto, plazo, tasas, CAT por producto, requisitos, registro y domicilio"
+    }
+  ],
+  "schema": {
+    "tipo": "LoanOrCredit",
+    "monto_min": 1000,
+    "monto_max": 10000,
+    "plazo_min_dias": 61,
+    "plazo_max_dias": 90,
+    "cat_min": 329119.47,
+    "cat_max": 13097693.75,
+    "categoria": ""
+  },
+  "revisado": "2026-12-05",
+  "pendiente": "Убрана с витрины 10.12.2026 по решению Алекса: CAT 329 119,47% – 13 097 693,75% sin IVA (подтверждено на plamigo.mx, расчёт 16.10.2026). Оффер Sync #1344 сейчас 17 USD за займ."
+}

@@ -1,0 +1,187 @@
+{
+ "slug": "plata",
+ "marca": "Plata Card",
+ "tipo": "tarjeta",
+ "publicar": true,
+ "indexar": true,
+ "orden": 62,
+ "pagina": "",
+ "etiqueta": "Cashback en las categorías que eliges cada mes",
+ "logo": "/assets/logos/plata.webp",
+ "imagen": "",
+ "emisor_linea": "",
+ "producto": "Plata Crédito, tarjeta de crédito de Banco Plata",
+ "cta": "Solicitar en Banco Plata",
+ "cta_sub": "",
+ "sitio": "https://bancoplata.mx/es",
+ "sitio_txt": "bancoplata.mx",
+ "tracking_url": "",
+ "sync": [],
+ "empresa": {
+  "razon_social": "Banco Plata, S.A., Institución de Banca Múltiple",
+  "figura": "Banco (institución de banca múltiple)",
+  "registro": "Según su folleto informativo, Banco Plata, S.A., Institución de Banca Múltiple emite la tarjeta Plata Crédito.",
+  "domicilio": "Mariano Escobedo 476, piso 1, col. Anzures, C.P. 11590, Miguel Hidalgo, Ciudad de México",
+  "hermana": ""
+ },
+ "titulo": "Plata Card (Banco Plata): CAT, anualidad y requisitos · FinTienda",
+ "descripcion": "Plata Card de Banco Plata: CAT promedio ponderado 169.3% sin IVA, anualidad de $199 más IVA (gratis los primeros 3 meses) y cashback por categorías.",
+ "h1": "Tarjeta de Crédito Plata (Plata Card)",
+ "lead": "Plata Card es como se conoce a Plata Crédito, la tarjeta de crédito Mastercard de Banco Plata. Según su folleto informativo, cobra una comisión anual de $199 más IVA, sin costo los primeros 3 meses; su CAT promedio ponderado es de 169.3% sin IVA y su tasa fija anual promedio ponderada, de 105.91% sin IVA. Se solicita en la app o en el sitio de Banco Plata con tu INE vigente.",
+ "datos": [
+  {
+   "dt": "Anualidad",
+   "dd": "$199",
+   "small": "más IVA; sin costo los primeros 3 meses"
+  },
+  {
+   "dt": "CAT promedio ponderado",
+   "dd": "169.3%",
+   "small": "sin IVA, informativo"
+  },
+  {
+   "dt": "Tasa de interés",
+   "dd": "105.91%",
+   "small": "fija anual promedio ponderada, sin IVA"
+  },
+  {
+   "dt": "Cashback",
+   "dd": "0.5%",
+   "small": "si eliges «Todas las compras»; hasta 15% en algunos comercios participantes"
+  }
+ ],
+ "costos": [
+  {
+   "dt": "Comisión anual",
+   "dd": "$199",
+   "small": "más IVA; sin costo los primeros 3 meses"
+  },
+  {
+   "dt": "Pago tardío",
+   "dd": "$400",
+   "small": "más IVA, por evento"
+  },
+  {
+   "dt": "Disposición de efectivo",
+   "dd": "10%",
+   "small": "del monto, en cajeros propios, de otros bancos o del extranjero, más IVA"
+  },
+  {
+   "dt": "Transferencia de saldo desde la app",
+   "dd": "10%",
+   "small": "del monto de la operación, más IVA"
+  },
+  {
+   "dt": "Meses sin intereses (con comisión)",
+   "dd": "10.5% a 30%",
+   "small": "a 3, 6, 9 o 12 meses: 10.5%, 21%, 22.5% o 30% del monto inicial de la compra, más IVA"
+  },
+  {
+   "dt": "Tarjeta personalizada o metálica (opcional)",
+   "dd": "$199 / $999",
+   "small": "por emisión o por reposición por robo o extravío, más IVA"
+  },
+  {
+   "dt": "Paquetes de beneficios",
+   "dd": "$99 al mes",
+   "small": "Recompensas básico o Plata Plus, si los contratas, más IVA"
+  }
+ ],
+ "requisitos": [
+  "Ser mayor de edad",
+  "Ser ciudadano mexicano o extranjero con permiso de residencia",
+  "INE vigente; si eres extranjero, pasaporte y el documento del INM que acredite tu calidad migratoria"
+ ],
+ "bueno": [
+  "Cada mes eliges hasta 4 categorías de cashback: 0.5% en todas las compras y hasta 15% en algunos comercios participantes",
+  "Sin costo de anualidad los primeros 3 meses",
+  "Mastercard con cobertura nacional e internacional",
+  "Solicitud en la app, en bancoplata.mx o por teléfono"
+ ],
+ "considerar": [
+  "Comisión anual de $199 más IVA, sin costo solo los primeros 3 meses",
+  "CAT promedio ponderado de 169.3% sin IVA: paga el total cada mes para no generar intereses",
+  "Pasar una compra a meses cuesta 10.5% a 3 meses, 21% a 6, 22.5% a 9 y 30% a 12, sobre el monto de la compra, más IVA",
+  "Tienes que elegir tus categorías de cashback cada mes",
+  "El cashback tiene un tope de $1,000 al mes ($3,000 con Plata Plus)"
+ ],
+ "faq": [
+  {
+   "q": "¿Plata Card cobra anualidad?",
+   "a": "Sí. Su folleto informativo marca una comisión anual de $199 más IVA, sin costo durante los primeros 3 meses."
+  },
+  {
+   "q": "¿Cuál es el CAT de Plata Card?",
+   "a": "CAT promedio ponderado de 169.3% sin IVA, para fines informativos y de comparación, con una tasa de interés ordinaria fija anual de 105.91% sin IVA, promedio ponderada por saldo. Banco Plata lo calculó el 18 de septiembre de 2026."
+  },
+  {
+   "q": "¿Qué necesito para solicitar Plata Card?",
+   "a": "Ser mayor de edad, ser ciudadano mexicano o extranjero con permiso de residencia y tener tu INE vigente (pasaporte y documento del INM si eres extranjero). Se solicita en la app de Banco Plata, en bancoplata.mx o al 55 9990 8880."
+  },
+  {
+   "q": "¿Cómo funciona el cashback de Plata?",
+   "a": "Cada mes eliges hasta 4 categorías. En «Todas las compras» recibes 0.5% (1% con Plata Plus) y en otras categorías hasta 15% en algunos comercios participantes. El tope es de $1,000 al mes, o $3,000 con Plata Plus."
+  },
+  {
+   "q": "¿Cuánto cuesta pasar una compra a meses con Plata?",
+   "a": "Según su folleto, 10.5% del monto inicial de la compra a 3 meses, 21% a 6 meses, 22.5% a 9 meses y 30% a 12 meses, más IVA."
+  },
+  {
+   "q": "¿Quién emite Plata Card?",
+   "a": "Banco Plata, S.A., Institución de Banca Múltiple. La tarjeta es Mastercard."
+  }
+ ],
+ "leyenda": "CAT Promedio Ponderado 169.3% sin IVA. Para fines informativos y de comparación. Tasa de interés ordinaria 105.91% fija anual sin IVA, promedio ponderada por saldo. Comisión anual $199 M.N. sin IVA (sin costo los primeros 3 meses). Calculado el 18 de septiembre de 2026. Producto de Banco Plata, S.A., Institución de Banca Múltiple.",
+ "leyenda_corta": "CAT PROMEDIO PONDERADO 169.3% sin IVA. Informativo. Calculado el 18 de septiembre de 2026.",
+ "notas": [],
+ "fuentes": [
+  {
+   "url": "https://prime.platacard.mx/file-service/static/eula/booklet.pdf",
+   "txt": "Banco Plata: folleto informativo de Plata Crédito (CAT, tasa, comisiones, cashback y requisitos)",
+   "tipo": "directa",
+   "fecha": "2026-12-17",
+   "claves": [
+    "169.3",
+    "105.91"
+   ],
+   "archivo": "https://web.archive.org/web/20261218022603/https://prime.platacard.mx/file-service/static/eula/booklet.pdf"
+  },
+  {
+   "url": "https://prime.platacard.mx/file-service/static/eula/contract.pdf",
+   "txt": "Banco Plata: contrato de Plata Crédito (domicilio del banco)",
+   "tipo": "directa",
+   "fecha": "2026-12-17",
+   "claves": [
+    "Mariano Escobedo"
+   ],
+   "archivo": "https://web.archive.org/web/20261218023021/https://prime.platacard.mx/file-service/static/eula/contract.pdf"
+  },
+  {
+   "url": "https://bancoplata.mx/es",
+   "txt": "bancoplata.mx: sitio oficial de la tarjeta",
+   "tipo": "directa",
+   "fecha": "2026-12-17",
+   "claves": [
+    "Plata"
+   ],
+   "archivo": "https://web.archive.org/web/20261218022944/https://bancoplata.mx/es"
+  }
+ ],
+ "schema": {
+  "tipo": "CreditCard",
+  "monto_min": null,
+  "monto_max": null,
+  "plazo_min_dias": null,
+  "plazo_max_dias": null,
+  "cat_min": 169.3,
+  "cat_max": null,
+  "categoria": "Tarjeta de crédito"
+ },
+ "revisado": "2026-12-17",
+ "pendiente": "Falta el logo (se muestra el monograma).",
+ "para_quien": [
+  "cashback"
+ ],
+ "alternativa": "",
+ "cambios": []
+}

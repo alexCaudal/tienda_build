@@ -1,0 +1,2220 @@
+{
+ "actualizado": "2026-12-20T16:10:00Z",
+ "que_es": "Evidencia de las fuentes de las fichas (protocolo del 17.12.2026). public/assets/evidencia: capturas de registros públicos que se muestran en el sitio. evidencia/originales: las mismas capturas sin recortar. evidencia/copias: copias privadas de páginas y documentos de las empresas; no se publican.",
+ "items": [
+  {
+   "pagina": "credmex",
+   "fuente": "https://webapps.condusef.gob.mx/SIPRES/jsp/pub/index.jsp",
+   "consulta": "Credmex",
+   "resultado": "SIPRES, búsqueda «Credmex»: 1 resultado. Impulsa tu Rendimiento, S.A.P.I. de C.V., SOFOM, E.N.R., clave de registro 695470, estatus «En operación», última actualización 05/10/2026.",
+   "archivo": "public/assets/evidencia/credmex/2026-12-17-sipres-credmex.png",
+   "capturado_utc": "2026-12-18T02:19:18Z",
+   "publica": true,
+   "original": "evidencia/originales/credmex/2026-12-17-sipres-credmex.png",
+   "sha256_original": "67f0c1d7936a5694207219b2e594c9cf07a4893682108d3050939ef36e8108a1",
+   "sha256_publica": "67f0c1d7936a5694207219b2e594c9cf07a4893682108d3050939ef36e8108a1"
+  },
+  {
+   "pagina": "alvos",
+   "fuente": "https://rpca.profeco.gob.mx/",
+   "consulta": "ANVL",
+   "resultado": "RPCA de la PROFECO, búsqueda por razón social «ANVL»: 1 resultado. ANVL Sociedad Anónima de Capital Variable, registro 3925-2023, apertura de crédito, estatus «Actualizado», 18/04/2023.",
+   "archivo": "public/assets/evidencia/alvos/2026-12-17-rpca-anvl.png",
+   "capturado_utc": "2026-12-18T02:21:03Z",
+   "publica": true,
+   "original": "evidencia/originales/alvos/2026-12-17-rpca-anvl.png",
+   "sha256_original": "c2b7dedb910cf89665d7f51805c29f58656491ac7c6d6444e3b0c4cb48f95ac6",
+   "sha256_publica": "c2b7dedb910cf89665d7f51805c29f58656491ac7c6d6444e3b0c4cb48f95ac6"
+  },
+  {
+   "pagina": "alvos",
+   "fuente": "https://webapps.condusef.gob.mx/SIPRES/jsp/pub/index.jsp",
+   "consulta": "alvos",
+   "resultado": "SIPRES, búsqueda «alvos»: 0 resultados.",
+   "archivo": "public/assets/evidencia/alvos/2026-12-17-sipres-alvos.png",
+   "capturado_utc": "2026-12-18T02:19:18Z",
+   "publica": true,
+   "original": "evidencia/originales/alvos/2026-12-17-sipres-alvos.png",
+   "sha256_original": "400be517b144ed483bda917c49c1d05a5ad399437836c1aa4cf29f0f8bb633f7",
+   "sha256_publica": "f798f4b95811f26b3e803e4a1cf1106df178e636e13b8753a968969232995d2c"
+  },
+  {
+   "pagina": "alvos",
+   "fuente": "https://webapps.condusef.gob.mx/SIPRES/jsp/pub/index.jsp",
+   "consulta": "ANVL",
+   "resultado": "SIPRES, búsqueda «ANVL»: 0 resultados.",
+   "archivo": "public/assets/evidencia/alvos/2026-12-17-sipres-anvl.png",
+   "capturado_utc": "2026-12-18T02:19:18Z",
+   "publica": true,
+   "original": "evidencia/originales/alvos/2026-12-17-sipres-anvl.png",
+   "sha256_original": "cefb324cc28f4a94b2e654d3c05249d9590957d773321a76f45d09914ba2c3a5",
+   "sha256_publica": "28516bc389ebf3ad2827871ff0916ab1723cc1b393c54b19302d98b4ea1760a6"
+  },
+  {
+   "pagina": "finpay",
+   "fuente": "https://rpca.profeco.gob.mx/",
+   "consulta": "ANVL",
+   "resultado": "RPCA de la PROFECO, búsqueda por razón social «ANVL»: 1 resultado. ANVL Sociedad Anónima de Capital Variable, registro 3925-2023, apertura de crédito, estatus «Actualizado», 18/04/2023.",
+   "archivo": "public/assets/evidencia/finpay/2026-12-17-rpca-anvl.png",
+   "capturado_utc": "2026-12-18T02:21:03Z",
+   "publica": true,
+   "original": "evidencia/originales/finpay/2026-12-17-rpca-anvl.png",
+   "sha256_original": "c2b7dedb910cf89665d7f51805c29f58656491ac7c6d6444e3b0c4cb48f95ac6",
+   "sha256_publica": "c2b7dedb910cf89665d7f51805c29f58656491ac7c6d6444e3b0c4cb48f95ac6"
+  },
+  {
+   "pagina": "finpay",
+   "fuente": "https://webapps.condusef.gob.mx/SIPRES/jsp/pub/index.jsp",
+   "consulta": "finpay",
+   "resultado": "SIPRES, búsqueda «finpay»: 0 resultados.",
+   "archivo": "public/assets/evidencia/finpay/2026-12-17-sipres-finpay.png",
+   "capturado_utc": "2026-12-18T02:19:52Z",
+   "publica": true,
+   "original": "evidencia/originales/finpay/2026-12-17-sipres-finpay.png",
+   "sha256_original": "44e83af2390720dd0fd174636d178f651ff1446c81672a5be87921b85f44e3dd",
+   "sha256_publica": "81061fc810234b744f1374693e75a0ca1f02f88378c9c075539b741a7170890a"
+  },
+  {
+   "pagina": "finpay",
+   "fuente": "https://webapps.condusef.gob.mx/SIPRES/jsp/pub/index.jsp",
+   "consulta": "ANVL",
+   "resultado": "SIPRES, búsqueda «ANVL»: 0 resultados.",
+   "archivo": "public/assets/evidencia/finpay/2026-12-17-sipres-anvl.png",
+   "capturado_utc": "2026-12-18T02:19:18Z",
+   "publica": true,
+   "original": "evidencia/originales/finpay/2026-12-17-sipres-anvl.png",
+   "sha256_original": "cefb324cc28f4a94b2e654d3c05249d9590957d773321a76f45d09914ba2c3a5",
+   "sha256_publica": "28516bc389ebf3ad2827871ff0916ab1723cc1b393c54b19302d98b4ea1760a6"
+  },
+  {
+   "pagina": "prestomin",
+   "fuente": "https://rpca.profeco.gob.mx/",
+   "consulta": "SOFI DIGITAL",
+   "resultado": "RPCA de la PROFECO, búsqueda por razón social «SOFI DIGITAL»: sin resultados.",
+   "archivo": "public/assets/evidencia/prestomin/2026-12-17-rpca-sofi-digital.png",
+   "capturado_utc": "2026-12-18T02:21:23Z",
+   "publica": true,
+   "original": "evidencia/originales/prestomin/2026-12-17-rpca-sofi-digital.png",
+   "sha256_original": "22b00aaab044fb6985fae9bbadc1c41495475a031b8dfbcd3a4a68733bcb4f79",
+   "sha256_publica": "3f3ac76f45937ee975d0c4e176b87a9b1bc6030a66514e0bd99aeb9d8bf37bfa"
+  },
+  {
+   "pagina": "prestomin",
+   "fuente": "https://webapps.condusef.gob.mx/SIPRES/jsp/pub/index.jsp",
+   "consulta": "prestomin",
+   "resultado": "SIPRES, búsqueda «prestomin»: 0 resultados.",
+   "archivo": "public/assets/evidencia/prestomin/2026-12-17-sipres-prestomin.png",
+   "capturado_utc": "2026-12-18T02:19:52Z",
+   "publica": true,
+   "original": "evidencia/originales/prestomin/2026-12-17-sipres-prestomin.png",
+   "sha256_original": "a3809f4d7caee768044a1ab060598ea971a7c35199b70cb73f10b3ecaadd1ec9",
+   "sha256_publica": "ac1ec8e81722f05a1f155eaa7776a26f6f6da302ad686a4c9e68f0bdb407e19e"
+  },
+  {
+   "pagina": "prestomin",
+   "fuente": "https://webapps.condusef.gob.mx/SIPRES/jsp/pub/index.jsp",
+   "consulta": "sofi digital",
+   "resultado": "SIPRES, búsqueda «sofi digital»: 0 resultados.",
+   "archivo": "public/assets/evidencia/prestomin/2026-12-17-sipres-sofi-digital.png",
+   "capturado_utc": "2026-12-18T02:20:25Z",
+   "publica": true,
+   "original": "evidencia/originales/prestomin/2026-12-17-sipres-sofi-digital.png",
+   "sha256_original": "0f1da961976b232e36c5b3cb53a0654723d28466bd59190f063948cef90d6e20",
+   "sha256_publica": "9e6567dfa7cf56649dc647e224eb5d6865e8a0a635eb3156093b2bf90681322f"
+  },
+  {
+   "pagina": "lanu",
+   "fuente": "https://rpca.profeco.gob.mx/",
+   "consulta": "SOFI DIGITAL",
+   "resultado": "RPCA de la PROFECO, búsqueda por razón social «SOFI DIGITAL»: sin resultados.",
+   "archivo": "public/assets/evidencia/lanu/2026-12-17-rpca-sofi-digital.png",
+   "capturado_utc": "2026-12-18T02:21:23Z",
+   "publica": true,
+   "original": "evidencia/originales/lanu/2026-12-17-rpca-sofi-digital.png",
+   "sha256_original": "22b00aaab044fb6985fae9bbadc1c41495475a031b8dfbcd3a4a68733bcb4f79",
+   "sha256_publica": "3f3ac76f45937ee975d0c4e176b87a9b1bc6030a66514e0bd99aeb9d8bf37bfa"
+  },
+  {
+   "pagina": "lanu",
+   "fuente": "https://webapps.condusef.gob.mx/SIPRES/jsp/pub/index.jsp",
+   "consulta": "lanu",
+   "resultado": "SIPRES, búsqueda «lanu»: 1 resultado, de otra entidad: Caja Popular Villanueva, S.C. de A.P. de R.L. de C.V. (Nayarit). Coincide solo por las letras «lanu» de «Villanueva»; no es SOFI Digital MX.",
+   "archivo": "public/assets/evidencia/lanu/2026-12-17-sipres-lanu.png",
+   "capturado_utc": "2026-12-18T02:19:52Z",
+   "publica": true,
+   "original": "evidencia/originales/lanu/2026-12-17-sipres-lanu.png",
+   "sha256_original": "11c93c34913b01f18c838e6d1d8ec33c99fbb0cea435fcb7084bf661d9abfeac",
+   "sha256_publica": "11c93c34913b01f18c838e6d1d8ec33c99fbb0cea435fcb7084bf661d9abfeac"
+  },
+  {
+   "pagina": "lanu",
+   "fuente": "https://webapps.condusef.gob.mx/SIPRES/jsp/pub/index.jsp",
+   "consulta": "sofi digital",
+   "resultado": "SIPRES, búsqueda «sofi digital»: 0 resultados.",
+   "archivo": "public/assets/evidencia/lanu/2026-12-17-sipres-sofi-digital.png",
+   "capturado_utc": "2026-12-18T02:20:25Z",
+   "publica": true,
+   "original": "evidencia/originales/lanu/2026-12-17-sipres-sofi-digital.png",
+   "sha256_original": "0f1da961976b232e36c5b3cb53a0654723d28466bd59190f063948cef90d6e20",
+   "sha256_publica": "9e6567dfa7cf56649dc647e224eb5d6865e8a0a635eb3156093b2bf90681322f"
+  },
+  {
+   "pagina": "abea",
+   "fuente": "https://rpca.profeco.gob.mx/",
+   "consulta": "AUREO LAB",
+   "resultado": "RPCA de la PROFECO, búsqueda por razón social «AUREO LAB»: sin resultados.",
+   "archivo": "public/assets/evidencia/abea/2026-12-17-rpca-aureo-lab.png",
+   "capturado_utc": "2026-12-18T02:21:23Z",
+   "publica": true,
+   "original": "evidencia/originales/abea/2026-12-17-rpca-aureo-lab.png",
+   "sha256_original": "5e5b5becc3de1d70a6c34566e3f666c89afed58e3a87890ee4f6532eddb70c18",
+   "sha256_publica": "f29dbb808fb2a31b79cee48c5f701cdd5fb1613ee83ee1ea9428ab4c82692c17"
+  },
+  {
+   "pagina": "abea",
+   "fuente": "https://webapps.condusef.gob.mx/SIPRES/jsp/pub/index.jsp",
+   "consulta": "abea",
+   "resultado": "SIPRES, búsqueda «abea»: 0 resultados.",
+   "archivo": "public/assets/evidencia/abea/2026-12-17-sipres-abea.png",
+   "capturado_utc": "2026-12-18T02:20:25Z",
+   "publica": true,
+   "original": "evidencia/originales/abea/2026-12-17-sipres-abea.png",
+   "sha256_original": "897ca4ca53b868de99b1ba3e0170b98db58109374c77d58034c5ad4bd4a0c59e",
+   "sha256_publica": "3a31fdff98e886c029c359e206c0a4447a3b929ef6c733f3b33cbe19f60229bf"
+  },
+  {
+   "pagina": "abea",
+   "fuente": "https://webapps.condusef.gob.mx/SIPRES/jsp/pub/index.jsp",
+   "consulta": "aureo lab",
+   "resultado": "SIPRES, búsqueda «aureo lab»: 0 resultados.",
+   "archivo": "public/assets/evidencia/abea/2026-12-17-sipres-aureo-lab.png",
+   "capturado_utc": "2026-12-18T02:20:25Z",
+   "publica": true,
+   "original": "evidencia/originales/abea/2026-12-17-sipres-aureo-lab.png",
+   "sha256_original": "35d4e70852bf58a39a560158ff9a428b4c0f452350ed28a10592a28518d23dc0",
+   "sha256_publica": "b4aaf14af45add98aa34dc6038047d626b4fc6d5c774c0b8adfc1dedf972a234"
+  },
+  {
+   "pagina": "credmex",
+   "fuente": "https://credmex.mx/",
+   "copia_archivada": "https://web.archive.org/web/20261218022407/https://credmex.mx/",
+   "archivado_utc": "2026-12-18T02:24:07Z",
+   "publica": true
+  },
+  {
+   "pagina": "credmex",
+   "fuente": "https://apps.apple.com/mx/app/credmex/id6755688587",
+   "copia_archivada": "https://web.archive.org/web/20261218022905/https://apps.apple.com/mx/app/credmex/id6755688587",
+   "archivado_utc": "2026-12-18T02:29:05Z",
+   "publica": true
+  },
+  {
+   "pagina": "alvos",
+   "fuente": "https://www.alvos.mx/",
+   "copia_archivada": "https://web.archive.org/web/20261218022206/https://www.alvos.mx/",
+   "archivado_utc": "2026-12-18T02:22:06Z",
+   "publica": true
+  },
+  {
+   "pagina": "alvos",
+   "fuente": "https://rpca.profeco.gob.mx/getDoc?p=3925-2023",
+   "copia_archivada": "https://web.archive.org/web/20261218022433/https://rpca.profeco.gob.mx/getDoc?p=3925-2023",
+   "archivado_utc": "2026-12-18T02:24:33Z",
+   "publica": true
+  },
+  {
+   "pagina": "finpay",
+   "fuente": "https://www.finpay.mx/preguntas-frecuentes",
+   "copia_archivada": "https://web.archive.org/web/20261218022643/https://www.finpay.mx/preguntas-frecuentes",
+   "archivado_utc": "2026-12-18T02:26:43Z",
+   "publica": true
+  },
+  {
+   "pagina": "finpay",
+   "fuente": "https://www.finpay.mx/sobre-nosotros",
+   "copia_archivada": "https://web.archive.org/web/20261218022711/https://www.finpay.mx/sobre-nosotros",
+   "archivado_utc": "2026-12-18T02:27:11Z",
+   "publica": true
+  },
+  {
+   "pagina": "finpay",
+   "fuente": "https://rpca.profeco.gob.mx/getDoc?p=3925-2023",
+   "copia_archivada": "https://web.archive.org/web/20261218022433/https://rpca.profeco.gob.mx/getDoc?p=3925-2023",
+   "archivado_utc": "2026-12-18T02:24:33Z",
+   "publica": true
+  },
+  {
+   "pagina": "prestomin",
+   "fuente": "https://www.prestomin.mx/",
+   "copia_archivada": "https://web.archive.org/web/20261218022524/https://www.prestomin.mx/",
+   "archivado_utc": "2026-12-18T02:25:24Z",
+   "publica": true
+  },
+  {
+   "pagina": "prestomin",
+   "fuente": "https://www.lanu.mx/documents/terminos-y-condiciones.pdf",
+   "copia_archivada": "https://web.archive.org/web/20261218023320/https://www.lanu.mx/documents/terminos-y-condiciones.pdf",
+   "archivado_utc": "2026-12-18T02:33:20Z",
+   "publica": true
+  },
+  {
+   "pagina": "prestomin",
+   "fuente": "https://www.prestomin.mx/preguntas-frecuentes",
+   "copia_archivada": "https://web.archive.org/web/20261218022454/https://www.prestomin.mx/preguntas-frecuentes",
+   "archivado_utc": "2026-12-18T02:24:54Z",
+   "publica": true
+  },
+  {
+   "pagina": "lanu",
+   "fuente": "https://www.lanu.mx/",
+   "copia_archivada": "https://web.archive.org/web/20261218023244/https://www.lanu.mx/",
+   "archivado_utc": "2026-12-18T02:32:44Z",
+   "publica": true
+  },
+  {
+   "pagina": "lanu",
+   "fuente": "https://www.lanu.mx/documents/terminos-y-condiciones.pdf",
+   "copia_archivada": "https://web.archive.org/web/20261218023320/https://www.lanu.mx/documents/terminos-y-condiciones.pdf",
+   "archivado_utc": "2026-12-18T02:33:20Z",
+   "publica": true
+  },
+  {
+   "pagina": "lanu",
+   "fuente": "https://www.lanu.mx/preguntas-frecuentes",
+   "copia_archivada": "https://web.archive.org/web/20261218022734/https://www.lanu.mx/preguntas-frecuentes",
+   "archivado_utc": "2026-12-18T02:27:34Z",
+   "publica": true
+  },
+  {
+   "pagina": "abea",
+   "fuente": "https://www.abea.mx/",
+   "copia_archivada": "https://web.archive.org/web/20261218022336/https://www.abea.mx/",
+   "archivado_utc": "2026-12-18T02:23:36Z",
+   "publica": true
+  },
+  {
+   "pagina": "plata",
+   "fuente": "https://prime.platacard.mx/file-service/static/eula/booklet.pdf",
+   "copia_archivada": "https://web.archive.org/web/20261218022603/https://prime.platacard.mx/file-service/static/eula/booklet.pdf",
+   "archivado_utc": "2026-12-18T02:26:03Z",
+   "publica": true
+  },
+  {
+   "pagina": "plata",
+   "fuente": "https://prime.platacard.mx/file-service/static/eula/contract.pdf",
+   "copia_archivada": "https://web.archive.org/web/20261218023021/https://prime.platacard.mx/file-service/static/eula/contract.pdf",
+   "archivado_utc": "2026-12-18T02:30:21Z",
+   "publica": true
+  },
+  {
+   "pagina": "plata",
+   "fuente": "https://bancoplata.mx/es",
+   "copia_archivada": "https://web.archive.org/web/20261218022944/https://bancoplata.mx/es",
+   "archivado_utc": "2026-12-18T02:29:44Z",
+   "publica": true
+  },
+  {
+   "pagina": "didi-card",
+   "fuente": "https://didifinance.com/tarjeta-de-credito",
+   "copia_archivada": "https://web.archive.org/web/20261218022505/https://didifinance.com/tarjeta-de-credito",
+   "archivado_utc": "2026-12-18T02:25:05Z",
+   "publica": true
+  },
+  {
+   "pagina": "mercado-pago",
+   "fuente": "https://www.mercadopago.com.mx/tarjeta-de-credito",
+   "copia_archivada": "https://web.archive.org/web/20261218022704/https://www.mercadopago.com.mx/tarjeta-de-credito",
+   "archivado_utc": "2026-12-18T02:27:04Z",
+   "publica": true
+  },
+  {
+   "pagina": "mercado-pago",
+   "fuente": "https://www.mercadopago.com.mx/ayuda/38916",
+   "copia_archivada": "https://web.archive.org/web/20261218023205/https://www.mercadopago.com.mx/ayuda/38916",
+   "archivado_utc": "2026-12-18T02:32:05Z",
+   "publica": true
+  },
+  {
+   "pagina": "mercado-pago",
+   "fuente": "https://www.mercadopago.com.mx/tarjeta-de-credito/lista-de-espera",
+   "copia_archivada": "https://web.archive.org/web/20261218023126/https://www.mercadopago.com.mx/tarjeta-de-credito/lista-de-espera",
+   "archivado_utc": "2026-12-18T02:31:26Z",
+   "publica": true
+  },
+  {
+   "pagina": "mercado-pago",
+   "fuente": "https://www.mercadopago.com.mx/blog/intereses-reales-tarjeta-credito",
+   "copia_archivada": "https://web.archive.org/web/20261218022622/https://www.mercadopago.com.mx/blog/intereses-reales-tarjeta-credito",
+   "archivado_utc": "2026-12-18T02:26:22Z",
+   "publica": true
+  },
+  {
+   "pagina": "credmex",
+   "fuente": "https://credmex.mx/",
+   "copia_local": "evidencia/copias/credmex/2026-12-18-credmex-mx.html",
+   "http": 200,
+   "bytes": 258754,
+   "descargado_utc": "2026-12-18T02:30:58Z",
+   "sha256": "5c093028f669812ab2036265f5531b05291bbd4f75f5d7c16c95f0f13c332cc7",
+   "publica": false
+  },
+  {
+   "pagina": "credmex",
+   "fuente": "https://apps.apple.com/mx/app/credmex/id6755688587",
+   "copia_local": "evidencia/copias/credmex/2026-12-18-apps-apple-com-mx-app-credmex-id6755688587.html",
+   "http": 200,
+   "bytes": 660754,
+   "descargado_utc": "2026-12-18T02:30:59Z",
+   "sha256": "5259f8409e0380e37da00559ba853e2d1cdd0a83bd12844a8f046897bcf87973",
+   "publica": false
+  },
+  {
+   "pagina": "alvos",
+   "fuente": "https://www.alvos.mx/",
+   "copia_local": "evidencia/copias/alvos/2026-12-18-www-alvos-mx.html",
+   "http": 200,
+   "bytes": 571175,
+   "descargado_utc": "2026-12-18T02:30:59Z",
+   "sha256": "4a86ba17022abb40b0d3a7577c85bdfcb71d30d5b8d6d872716acc6540eecf5b",
+   "publica": false
+  },
+  {
+   "pagina": "alvos",
+   "fuente": "https://rpca.profeco.gob.mx/getDoc?p=3925-2023",
+   "copia_local": "evidencia/copias/alvos/2026-12-18-rpca-profeco-gob-mx-getdoc-p-3925-2023.pdf",
+   "http": 200,
+   "bytes": 1468722,
+   "descargado_utc": "2026-12-18T02:31:00Z",
+   "sha256": "030250cae0cacc5950af7d7cddd9d274d52bff5ca89e6457d4ff2829839e40a4",
+   "publica": false
+  },
+  {
+   "pagina": "finpay",
+   "fuente": "https://www.finpay.mx/preguntas-frecuentes",
+   "copia_local": "evidencia/copias/finpay/2026-12-18-www-finpay-mx-preguntas-frecuentes.html",
+   "http": 200,
+   "bytes": 38950,
+   "descargado_utc": "2026-12-18T02:31:00Z",
+   "sha256": "12a767dbeca2cb37128e716da2f677fa9eba6b1678d80d25d78857503f978c9b",
+   "publica": false
+  },
+  {
+   "pagina": "finpay",
+   "fuente": "https://www.finpay.mx/sobre-nosotros",
+   "copia_local": "evidencia/copias/finpay/2026-12-18-www-finpay-mx-sobre-nosotros.html",
+   "http": 200,
+   "bytes": 23599,
+   "descargado_utc": "2026-12-18T02:31:00Z",
+   "sha256": "e9bf223a7398227885e405b7b944efcd499a3b4cf94b63cd9150db0d48a93080",
+   "publica": false
+  },
+  {
+   "pagina": "finpay",
+   "fuente": "https://rpca.profeco.gob.mx/getDoc?p=3925-2023",
+   "copia_local": "evidencia/copias/alvos/2026-12-18-rpca-profeco-gob-mx-getdoc-p-3925-2023.pdf",
+   "http": 200,
+   "bytes": 1468722,
+   "descargado_utc": "2026-12-18T02:31:00Z",
+   "sha256": "030250cae0cacc5950af7d7cddd9d274d52bff5ca89e6457d4ff2829839e40a4",
+   "publica": false
+  },
+  {
+   "pagina": "prestomin",
+   "fuente": "https://www.prestomin.mx/",
+   "copia_local": "evidencia/copias/prestomin/2026-12-18-www-prestomin-mx.html",
+   "http": 200,
+   "bytes": 2185,
+   "descargado_utc": "2026-12-18T02:31:01Z",
+   "sha256": "7a5bf5c0ff30e16af314e6f3f6d61820ffbe09224f489f410df6c55e9de10614",
+   "publica": false
+  },
+  {
+   "pagina": "prestomin",
+   "fuente": "https://www.lanu.mx/documents/terminos-y-condiciones.pdf",
+   "copia_local": "evidencia/copias/prestomin/2026-12-18-www-lanu-mx-documents-terminos-y-condiciones-pdf.pdf",
+   "http": 200,
+   "bytes": 69497,
+   "descargado_utc": "2026-12-18T02:31:01Z",
+   "sha256": "1ef855319aec03e841e0ad48a7a5af4b7f71389a5427f840957a6c24dfc55c33",
+   "publica": false
+  },
+  {
+   "pagina": "prestomin",
+   "fuente": "https://www.prestomin.mx/preguntas-frecuentes",
+   "copia_local": "evidencia/copias/prestomin/2026-12-18-www-prestomin-mx-preguntas-frecuentes.html",
+   "http": 200,
+   "bytes": 2185,
+   "descargado_utc": "2026-12-18T02:31:01Z",
+   "sha256": "7a5bf5c0ff30e16af314e6f3f6d61820ffbe09224f489f410df6c55e9de10614",
+   "publica": false
+  },
+  {
+   "pagina": "lanu",
+   "fuente": "https://www.lanu.mx/",
+   "copia_local": "evidencia/copias/lanu/2026-12-18-www-lanu-mx.html",
+   "http": 200,
+   "bytes": 2150,
+   "descargado_utc": "2026-12-18T02:31:01Z",
+   "sha256": "a546971f3e088efd1ee4ebb05f1b2152adc94fd17660650cf1cf9a7708d38563",
+   "publica": false
+  },
+  {
+   "pagina": "lanu",
+   "fuente": "https://www.lanu.mx/documents/terminos-y-condiciones.pdf",
+   "copia_local": "evidencia/copias/prestomin/2026-12-18-www-lanu-mx-documents-terminos-y-condiciones-pdf.pdf",
+   "http": 200,
+   "bytes": 69497,
+   "descargado_utc": "2026-12-18T02:31:01Z",
+   "sha256": "1ef855319aec03e841e0ad48a7a5af4b7f71389a5427f840957a6c24dfc55c33",
+   "publica": false
+  },
+  {
+   "pagina": "lanu",
+   "fuente": "https://www.lanu.mx/preguntas-frecuentes",
+   "copia_local": "evidencia/copias/lanu/2026-12-18-www-lanu-mx-preguntas-frecuentes.html",
+   "http": 200,
+   "bytes": 2150,
+   "descargado_utc": "2026-12-18T02:31:01Z",
+   "sha256": "a546971f3e088efd1ee4ebb05f1b2152adc94fd17660650cf1cf9a7708d38563",
+   "publica": false
+  },
+  {
+   "pagina": "abea",
+   "fuente": "https://www.abea.mx/",
+   "copia_local": "evidencia/copias/abea/2026-12-18-www-abea-mx.html",
+   "http": 200,
+   "bytes": 969061,
+   "descargado_utc": "2026-12-18T02:31:02Z",
+   "sha256": "a9483c9b516f000f421a6cafc6baea55501aaf5f9ef662c9bc0493cfe8313cb4",
+   "publica": false
+  },
+  {
+   "pagina": "plata",
+   "fuente": "https://prime.platacard.mx/file-service/static/eula/booklet.pdf",
+   "copia_local": "evidencia/copias/plata/2026-12-18-prime-platacard-mx-file-service-static-eula-booklet-pdf.pdf",
+   "http": 200,
+   "bytes": 112427,
+   "descargado_utc": "2026-12-18T02:31:02Z",
+   "sha256": "53d19d592a0b930867cf4864eb7b18334eae7c7e70c194db5359a6d7096d3d9f",
+   "publica": false
+  },
+  {
+   "pagina": "plata",
+   "fuente": "https://prime.platacard.mx/file-service/static/eula/contract.pdf",
+   "copia_local": "evidencia/copias/plata/2026-12-18-prime-platacard-mx-file-service-static-eula-contract-pdf.pdf",
+   "http": 200,
+   "bytes": 1106231,
+   "descargado_utc": "2026-12-18T02:31:02Z",
+   "sha256": "ea1d9fda1a7a22e711d489636374a4f08fea66524cfb878044ae9bcccdf52468",
+   "publica": false
+  },
+  {
+   "pagina": "plata",
+   "fuente": "https://bancoplata.mx/es",
+   "copia_local": "evidencia/copias/plata/2026-12-18-bancoplata-mx-es.html",
+   "http": 200,
+   "bytes": 426532,
+   "descargado_utc": "2026-12-18T02:31:03Z",
+   "sha256": "ce1f598412e3d313143aa6130bd1dc7e7ff96de82e6c26d7ac1b2489a8b47245",
+   "publica": false
+  },
+  {
+   "pagina": "didi-card",
+   "fuente": "https://didifinance.com/tarjeta-de-credito",
+   "copia_local": "evidencia/copias/didi-card/2026-12-18-didifinance-com-tarjeta-de-credito.html",
+   "http": 200,
+   "bytes": 87492,
+   "descargado_utc": "2026-12-18T02:31:03Z",
+   "sha256": "048a576e6f06d60b775d7bc8c695b371147a65e299461306ef0408b1847dfeb1",
+   "publica": false
+  },
+  {
+   "pagina": "didi-card",
+   "fuente": "https://web.didiglobal.com/mx/tarjeta-de-credito/contrato.pdf",
+   "copia_local": "evidencia/copias/didi-card/2026-12-18-web-didiglobal-com-mx-tarjeta-de-credito-contrato-pdf.pdf",
+   "http": 200,
+   "bytes": 293286,
+   "descargado_utc": "2026-12-18T02:31:04Z",
+   "sha256": "7d39adf9d2f05d5acd92f6e72f88cb8d6b991f168fae868fb2ac09ba33d3aa1c",
+   "publica": false
+  },
+  {
+   "pagina": "mercado-pago",
+   "fuente": "https://www.mercadopago.com.mx/tarjeta-de-credito",
+   "copia_local": "evidencia/copias/mercado-pago/2026-12-18-www-mercadopago-com-mx-tarjeta-de-credito.html",
+   "http": 200,
+   "bytes": 113206,
+   "descargado_utc": "2026-12-18T02:31:04Z",
+   "sha256": "d0c0ea53a716ce0f437901443974fab705d9c4618e533b2784f71a4e119faeff",
+   "publica": false
+  },
+  {
+   "pagina": "mercado-pago",
+   "fuente": "https://www.mercadopago.com.mx/ayuda/38916",
+   "copia_local": "evidencia/copias/mercado-pago/2026-12-18-www-mercadopago-com-mx-ayuda-38916.html",
+   "http": 200,
+   "bytes": 104502,
+   "descargado_utc": "2026-12-18T02:31:04Z",
+   "sha256": "c08041f5c251f48cda68c291bfb7c3f775da8270d896eed0eaac062083011022",
+   "publica": false
+  },
+  {
+   "pagina": "mercado-pago",
+   "fuente": "https://www.mercadopago.com.mx/tarjeta-de-credito/lista-de-espera",
+   "copia_local": "evidencia/copias/mercado-pago/2026-12-18-www-mercadopago-com-mx-tarjeta-de-credito-lista-de-espera.html",
+   "http": 200,
+   "bytes": 113206,
+   "descargado_utc": "2026-12-18T02:31:05Z",
+   "sha256": "74519a3f059550446d16374d3756c11a5e9723d2904b098a7f7373a98c362462",
+   "publica": false
+  },
+  {
+   "pagina": "mercado-pago",
+   "fuente": "https://www.mercadopago.com.mx/blog/intereses-reales-tarjeta-credito",
+   "copia_local": "evidencia/copias/mercado-pago/2026-12-18-www-mercadopago-com-mx-blog-intereses-reales-tarjeta-credito.html",
+   "http": 200,
+   "bytes": 246042,
+   "descargado_utc": "2026-12-18T02:31:05Z",
+   "sha256": "0bf0a08e0d24a17ff6d59da9a011982a30bead4657a044a5afd17b7cc211c7ce",
+   "publica": false
+  },
+  {
+   "pagina": "didi-card",
+   "fuente": "https://web.didiglobal.com/mx/tarjeta-de-credito/contrato.pdf",
+   "nota": "web.archive.org no hizo una captura nueva el 2026-12-18 (devolvió la del 2026-05-09); queda solo la copia local."
+  },
+  {
+   "pagina": "lanu",
+   "fuente": "https://www.lanu.mx/",
+   "captura_privada": "evidencia/capturas-privadas/lanu/2026-12-18-lanu-mx-inicio-anticipos.jpg",
+   "muestra": "«Requisitos mínimos y nunca te pediremos anticipos.»",
+   "capturado_utc": "2026-12-18T02:34:47Z",
+   "sha256": "ae82d999d115f71564871ca692c7d9804684716a98c5a317e6a441372173c1c9",
+   "publica": false,
+   "nota": "La página se construye con JavaScript: la copia local en HTML no contiene el texto; valen esta captura y la copia de web.archive.org."
+  },
+  {
+   "pagina": "lanu",
+   "fuente": "https://www.lanu.mx/preguntas-frecuentes",
+   "captura_privada": "evidencia/capturas-privadas/lanu/2026-12-18-lanu-mx-faq-penalizacion.jpg",
+   "muestra": "«…calcularemos una penalización del 2% diario sobre el balance total.»",
+   "capturado_utc": "2026-12-18T02:35:14Z",
+   "sha256": "019a029954014d1dce9f66d4b4dda4b68fd9aee7292ff633b794cc1f8123bc00",
+   "publica": false,
+   "nota": "La página se construye con JavaScript: la copia local en HTML no contiene el texto; valen esta captura y la copia de web.archive.org."
+  },
+  {
+   "pagina": "prestomin",
+   "fuente": "https://www.prestomin.mx/",
+   "captura_privada": "evidencia/capturas-privadas/prestomin/2026-12-18-prestomin-mx-inicio-anticipo.jpg",
+   "muestra": "«Requisitos mínimos y sin anticipo»",
+   "capturado_utc": "2026-12-18T02:35:32Z",
+   "sha256": "ccda800fea6351771c40f365a03766118f3a838ff8ebefc27f4b2b2888944959",
+   "publica": false,
+   "nota": "La página se construye con JavaScript: la copia local en HTML no contiene el texto; valen esta captura y la copia de web.archive.org."
+  },
+  {
+   "pagina": "prestomin",
+   "fuente": "https://www.prestomin.mx/preguntas-frecuentes",
+   "captura_privada": "evidencia/capturas-privadas/prestomin/2026-12-18-prestomin-mx-faq-penalizacion.jpg",
+   "muestra": "«…calcularemos una penalización del 2% diario sobre el balance total.»; teléfono 55 85 26 40 07 e info@prestomin.mx en el pie",
+   "capturado_utc": "2026-12-18T02:35:38Z",
+   "sha256": "44030b7cdb7e3ba933437b3e63055cdfdecc8befa638106841f0b5d227691741",
+   "publica": false,
+   "nota": "La página se construye con JavaScript: la copia local en HTML no contiene el texto; valen esta captura y la copia de web.archive.org."
+  },
+  {
+   "pagina": "blog/crezu",
+   "fuente": "https://crezu.mx/",
+   "copia_archivada": "https://web.archive.org/web/20261218024747/https://crezu.mx/",
+   "archivado_utc": "2026-12-18T02:47:47Z",
+   "publica": true
+  },
+  {
+   "pagina": "blog/solcredito",
+   "fuente": "https://www.solcredito.mx/",
+   "copia_archivada": "https://web.archive.org/web/20261218024906/https://www.solcredito.mx/",
+   "archivado_utc": "2026-12-18T02:49:06Z",
+   "publica": true
+  },
+  {
+   "pagina": "blog/finmercado",
+   "fuente": "https://www.finmercado.mx/",
+   "copia_archivada": "https://web.archive.org/web/20261218024956/https://www.finmercado.mx/",
+   "archivado_utc": "2026-12-18T02:49:56Z",
+   "publica": true
+  },
+  {
+   "pagina": "invex-volaris",
+   "fuente": "https://www.invextarjetas.com.mx/invex/Documentos/CONDUSEF/FolletoVolaris0.pdf",
+   "copia_archivada": "https://web.archive.org/web/20261218025045/https://www.invextarjetas.com.mx/invex/Documentos/CONDUSEF/FolletoVolaris0.pdf",
+   "archivado_utc": "2026-12-18T02:50:45Z",
+   "publica": true
+  },
+  {
+   "pagina": "invex-volaris",
+   "fuente": "https://www.invextarjetas.com.mx/invex/Documentos/CONDUSEF/FolletoVolaris.pdf",
+   "copia_archivada": "https://web.archive.org/web/20261218025121/https://www.invextarjetas.com.mx/invex/Documentos/CONDUSEF/FolletoVolaris.pdf",
+   "archivado_utc": "2026-12-18T02:51:21Z",
+   "publica": true
+  },
+  {
+   "pagina": "invex-volaris",
+   "fuente": "https://www.invextarjetas.com.mx/invex/Documentos/CONDUSEF/FolletoVolaris2.pdf",
+   "copia_archivada": "https://web.archive.org/web/20261218025203/https://www.invextarjetas.com.mx/invex/Documentos/CONDUSEF/FolletoVolaris2.pdf",
+   "archivado_utc": "2026-12-18T02:52:03Z",
+   "publica": true
+  },
+  {
+   "pagina": "invex-volaris",
+   "fuente": "https://www.invextarjetas.com.mx/invex/Documentos/CONDUSEF/Cuotas.pdf",
+   "copia_archivada": "https://web.archive.org/web/20261218025242/https://www.invextarjetas.com.mx/invex/Documentos/CONDUSEF/Cuotas.pdf",
+   "archivado_utc": "2026-12-18T02:52:42Z",
+   "publica": true
+  },
+  {
+   "pagina": "blog/crezu",
+   "fuente": "https://crezu.mx/",
+   "copia_local": "evidencia/copias/crezu/2026-12-18-crezu-mx.html",
+   "http": 200,
+   "bytes": 182506,
+   "descargado_utc": "2026-12-18T02:50:32Z",
+   "sha256": "6a77a8831f0d4386aba244ae01060a609684117592a8d82790d31d18923e9bd8",
+   "publica": false
+  },
+  {
+   "pagina": "blog/solcredito",
+   "fuente": "https://www.solcredito.mx/",
+   "copia_local": "evidencia/copias/solcredito/2026-12-18-www-solcredito-mx.html",
+   "http": 200,
+   "bytes": 62563,
+   "descargado_utc": "2026-12-18T02:50:32Z",
+   "sha256": "51b35ab186e3c76960c6b286a295e18c224ef1ef1393590dfe800485d6ab6870",
+   "publica": false
+  },
+  {
+   "pagina": "blog/finmercado",
+   "fuente": "https://www.finmercado.mx/",
+   "copia_local": "evidencia/copias/finmercado/2026-12-18-www-finmercado-mx.html",
+   "http": 200,
+   "bytes": 215168,
+   "descargado_utc": "2026-12-18T02:50:33Z",
+   "sha256": "e7c1c731c22ba9d25f408c1850fe93a1a6fa79613c721410aaf00f548a1e77cb",
+   "publica": false
+  },
+  {
+   "pagina": "blog/crezu",
+   "fuente": "https://webapps.condusef.gob.mx/SIPRES/jsp/pub/index.jsp",
+   "consulta": "crezu",
+   "resultado": "SIPRES, búsqueda «crezu»: 0 resultados.",
+   "archivo": "public/assets/evidencia/crezu/2026-12-17-sipres-crezu.png",
+   "capturado_utc": "2026-12-18T02:05:11Z",
+   "sha256_publica": "d274e9c5a5d1638592f5c06a87309636c34a4ef034b264f5f3dde3c5dc479247",
+   "publica": true,
+   "original": "evidencia/originales/crezu/2026-12-17-sipres-crezu.png",
+   "sha256_original": "d274e9c5a5d1638592f5c06a87309636c34a4ef034b264f5f3dde3c5dc479247"
+  },
+  {
+   "pagina": "blog/solcredito",
+   "fuente": "https://webapps.condusef.gob.mx/SIPRES/jsp/pub/index.jsp",
+   "consulta": "solcredito",
+   "resultado": "SIPRES, búsqueda «solcredito»: 0 resultados.",
+   "archivo": "public/assets/evidencia/solcredito/2026-12-17-sipres-solcredito.png",
+   "capturado_utc": "2026-12-18T02:05:11Z",
+   "sha256_publica": "5f643c617fb9b475d8bb4d2a485922fb1dc95fb308be8e6dd91d491babb53b37",
+   "publica": true,
+   "original": "evidencia/originales/solcredito/2026-12-17-sipres-solcredito.png",
+   "sha256_original": "5f643c617fb9b475d8bb4d2a485922fb1dc95fb308be8e6dd91d491babb53b37"
+  },
+  {
+   "pagina": "blog/finmercado",
+   "fuente": "https://webapps.condusef.gob.mx/SIPRES/jsp/pub/index.jsp",
+   "consulta": "finmercado",
+   "resultado": "SIPRES, búsqueda «finmercado»: 0 resultados.",
+   "archivo": "public/assets/evidencia/finmercado/2026-12-17-sipres-finmercado.png",
+   "capturado_utc": "2026-12-18T02:05:11Z",
+   "sha256_publica": "76c1be544f4b05553af5ce0425593c5ca811db77e7b3014a67745c142fa03fee",
+   "publica": true,
+   "original": "evidencia/originales/finmercado/2026-12-17-sipres-finmercado.png",
+   "sha256_original": "76c1be544f4b05553af5ce0425593c5ca811db77e7b3014a67745c142fa03fee"
+  },
+  {
+   "pagina": "blog/crezu",
+   "fuente": "https://crezu.mx/",
+   "captura_privada": "evidencia/capturas-privadas/crezu/2026-12-18-crezu-mx-simulador.jpg",
+   "muestra": "Simulador: $8,000; costo $1,144.12, CAT 408.51% y total $9,144.12 tachados; $0.00, 0.00%* y $8,000; nota «Primer préstamo sin costo para nuevos usuarios».",
+   "capturado_utc": "2026-12-18T02:50:52Z",
+   "sha256": "e1ee1353154e1002429fc279651e26ef1c5b11d15579e07866db601544d3847d",
+   "publica": false
+  },
+  {
+   "pagina": "invex-volaris",
+   "nota": "Los folletos y la tabla de cuotas de INVEX se leyeron con WebFetch (texto extraído del PDF) el 2026-12-17; el servidor de INVEX no responde desde el entorno del agente, por eso no hay copia local: valen las copias de web.archive.org."
+  },
+  {
+   "pagina": "invex-volaris",
+   "fuente": "https://www.invextarjetas.com.mx/",
+   "copia_archivada": "https://web.archive.org/web/20261218025320/https://www.invextarjetas.com.mx/",
+   "archivado_utc": "2026-12-18T02:53:20Z",
+   "publica": true
+  },
+  {
+   "pagina": "blog/credito365 (borrador)",
+   "registro": "SIPRES",
+   "consulta": "credito365",
+   "resultado": "0 resultados",
+   "original": "evidencia/originales/credito365/2026-12-17-sipres-credito365.jpg",
+   "capturado_utc": "2026-12-18T02:04:45Z",
+   "sha256_original": "20ad9b20db1261b8d3028d8ecb02d44fe14939e537be27b0e107aa111bca96b4",
+   "publica": false,
+   "nota": "Consulta previa del 17.12; en la página se muestran las capturas del 18.12."
+  },
+  {
+   "pagina": "blog/credito365 (borrador)",
+   "registro": "SIPRES",
+   "consulta": "credito 365",
+   "resultado": "0 resultados",
+   "original": "evidencia/originales/credito365/2026-12-17-sipres-credito-365.png",
+   "capturado_utc": "2026-12-18T02:05:11Z",
+   "sha256_original": "3cc918ab5e35d6eb65fc6976187eb061e1eebcbc88b41d76d817cc7c82a55ee7",
+   "publica": false,
+   "nota": "Consulta previa del 17.12; en la página se muestran las capturas del 18.12."
+  },
+  {
+   "pagina": "blog/credito365 (borrador)",
+   "registro": "RPCA, sección principal, por razón social",
+   "consulta": "CREDITO365",
+   "resultado": "Sin resultados",
+   "original": "evidencia/originales/credito365/2026-12-17-rpca-credito365.jpg",
+   "capturado_utc": "2026-12-18T02:05:46Z",
+   "sha256_original": "9d1a214083fa0b38d70b8d77c79ef2c1587918282792d5ed8c5e8785035fea9a",
+   "publica": false,
+   "nota": "Consulta previa del 17.12; en la página se muestran las capturas del 18.12."
+  },
+  {
+   "pagina": "blog/credito365 (borrador)",
+   "registro": "RPCA, sección principal, por razón social",
+   "consulta": "CREDITO 365",
+   "resultado": "Sin resultados",
+   "original": "evidencia/originales/credito365/2026-12-17-rpca-credito-365.png",
+   "capturado_utc": "2026-12-18T02:06:05Z",
+   "sha256_original": "c972965fdda0876d77d99c2595615cb1f18f0ac6f7f4ab68d9ffb190032816aa",
+   "publica": false,
+   "nota": "Consulta previa del 17.12; en la página se muestran las capturas del 18.12."
+  },
+  {
+   "pagina": "blog/credito365 (borrador)",
+   "registro": "RPCA, sección principal, por nombre comercial",
+   "consulta": "365",
+   "resultado": "Sin resultados",
+   "original": "evidencia/originales/credito365/2026-12-17-rpca-nombre-comercial-365.png",
+   "capturado_utc": "2026-12-18T02:06:05Z",
+   "sha256_original": "2907de157f6ebafb208270726b755096f28362fb7df2ae2c97d6ae5bfd909caf",
+   "publica": false,
+   "nota": "Consulta previa del 17.12; en la página se muestran las capturas del 18.12."
+  },
+  {
+   "pagina": "blog/credito365 (borrador)",
+   "registro": "RPCA, sección «Histórico», por razón social",
+   "consulta": "CREDITO365",
+   "resultado": "Sin resultados",
+   "original": "evidencia/originales/credito365/2026-12-17-rpca-historico-credito365.jpg",
+   "capturado_utc": "2026-12-18T02:06:43Z",
+   "sha256_original": "3346ab1829cdf8f34e113bc264941433571d06e959c4dd5ae6eea8de2751ccd0",
+   "publica": false,
+   "nota": "Consulta previa del 17.12; en la página se muestran las capturas del 18.12."
+  },
+  {
+   "pagina": "blog/credito365 (borrador)",
+   "fuente": "https://credito-365.mx/",
+   "captura_privada": "evidencia/capturas-privadas/credito365/2026-12-18-inicio-regulada-por-profeco.jpg",
+   "muestra": "Franja superior: «regulada por PROFECO… lineamientos de CONDUSEF»",
+   "capturado_utc": "2026-12-18T06:24:35Z",
+   "sha256": "05aa8220e88d98adcc121c0ed779caff028aeb5982d732644220cf617043b769",
+   "publica": false
+  },
+  {
+   "pagina": "blog/credito365 (borrador)",
+   "fuente": "https://credito-365.mx/",
+   "captura_privada": "evidencia/capturas-privadas/credito365/2026-12-18-inicio-pie-registros.jpg",
+   "muestra": "Pie: FinTech México, DUNS, marca en proceso de registro, reporte a sociedades de información crediticia",
+   "capturado_utc": "2026-12-18T06:24:35Z",
+   "sha256": "aa639cdfd89aa6ead87c479b658968bb91d0637d4715e3c862615e88a0eccc25",
+   "publica": false
+  },
+  {
+   "pagina": "blog/credito365 (borrador)",
+   "fuente": "https://credito-365.mx/prestamos-en-linea-confiables/",
+   "captura_privada": "evidencia/capturas-privadas/credito365/2026-12-18-confiables-monto-y-plazo.jpg",
+   "muestra": "Pregunta frecuente: de $100 a $20,000, plazo de 7 a 30 días",
+   "capturado_utc": "2026-12-18T06:25:52Z",
+   "sha256": "6c045c23e9244d3f2b6336068073d7c8be0cea9f5a8d9e557261eb81a358c840",
+   "publica": false
+  },
+  {
+   "pagina": "blog/credito365 (borrador)",
+   "fuente": "https://credito-365.mx/prestamos-en-linea-confiables/",
+   "captura_privada": "evidencia/capturas-privadas/credito365/2026-12-18-pie-razon-social-domicilio.jpg",
+   "muestra": "Pie: Credito365, S.A.P.I. de C.V., Rousseau 14, piso 1, Col. Anzures",
+   "capturado_utc": "2026-12-18T06:25:19Z",
+   "sha256": "c2a3bdac8ff039c9c880cceda275dc3121bdc31f7b20875cc3d2b3f8a2ad0982",
+   "publica": false
+  },
+  {
+   "pagina": "blog/credito365 (borrador)",
+   "fuente": "https://credito-365.mx/",
+   "captura_privada": "evidencia/capturas-privadas/credito365/2026-12-18-inicio-pie-costo-total-anual.jpg",
+   "muestra": "Bloque al pie «Términos y condiciones para la concesión de préstamos»: costo total anual 1095 %, interés 3 % para clientes nuevos, plazo hasta 15 días",
+   "capturado_utc": "2026-12-18T06:34:05Z",
+   "sha256": "3af01745f1f37c42f4f9ad894bb638968db68bca2b5589caf94b948bb0fc4769",
+   "publica": false
+  },
+  {
+   "pagina": "blog/credito365 (borrador)",
+   "fuente": "https://credito-365.mx/",
+   "captura_privada": "evidencia/capturas-privadas/credito365/2026-12-18-inicio-tabla-montos-plazos-condiciones.jpg",
+   "muestra": "Tabla «Montos, plazos y condiciones»: $100–$20,000 / $500–$20,000; 7 a 30 días; 3% y 2.5% diario; comisión única; extensión 7, 15 o hasta 30 días; los números aparecen en el simulador antes de aceptar",
+   "capturado_utc": "2026-12-18T06:34:36Z",
+   "sha256": "d4079e33e298acfb4d8a8201dbd43f3262986b6ca81e8800c085c06401d3e15b",
+   "publica": false
+  },
+  {
+   "pagina": "blog/credito365 (borrador)",
+   "fuente": "https://credito-365.mx/prestamos-en-linea-confiables/",
+   "captura_privada": "evidencia/capturas-privadas/credito365/2026-12-18-confiables-cuidado-con-los-fraudes.jpg",
+   "muestra": "Sección «Cuidado con los fraudes»: nunca pide un pago por adelantado; si alguien lo pide usando su nombre, es un fraude",
+   "capturado_utc": "2026-12-18T06:34:51Z",
+   "sha256": "4b725a04e8a2e5a5f5d87ea2053a1b4764ac010227c6fe0e867ab2d983599f23",
+   "publica": false
+  },
+  {
+   "pagina": "blog/credito365 (borrador)",
+   "nota": "web.archive.org no pudo archivar credito-365.mx el 2026-12-18 (HTTP 520 en inicio, prestamos-en-linea-confiables y terms-and-conditions). El servidor tampoco responde al entorno del agente (403). Evidencia: capturas privadas tomadas en el navegador de Alex."
+  },
+  {
+   "pagina": "blog/credito365 (borrador)",
+   "registro": "RPCA, sección principal, por razón social",
+   "consulta": "CREDITO365",
+   "resultado": "Sin resultados",
+   "archivo": "public/assets/evidencia/credito365/2026-12-18-rpca-credito365.jpg",
+   "original": "evidencia/originales/credito365/2026-12-18-rpca-credito365.jpg",
+   "capturado_utc": "2026-12-18T06:41:33Z",
+   "sha256_original": "ba4682f5dd34dadff702a55ba9053971f61e78197449b15f5bb48193af450209",
+   "sha256_publica": "ba4682f5dd34dadff702a55ba9053971f61e78197449b15f5bb48193af450209",
+   "publica": false,
+   "nota": "Captura de ventana completa, sin recortar. No publicada: la nota sobre Credito365 espera revisión legal (18.12.2026); al publicarla, copiar de nuevo desde «original»."
+  },
+  {
+   "pagina": "blog/credito365 (borrador)",
+   "registro": "RPCA, sección principal, por razón social",
+   "consulta": "CREDITO 365",
+   "resultado": "Sin resultados",
+   "archivo": "public/assets/evidencia/credito365/2026-12-18-rpca-credito-365.jpg",
+   "original": "evidencia/originales/credito365/2026-12-18-rpca-credito-365.jpg",
+   "capturado_utc": "2026-12-18T06:41:49Z",
+   "sha256_original": "0da2ab542a175efd8a4fa312743b12c1650e6aceb4d4397eaf45e14ff1b98729",
+   "sha256_publica": "0da2ab542a175efd8a4fa312743b12c1650e6aceb4d4397eaf45e14ff1b98729",
+   "publica": false,
+   "nota": "Captura de ventana completa, sin recortar. No publicada: la nota sobre Credito365 espera revisión legal (18.12.2026); al publicarla, copiar de nuevo desde «original»."
+  },
+  {
+   "pagina": "blog/credito365 (borrador)",
+   "registro": "RPCA, sección principal, por nombre comercial",
+   "consulta": "CREDITO365",
+   "resultado": "Sin resultados",
+   "archivo": "public/assets/evidencia/credito365/2026-12-18-rpca-nombre-comercial-credito365.jpg",
+   "original": "evidencia/originales/credito365/2026-12-18-rpca-nombre-comercial-credito365.jpg",
+   "capturado_utc": "2026-12-18T06:42:09Z",
+   "sha256_original": "fae67cbe03873cde6aa53fcc3447753929e70a0024d8513322787bc134ffdf17",
+   "sha256_publica": "fae67cbe03873cde6aa53fcc3447753929e70a0024d8513322787bc134ffdf17",
+   "publica": false,
+   "nota": "Captura de ventana completa, sin recortar. No publicada: la nota sobre Credito365 espera revisión legal (18.12.2026); al publicarla, copiar de nuevo desde «original»."
+  },
+  {
+   "pagina": "blog/credito365 (borrador)",
+   "registro": "RPCA, sección «Histórico», por razón social",
+   "consulta": "CREDITO365",
+   "resultado": "Sin resultados",
+   "archivo": "public/assets/evidencia/credito365/2026-12-18-rpca-historico-credito365.jpg",
+   "original": "evidencia/originales/credito365/2026-12-18-rpca-historico-credito365.jpg",
+   "capturado_utc": "2026-12-18T06:43:14Z",
+   "sha256_original": "e4bf6c0d0240376054797d186d5a8a2220a5c51761cb35025eafd59c0fb34216",
+   "sha256_publica": "e4bf6c0d0240376054797d186d5a8a2220a5c51761cb35025eafd59c0fb34216",
+   "publica": false,
+   "nota": "Captura de ventana completa, sin recortar. No publicada: la nota sobre Credito365 espera revisión legal (18.12.2026); al publicarla, copiar de nuevo desde «original»."
+  },
+  {
+   "pagina": "blog/credito365 (borrador)",
+   "registro": "RPCA, sección «Histórico», por razón social",
+   "consulta": "CREDITO 365",
+   "resultado": "Sin resultados",
+   "archivo": "public/assets/evidencia/credito365/2026-12-18-rpca-historico-credito-365.jpg",
+   "original": "evidencia/originales/credito365/2026-12-18-rpca-historico-credito-365.jpg",
+   "capturado_utc": "2026-12-18T06:43:14Z",
+   "sha256_original": "2bf7937b7c1610fed0256187e4a77f1c94dcec7fefbb695f0fed5bfdf4f5744a",
+   "sha256_publica": "2bf7937b7c1610fed0256187e4a77f1c94dcec7fefbb695f0fed5bfdf4f5744a",
+   "publica": false,
+   "nota": "Captura de ventana completa, sin recortar. No publicada: la nota sobre Credito365 espera revisión legal (18.12.2026); al publicarla, copiar de nuevo desde «original»."
+  },
+  {
+   "pagina": "blog/credito365 (borrador)",
+   "registro": "SIPRES",
+   "consulta": "credito365",
+   "resultado": "0 resultados",
+   "archivo": "public/assets/evidencia/credito365/2026-12-18-sipres-credito365.jpg",
+   "original": "evidencia/originales/credito365/2026-12-18-sipres-credito365.jpg",
+   "capturado_utc": "2026-12-18T06:44:00Z",
+   "sha256_original": "bfac798a1cb7d09c5ee071b578536b526bd70241a97fb70c7bc6525fc39543a1",
+   "sha256_publica": "bfac798a1cb7d09c5ee071b578536b526bd70241a97fb70c7bc6525fc39543a1",
+   "publica": false,
+   "nota": "Captura de ventana completa, sin recortar. No publicada: la nota sobre Credito365 espera revisión legal (18.12.2026); al publicarla, copiar de nuevo desde «original»."
+  },
+  {
+   "pagina": "blog/credito365 (borrador)",
+   "registro": "SIPRES",
+   "consulta": "credito 365",
+   "resultado": "0 resultados",
+   "archivo": "public/assets/evidencia/credito365/2026-12-18-sipres-credito-365.jpg",
+   "original": "evidencia/originales/credito365/2026-12-18-sipres-credito-365.jpg",
+   "capturado_utc": "2026-12-18T06:44:00Z",
+   "sha256_original": "9e67cf3c3888d549f33f9f205ae480d75d145796222f5188b8e67b5958ea8e9e",
+   "sha256_publica": "9e67cf3c3888d549f33f9f205ae480d75d145796222f5188b8e67b5958ea8e9e",
+   "publica": false,
+   "nota": "Captura de ventana completa, sin recortar. No publicada: la nota sobre Credito365 espera revisión legal (18.12.2026); al publicarla, copiar de nuevo desde «original»."
+  },
+  {
+   "pagina": "vexi",
+   "fuente": "https://www.vexi.mx/",
+   "copia_local": "evidencia/copias/vexi/2026-12-18-www-vexi-mx.html",
+   "http": 200,
+   "bytes": 87588,
+   "descargado_utc": "2026-12-18T06:48:29Z",
+   "sha256": "f829cdc615bea58298c2f0eea14eed72f9d83a077b44bb66c25b45eefeefc0eb",
+   "publica": false
+  },
+  {
+   "pagina": "",
+   "fuente": "https://www.bancoppel.com/descubre-mas/tarjeta-de-credito-bancoppel/index.html",
+   "nota": "El sitio no entrega la página a un robot (HTTP Error 403: Forbidden); se verificó en navegador el 2026-12-18; queda la captura privada y la copia de web.archive.org."
+  },
+  {
+   "pagina": "bancoppel",
+   "fuente": "https://www.banxico.org.mx/tarjetascat/TarjetasCl%C3%A1sicas4500.pdf",
+   "copia_local": "evidencia/copias/bancoppel/2026-12-18-www-banxico-org-mx-tarjetascat-tarjetascl-c3-a1sicas4500-pdf.pdf",
+   "http": 200,
+   "bytes": 239139,
+   "descargado_utc": "2026-12-18T06:48:30Z",
+   "sha256": "89e6196890deb83ba1310026c6b4a2d4846753f7d7c1ec26b10e1a12927eb040",
+   "publica": false
+  },
+  {
+   "pagina": "mi-clip",
+   "fuente": "https://miclip.mx/",
+   "copia_local": "evidencia/copias/mi-clip/2026-12-18-miclip-mx.html",
+   "http": 200,
+   "bytes": 95562,
+   "descargado_utc": "2026-12-18T06:48:31Z",
+   "sha256": "70d42d378fb453d368f9dd072e4204451692a2beb5ada42da760d5d41536b957",
+   "publica": false
+  },
+  {
+   "pagina": "",
+   "fuente": "https://www.santander.com.mx/personas/cuentas/debito-likeu/",
+   "nota": "El sitio no entrega la página a un robot (HTTP Error 403: Forbidden); se verificó en navegador el 2026-12-18; queda la captura privada y la copia de web.archive.org."
+  },
+  {
+   "pagina": "nu",
+   "fuente": "https://nubank.com.mx/credito/",
+   "copia_local": "evidencia/copias/nu/2026-12-18-nubank-com-mx-credito.html",
+   "http": 200,
+   "bytes": 209181,
+   "descargado_utc": "2026-12-18T06:48:32Z",
+   "sha256": "fce123cbe901401c404486cd4918316b5d895be4a4ec489a303521ff04a37997",
+   "publica": false
+  },
+  {
+   "pagina": "nu",
+   "fuente": "https://nubank.com.mx/cat/",
+   "copia_local": "evidencia/copias/nu/2026-12-18-nubank-com-mx-cat.html",
+   "http": 200,
+   "bytes": 75443,
+   "descargado_utc": "2026-12-18T06:48:32Z",
+   "sha256": "e0e0e49174aa660dd13acf2e45104fd6bedf2cc713fe9232c994bc2c5ca10173",
+   "publica": false
+  },
+  {
+   "pagina": "klar",
+   "fuente": "https://www.klar.mx/tarjeta-de-credito",
+   "copia_local": "evidencia/copias/klar/2026-12-18-www-klar-mx-tarjeta-de-credito.html",
+   "http": 200,
+   "bytes": 445688,
+   "descargado_utc": "2026-12-18T06:48:32Z",
+   "sha256": "59873af320a931cd39f7ffed153e9ba85e495f4184420d1fb23c246b4e3b51df",
+   "publica": false
+  },
+  {
+   "pagina": "klar",
+   "fuente": "https://www.klar.mx/cat",
+   "copia_local": "evidencia/copias/klar/2026-12-18-www-klar-mx-cat.html",
+   "http": 200,
+   "bytes": 352526,
+   "descargado_utc": "2026-12-18T06:48:32Z",
+   "sha256": "ac5331f4ba02e8d7e8a7a8bd09be19ab0e48296412247d2279b8a12afdca81d3",
+   "publica": false
+  },
+  {
+   "pagina": "stori",
+   "fuente": "https://www.storicard.com/",
+   "copia_local": "evidencia/copias/stori/2026-12-18-www-storicard-com.html",
+   "http": 200,
+   "bytes": 162091,
+   "descargado_utc": "2026-12-18T06:48:33Z",
+   "sha256": "96c840ec80cd93476c51af3e91ab5b80162cbc519fb77600be53d9bf76761654",
+   "publica": false
+  },
+  {
+   "pagina": "stori",
+   "fuente": "https://www.storicard.com/files/costos-y-comisiones-credito.pdf",
+   "copia_local": "evidencia/copias/stori/2026-12-18-www-storicard-com-files-costos-y-comisiones-credito-pdf.pdf",
+   "http": 200,
+   "bytes": 1060641,
+   "descargado_utc": "2026-12-18T06:48:33Z",
+   "sha256": "7414737bfd5cb9bbb5e63bdd9919dfa2093ecf7e5284d0ed34099282587b67e5",
+   "publica": false
+  },
+  {
+   "pagina": "uala",
+   "fuente": "https://www.uala.mx/tarjeta-credito",
+   "copia_local": "evidencia/copias/uala/2026-12-18-www-uala-mx-tarjeta-credito.html",
+   "http": 200,
+   "bytes": 347092,
+   "descargado_utc": "2026-12-18T06:48:34Z",
+   "sha256": "cfe9380b968d84f8cf72730b34a401f685e0d41da19e782dbeb05bdcb97e2e5b",
+   "publica": false
+  },
+  {
+   "pagina": "bbva-mi-primera-tarjeta",
+   "fuente": "https://www.bbva.mx/personas/productos/tarjetas-de-credito/mi-primera-tarjeta-de-credito.html",
+   "copia_local": "evidencia/copias/bbva-mi-primera-tarjeta/2026-12-18-www-bbva-mx-personas-productos-tarjetas-de-credito-mi-primera-tarjeta-.html",
+   "http": 200,
+   "bytes": 292584,
+   "descargado_utc": "2026-12-18T06:48:34Z",
+   "sha256": "acf3bab5a487dcf6bbac999da9176310ab7c5242c2f2b689e4d263359a44d414",
+   "publica": false
+  },
+  {
+   "pagina": "hsbc-zero",
+   "fuente": "https://www.hsbc.com.mx/tarjetas-de-credito/productos/zero/",
+   "copia_local": "evidencia/copias/hsbc-zero/2026-12-18-www-hsbc-com-mx-tarjetas-de-credito-productos-zero.html",
+   "http": 200,
+   "bytes": 195929,
+   "descargado_utc": "2026-12-18T06:48:35Z",
+   "sha256": "9635d6f6f5f40fadd461597496578072d8a952284db8dc934b0020845a2bc07d",
+   "publica": false
+  },
+  {
+   "pagina": "hsbc-zero",
+   "fuente": "https://www.hsbc.com.mx/tarjetas-de-credito/comparador-de-tarjetas-de-credito/zero/",
+   "copia_local": "evidencia/copias/hsbc-zero/2026-12-18-www-hsbc-com-mx-tarjetas-de-credito-comparador-de-tarjetas-de-credito-.html",
+   "http": 200,
+   "bytes": 167545,
+   "descargado_utc": "2026-12-18T06:48:35Z",
+   "sha256": "54abb5b9055b6ae2bc8d5f6190b04636654fd54d22ff444b08f84e139f980cdc",
+   "publica": false
+  },
+  {
+   "pagina": "vexi",
+   "fuente": "https://www.vexi.mx/costos-y-comisiones",
+   "copia_local": "evidencia/copias/vexi/2026-12-18-www-vexi-mx-costos-y-comisiones.html",
+   "http": 200,
+   "bytes": 63240,
+   "descargado_utc": "2026-12-18T06:54:18Z",
+   "sha256": "3c5086311adacfc04baa867ae9e5a298fcfb0e11d4dc2d95e829697e2492107c",
+   "publica": false
+  },
+  {
+   "pagina": "vexi",
+   "fuente": "https://www.vexi.mx/tarjetas-credito/vexi-american-express",
+   "copia_local": "evidencia/copias/vexi/2026-12-18-www-vexi-mx-tarjetas-credito-vexi-american-express.html",
+   "http": 200,
+   "bytes": 76677,
+   "descargado_utc": "2026-12-18T06:54:18Z",
+   "sha256": "b33fd1626a3d1661cffa6429127bf1d0c1a187eb13e8ccf4bf510983448f80e5",
+   "publica": false
+  },
+  {
+   "pagina": "vexi",
+   "fuente": "https://www.vexi.mx/",
+   "copia_archivada": "https://web.archive.org/web/20261218064931/https://www.vexi.mx/",
+   "archivado_utc": "2026-12-18T06:49:31Z",
+   "publica": true
+  },
+  {
+   "pagina": "vexi",
+   "fuente": "https://www.vexi.mx/costos-y-comisiones",
+   "copia_archivada": "https://web.archive.org/web/20261218070741/https://www.vexi.mx/costos-y-comisiones",
+   "archivado_utc": "2026-12-18T07:07:41Z",
+   "publica": true
+  },
+  {
+   "pagina": "vexi",
+   "fuente": "https://www.vexi.mx/tarjetas-credito/vexi-american-express",
+   "copia_archivada": "https://web.archive.org/web/20261218070840/https://www.vexi.mx/tarjetas-credito/vexi-american-express",
+   "archivado_utc": "2026-12-18T07:08:40Z",
+   "publica": true
+  },
+  {
+   "pagina": "bancoppel",
+   "fuente": "https://www.bancoppel.com/descubre-mas/tarjeta-de-credito-bancoppel/index.html",
+   "copia_archivada": "https://web.archive.org/web/20261218065029/https://www.bancoppel.com/descubre-mas/tarjeta-de-credito-bancoppel/index.html",
+   "archivado_utc": "2026-12-18T06:50:29Z",
+   "publica": true
+  },
+  {
+   "pagina": "bancoppel",
+   "fuente": "https://www.banxico.org.mx/tarjetascat/TarjetasCl%C3%A1sicas4500.pdf",
+   "copia_archivada": "https://web.archive.org/web/20261218065206/https://www.banxico.org.mx/tarjetascat/TarjetasCl%C3%A1sicas4500.pdf",
+   "archivado_utc": "2026-12-18T06:52:06Z",
+   "publica": true
+  },
+  {
+   "pagina": "mi-clip",
+   "fuente": "https://miclip.mx/",
+   "copia_archivada": "https://web.archive.org/web/20261218065251/https://miclip.mx/",
+   "archivado_utc": "2026-12-18T06:52:51Z",
+   "publica": true
+  },
+  {
+   "pagina": "santander-likeu",
+   "fuente": "https://www.santander.com.mx/personas/cuentas/debito-likeu/",
+   "copia_archivada": "https://web.archive.org/web/20261218065350/https://www.santander.com.mx/personas/cuentas/debito-likeu/",
+   "archivado_utc": "2026-12-18T06:53:50Z",
+   "publica": true
+  },
+  {
+   "pagina": "nu",
+   "fuente": "https://nubank.com.mx/credito/",
+   "copia_archivada": "https://web.archive.org/web/20261218065448/https://nubank.com.mx/credito/",
+   "archivado_utc": "2026-12-18T06:54:48Z",
+   "publica": true
+  },
+  {
+   "pagina": "nu",
+   "fuente": "https://nubank.com.mx/cat/",
+   "copia_archivada": "https://web.archive.org/web/20261218065548/https://nubank.com.mx/cat/",
+   "archivado_utc": "2026-12-18T06:55:48Z",
+   "publica": true
+  },
+  {
+   "pagina": "klar",
+   "fuente": "https://www.klar.mx/tarjeta-de-credito",
+   "copia_archivada": "https://web.archive.org/web/20261218065808/https://www.klar.mx/tarjeta-de-credito",
+   "archivado_utc": "2026-12-18T06:58:08Z",
+   "publica": true
+  },
+  {
+   "pagina": "klar",
+   "fuente": "https://www.klar.mx/cat",
+   "copia_archivada": "https://web.archive.org/web/20261218070029/https://www.klar.mx/cat",
+   "archivado_utc": "2026-12-18T07:00:29Z",
+   "publica": true
+  },
+  {
+   "pagina": "stori",
+   "fuente": "https://www.storicard.com/",
+   "copia_archivada": "https://web.archive.org/web/20261218070128/https://www.storicard.com/",
+   "archivado_utc": "2026-12-18T07:01:28Z",
+   "publica": true
+  },
+  {
+   "pagina": "stori",
+   "fuente": "https://www.storicard.com/files/costos-y-comisiones-credito.pdf",
+   "copia_archivada": "https://web.archive.org/web/20261218070224/https://www.storicard.com/files/costos-y-comisiones-credito.pdf",
+   "archivado_utc": "2026-12-18T07:02:24Z",
+   "publica": true
+  },
+  {
+   "pagina": "uala",
+   "fuente": "https://www.uala.mx/tarjeta-credito",
+   "copia_archivada": "https://web.archive.org/web/20261218070314/https://www.uala.mx/tarjeta-credito",
+   "archivado_utc": "2026-12-18T07:03:14Z",
+   "publica": true
+  },
+  {
+   "pagina": "bbva-mi-primera-tarjeta",
+   "fuente": "https://www.bbva.mx/personas/productos/tarjetas-de-credito/mi-primera-tarjeta-de-credito.html",
+   "copia_archivada": "https://web.archive.org/web/20261218070412/https://www.bbva.mx/personas/productos/tarjetas-de-credito/mi-primera-tarjeta-de-credito.html",
+   "archivado_utc": "2026-12-18T07:04:12Z",
+   "publica": true
+  },
+  {
+   "pagina": "hsbc-zero",
+   "fuente": "https://www.hsbc.com.mx/tarjetas-de-credito/productos/zero/",
+   "copia_archivada": "https://web.archive.org/web/20261218070512/https://www.hsbc.com.mx/tarjetas-de-credito/productos/zero/",
+   "archivado_utc": "2026-12-18T07:05:12Z",
+   "publica": true
+  },
+  {
+   "pagina": "hsbc-zero",
+   "fuente": "https://www.hsbc.com.mx/tarjetas-de-credito/comparador-de-tarjetas-de-credito/zero/",
+   "copia_archivada": "https://web.archive.org/web/20261218070612/https://www.hsbc.com.mx/tarjetas-de-credito/comparador-de-tarjetas-de-credito/zero/",
+   "archivado_utc": "2026-12-18T07:06:12Z",
+   "publica": true
+  },
+  {
+   "pagina": "vexi",
+   "fuente": "https://www.vexi.mx/costos-y-comisiones",
+   "captura_privada": "evidencia/capturas-privadas/vexi/2026-12-18-vexi-mx-costos-resumen-cat-95-50.jpg",
+   "muestra": "Pestaña «Resumen», Nivel Comienzos: «CAT promedio anual* 95.50%» (Carnet y Vexi Amex), «Hasta $490 (pago único, incluye IVA)».",
+   "capturado_utc": "2026-12-18T06:50:47Z",
+   "sha256": "a92761ef3cf0c37e37b24522f7e9df4e2c431f4007ad3435cdb6c1dcad7b368b",
+   "publica": false
+  },
+  {
+   "pagina": "vexi",
+   "fuente": "https://www.vexi.mx/costos-y-comisiones",
+   "captura_privada": "evidencia/capturas-privadas/vexi/2026-12-18-vexi-mx-costos-detalle-cat-95-60.jpg",
+   "muestra": "Pestaña «Detalle», Nivel Comienzos: «CAT promedio anual*: 95.60%», tasa 75.76%.",
+   "capturado_utc": "2026-12-18T06:51:10Z",
+   "sha256": "1ec3421b220d0e75c4f25132b3cc665c29dd2f54bd8075336e41665389a4defa",
+   "publica": false
+  },
+  {
+   "pagina": "vexi",
+   "fuente": "https://www.vexi.mx/costos-y-comisiones",
+   "captura_privada": "evidencia/capturas-privadas/vexi/2026-12-18-vexi-mx-costos-detalle-comisiones.jpg",
+   "muestra": "Pestaña «Detalle», Nivel Comienzos: comisión por apertura «Hasta $490.00», uso de la aplicación $0.00, anualidad $0.00.",
+   "capturado_utc": "2026-12-18T06:50:58Z",
+   "sha256": "c11b9205e765f85a3cc11c092dc7f094a5714bc66355fffcc3a999ed419a2251",
+   "publica": false
+  },
+  {
+   "pagina": "bancoppel",
+   "fuente": "https://www.bancoppel.com/descubre-mas/tarjeta-de-credito-bancoppel/index.html",
+   "captura_privada": "evidencia/capturas-privadas/bancoppel/2026-12-18-bancoppel-com-leyenda-cat.jpg",
+   "muestra": "Leyenda: tasa 70.4% sin IVA, CAT PROMEDIO 96.9% sin IVA, comisión $0.00; cálculo 30 de junio de 2026; vigencia del 1 de agosto al 31 de diciembre de 2026.",
+   "capturado_utc": "2026-12-18T06:51:32Z",
+   "sha256": "699343cd13b9f503bd9952a239a1a45ee27e31cf032541f6a86427ccabef9001",
+   "publica": false
+  },
+  {
+   "pagina": "santander-likeu",
+   "fuente": "https://www.santander.com.mx/personas/cuentas/debito-likeu/",
+   "captura_privada": "evidencia/capturas-privadas/santander-likeu/2026-12-18-santander-com-mx-likeu-costos.jpg",
+   "muestra": "Pestaña «Costos y Comisiones»: $0.00 MXN por administración o manejo de cuenta; comisión por inactividad de $9.90 MXN más IVA, exenta por lanzamiento.",
+   "capturado_utc": "2026-12-18T06:52:15Z",
+   "sha256": "0c069d509e4e296b1e851c1ab47e473b107cba34df675416e3f199c041e95534",
+   "publica": false
+  },
+  {
+   "pagina": "vexi",
+   "fuente": "https://www.vexi.mx/costos-y-comisiones",
+   "nota": "DISCREPANCIA EN EL SITIO DE VEXI (18.12.2026, sin cambios en FinTienda): la pestaña «Resumen» muestra CAT promedio anual 95.50% (Comienzos), 71.30% (Avanzado) y 47.1% (Campeón); la pestaña «Detalle» del nivel Comienzos muestra 95.60%, y la página /tarjetas-credito/vexi-american-express muestra 95.60%, 71.40% y 48.20%. FinTienda publica 95.60% (nivel Comienzos), igual que la leyenda entregada por Vexi. Preguntar a Vexi cuál es la cifra vigente."
+  },
+  {
+   "pagina": "vexi",
+   "fuente": "https://www.vexi.mx/",
+   "nota": "La portada de vexi.mx no contiene el CAT, la tasa, la comisión por apertura ni la línea máxima que cita la ficha; por eso se añadieron como fuentes directas /costos-y-comisiones y /tarjetas-credito/vexi-american-express (18.12.2026)."
+  },
+  {
+   "pagina": "bancoppel",
+   "fuente": "https://www.banxico.org.mx/tarjetascat/TarjetasCl%C3%A1sicas4500.pdf",
+   "nota": "El comparativo de Banxico (datos a junio de 2026) muestra para la Tarjeta de Crédito BanCoppel un «CAT publicidad» de 89.4% (tarjetas con límite hasta 4,500 pesos). La ficha de FinTienda no cita esa cifra: usa el CAT promedio 96.9% sin IVA de bancoppel.com. Son medidas distintas; no se cambió nada (18.12.2026)."
+  },
+  {
+   "pagina": "vexi",
+   "fuente": "https://www.vexi.mx/costos-y-comisiones",
+   "nota": "RESUELTO 18.12.2026: Vexi indicó por escrito (presentación «CAUDAL MEDIA – Comunicación», diciembre 2026, láminas 3, 4 y 8, con enlace a esta página) «Actualizar CAT: 95.5%». FinTienda publica desde hoy 95.50% (pestaña «Resumen»). La pestaña «Detalle» y /tarjetas-credito/vexi-american-express seguían mostrando 95.60% ese día."
+  },
+  {
+   "pagina": "prestomin",
+   "fuente": "https://www.prestomin.mx/preguntas-frecuentes",
+   "captura_privada": "evidencia/capturas-privadas/prestomin/2026-12-19-prestomin-mx-faq-penalizacion.jpg",
+   "muestra": "Pregunta «¿Cuál es la penalización si me atraso en mi pago?»: 2% diario sobre el balance total; teléfonos de servicio y cobranza.",
+   "capturado_utc": "2026-12-19T19:07:32Z",
+   "sha256": "760c63ff0178dd2a27b84643f39ce5b26b20bba1437c939ecfba449d595d59ee",
+   "publica": false
+  },
+  {
+   "pagina": "prestomin",
+   "fuente": "https://www.prestomin.mx/como-pagar-tu-prestamo",
+   "captura_privada": "evidencia/capturas-privadas/prestomin/2026-12-19-prestomin-mx-como-funciona-requisitos.jpg",
+   "muestra": "«¿Qué necesito?»: 21 a 70 años, INE / IFE o pasaporte, Clabe interbancaria; cuenta a nombre del solicitante.",
+   "capturado_utc": "2026-12-19T19:07:32Z",
+   "sha256": "6e81557a0e06d4b7fe7332ae45df344ba89a37b4cd9057b2e83e837f9256ac7c",
+   "publica": false
+  },
+  {
+   "pagina": "prestomin",
+   "fuente": "https://www.prestomin.mx/",
+   "captura_privada": "evidencia/capturas-privadas/prestomin/2026-12-19-prestomin-mx-portada-sin-anticipo.jpg",
+   "muestra": "Portada: «Requisitos mínimos y sin anticipo», «Conecta tu banco y listo».",
+   "capturado_utc": "2026-12-19T19:07:32Z",
+   "sha256": "1ff1f9e58946a41b672f5f15fd7ac1e117ab6f92ce07ebdc42aa56ec05e93523",
+   "publica": false
+  },
+  {
+   "pagina": "mexdin-es-confiable",
+   "fuente": "https://webapps.condusef.gob.mx/SIPRES/jsp/pub/index.jsp",
+   "consulta": "«Buscar Instituciones» → «mexdin»",
+   "resultado": "1 resultado: clave 695547, Elaworld, S.A. de C.V., SOFOM, E.N.R., nombre corto MEXDIN, «En operación», SOFOM E.N.R., Ciudad de México",
+   "capturado_utc": "2026-12-20T15:56:13Z",
+   "publica": "public/assets/evidencia/mexdin/2026-12-20-sipres-mexdin.png",
+   "original": "evidencia/originales/mexdin/2026-12-20-sipres-mexdin-pagina-completa.png",
+   "sha256_original": "97f36329b8088fbf1e207313b5061bf30aae6f51f1fa31ac76d2f4404e73d95e",
+   "sha256_publica": "c4fdda2b8d8fb032c1d65133f59c23d2737a331b25a654c6c8fda915eaf4059a",
+   "nota": "Captura hecha con un navegador automático (Chromium) desde el entorno de trabajo; recorte = solo la zona del resultado."
+  },
+  {
+   "pagina": "mexdin-es-confiable",
+   "fuente": "https://webapps.condusef.gob.mx/SIPRES/jsp/pub/index.jsp",
+   "consulta": "«Buscar Instituciones» → «elaworld»",
+   "resultado": "1 resultado: clave 695547, Elaworld, S.A. de C.V., SOFOM, E.N.R., «En operación»",
+   "capturado_utc": "2026-12-20T15:56:00Z",
+   "publica": "public/assets/evidencia/mexdin/2026-12-20-sipres-elaworld.png",
+   "original": "evidencia/originales/mexdin/2026-12-20-sipres-elaworld-pagina-completa.png",
+   "sha256_original": "720519e8370346401297c2c863cbc6af9a21880d4c1d56807aed7f9f7f62f301",
+   "sha256_publica": "ed6226d45d3e5849851c555f9faae312b0399ea9445ae2e9565dbfdb60d9feae",
+   "nota": "Captura hecha con un navegador automático (Chromium) desde el entorno de trabajo; recorte = solo la zona del resultado."
+  },
+  {
+   "pagina": "mexdin-es-confiable",
+   "fuente": "https://rpca.profeco.gob.mx/",
+   "consulta": "«Por Razón Social» → «ELAWORLD»",
+   "resultado": "Sin resultados (0 de 64,191 entradas)",
+   "capturado_utc": "2026-12-20T15:56:23Z",
+   "publica": "public/assets/evidencia/mexdin/2026-12-20-rpca-elaworld.png",
+   "original": "evidencia/originales/mexdin/2026-12-20-rpca-razon-elaworld-pagina-completa.png",
+   "sha256_original": "71911a39ad9dff90e54b93bb3dea3f0c1f708e7ef768dc21c64f35920bae97c9",
+   "sha256_publica": "bfb018f365be9def2bd005a18784884d392cb36e1c8dba6beb65718ab643a5f6",
+   "nota": "Captura hecha con un navegador automático (Chromium) desde el entorno de trabajo; recorte = solo la zona del resultado."
+  },
+  {
+   "pagina": "mexdin-es-confiable",
+   "fuente": "https://rpca.profeco.gob.mx/",
+   "consulta": "«Por Nombre Comercial» → «MEXDIN»",
+   "resultado": "Sin resultados (0 de 64,191 entradas)",
+   "capturado_utc": "2026-12-20T15:56:33Z",
+   "publica": "public/assets/evidencia/mexdin/2026-12-20-rpca-mexdin.png",
+   "original": "evidencia/originales/mexdin/2026-12-20-rpca-comercial-mexdin-pagina-completa.png",
+   "sha256_original": "630867319becda1bc440cdaab6f06793e599abc69a0f9cf2f5d9c097920a668f",
+   "sha256_publica": "e7e85b594e806e6af0530b79235628afad069eeb2bd1a3fc670db14e53e72186",
+   "nota": "Captura hecha con un navegador automático (Chromium) desde el entorno de trabajo; recorte = solo la zona del resultado."
+  },
+  {
+   "pagina": "mexdin-es-confiable",
+   "fuente": "https://www.mexdin.mx/",
+   "copia": "evidencia/copias/mexdin/2026-12-20-mexdin-mx-portada-texto-visible.txt",
+   "muestra": "Portada y pie: razón social, RECA, tasa 31%–372%, CAT promedio 500% sin IVA, vigencia 1 jul–31 dic 2026, sin despachos de cobranza.",
+   "capturado_utc": "2026-12-20T15:50:00Z",
+   "sha256": "7f2db1ad6035c326740aef43c0d0ce36b21dc3e8371893188fa158250c1db116",
+   "publica": false
+  },
+  {
+   "pagina": "mexdin-es-confiable",
+   "fuente": "https://www.mexdin.mx/",
+   "copia": "evidencia/copias/mexdin/2026-12-20-mexdin-mx-portada.html",
+   "muestra": "HTML de la portada tras ejecutar los scripts.",
+   "capturado_utc": "2026-12-20T15:50:00Z",
+   "sha256": "a687fe2cdfd44be2b28fc220d784cf6fabcb91f8f58033ceefab16a29f4b908d",
+   "publica": false
+  },
+  {
+   "pagina": "mexdin-es-confiable",
+   "fuente": "https://www.mexdin.mx/",
+   "captura_privada": "evidencia/capturas-privadas/mexdin/2026-12-20-mexdin-mx-portada.png",
+   "muestra": "Captura de la portada completa.",
+   "capturado_utc": "2026-12-20T15:50:00Z",
+   "sha256": "fbff1e77c1a693a91d6ba07396672ac7202358d8a5d393585d4fd41aadfbe075",
+   "publica": false
+  },
+  {
+   "pagina": "mexdin-es-confiable",
+   "fuente": "https://www.mexdin.mx/help/topics",
+   "copia": "evidencia/copias/mexdin/2026-12-20-mexdin-mx-ayuda-solicitud-texto-visible.txt",
+   "muestra": "Centro de ayuda, «Solicitud de préstamo»: requisitos (18 a 65 años, INE, CLABE), mínimo $200, depósito.",
+   "capturado_utc": "2026-12-20T15:50:00Z",
+   "sha256": "b61e937024828b00c926ddd95a3d76f02b614cc6067bb19267bc1da83af176b7",
+   "publica": false
+  },
+  {
+   "pagina": "mexdin-es-confiable",
+   "fuente": "https://www.mexdin.mx/help/topics",
+   "copia": "evidencia/copias/mexdin/2026-12-20-mexdin-mx-ayuda-texto.txt",
+   "muestra": "Centro de ayuda, pestañas «Condición de préstamo», «Pago», «Procesos informativos», «Proceso de registro», «MexDinero».",
+   "capturado_utc": "2026-12-20T15:50:00Z",
+   "sha256": "6e602d86f1cc70a108f313807b22d31b967e67f6ee1794d76144282e7cbe05d7",
+   "publica": false
+  },
+  {
+   "pagina": "mexdin-es-confiable",
+   "fuente": "https://www.mexdin.mx/help/topics",
+   "captura_privada": "evidencia/capturas-privadas/mexdin/2026-12-20-mexdin-mx-ayuda-pago.png",
+   "muestra": "Centro de ayuda, pestaña «Pago».",
+   "capturado_utc": "2026-12-20T15:50:00Z",
+   "sha256": "252a0571773f38a05ed483db0ec4253ea8950063330f9dc5963104d48311bb97",
+   "publica": false
+  },
+  {
+   "pagina": "mexdin-es-confiable",
+   "fuente": "https://www.mexdin.mx/help/topics",
+   "captura_privada": "evidencia/capturas-privadas/mexdin/2026-12-20-mexdin-mx-ayuda-condicion.png",
+   "muestra": "Centro de ayuda, pestaña «Condición de préstamo».",
+   "capturado_utc": "2026-12-20T15:50:00Z",
+   "sha256": "c267a6e581422380945d2a752fc53ef75a333d80aa8c38339d18201e8c9d43d5",
+   "publica": false
+  },
+  {
+   "pagina": "mexdin-es-confiable",
+   "fuente": "https://www.mexdin.mx/security",
+   "copia": "evidencia/copias/mexdin/2026-12-20-mexdin-mx-seguridad-texto-visible.txt",
+   "muestra": "Página «Seguridad».",
+   "capturado_utc": "2026-12-20T15:50:00Z",
+   "sha256": "7bb93b469ba0898dbe59f2c81fec3b6f48b5380556f5eda45539d448a526a2bf",
+   "publica": false
+  },
+  {
+   "pagina": "baubap-es-confiable",
+   "fuente": "https://webapps.condusef.gob.mx/SIPRES/jsp/pub/index.jsp",
+   "consulta": "«Buscar Instituciones» → «baubap»",
+   "resultado": "1 resultado: clave 695838, Baubap, S.A.P.I. de C.V., SOFOM, E.N.R., nombre corto BAUBAP, «En operación», SOFOM E.N.R., Ciudad de México, última sección actualizada 22/05/2025 (Generales)",
+   "capturado_utc": "2026-12-21T15:54:58Z",
+   "publica": "public/assets/evidencia/baubap/2026-12-21-sipres-baubap.png",
+   "original": "evidencia/originales/baubap/2026-12-21-sipres-baubap-pagina-completa.png",
+   "sha256_original": "d2ecaf24e92551fdcd17d359c3bd459d0fd8739408aa9407e242fde6bd1ce455",
+   "sha256_publica": "b3de61f67cbb150b4938383519023c34dc2832188d31169c2effd2d3d56c718d",
+   "nota": "Captura hecha con un navegador automático (Chromium) desde el entorno de trabajo; recorte = solo la zona del resultado."
+  },
+  {
+   "pagina": "baubap-es-confiable",
+   "fuente": "https://rpca.profeco.gob.mx/",
+   "consulta": "«Por Razón Social» → «BAUBAP»",
+   "resultado": "Sin resultados (0 de 64,191 entradas)",
+   "capturado_utc": "2026-12-21T15:55:22Z",
+   "publica": "public/assets/evidencia/baubap/2026-12-21-rpca-baubap.png",
+   "original": "evidencia/originales/baubap/2026-12-21-rpca-razon-baubap-pagina-completa.png",
+   "sha256_original": "5bbfab8583182c9c735548881994e688e76155653367fa282875f7d71631d69d",
+   "sha256_publica": "50cc037e9b727c741c402e8808d37e597d23c2765db2c4c78db89e72ca276fae",
+   "nota": "Captura hecha con un navegador automático (Chromium) desde el entorno de trabajo; recorte = solo la zona del resultado."
+  },
+  {
+   "pagina": "baubap-es-confiable",
+   "fuente": "https://rpca.profeco.gob.mx/",
+   "consulta": "«Por Nombre Comercial» → «BAUBAP»",
+   "resultado": "Sin resultados (0 de 64,191 entradas)",
+   "capturado_utc": "2026-12-21T15:55:41Z",
+   "publica": "public/assets/evidencia/baubap/2026-12-21-rpca-comercial-baubap.png",
+   "original": "evidencia/originales/baubap/2026-12-21-rpca-comercial-baubap-pagina-completa.png",
+   "sha256_original": "0b8d2ce7f0809c879dcb2f0124cac755bd0d8df77e28ed16904744f7f2e74540",
+   "sha256_publica": "f24993840b3779a371f2e1935016f73981c02c7e10b6eb30cae56bf156a743aa",
+   "nota": "Captura hecha con un navegador automático (Chromium) desde el entorno de trabajo; recorte = solo la zona del resultado."
+  },
+  {
+   "pagina": "baubap-es-confiable",
+   "fuente": "https://rpca.profeco.gob.mx/",
+   "consulta": "«Por Número de Registro» → «3990-2020»",
+   "resultado": "1 resultado: GEIA SAPI DE CV, nombre comercial «SIN INFORMACIÓN», 3990-2020, Apertura de crédito, ACTUALIZADO, 13/10/2020",
+   "capturado_utc": "2026-12-21T15:55:54Z",
+   "publica": "public/assets/evidencia/baubap/2026-12-21-rpca-3990-2020.png",
+   "original": "evidencia/originales/baubap/2026-12-21-rpca-registro-3990-2020-pagina-completa.png",
+   "sha256_original": "ad0bb751331c4cf75fe583d98b247a51fe315a689cab99d2655fca89198d359a",
+   "sha256_publica": "4f3dfc1f15ddcb8d29ed935b37a612b84ac8e5e15ddbde17b74b9cecdc80aefc",
+   "nota": "Captura hecha con un navegador automático (Chromium) desde el entorno de trabajo; recorte = solo la zona del resultado."
+  },
+  {
+   "pagina": "baubap-es-confiable",
+   "fuente": "https://webapps.condusef.gob.mx/SIPRES/jsp/pub/index.jsp",
+   "captura_privada": "evidencia/originales/baubap/2026-12-21-sipres-aviso-importante.png",
+   "muestra": "Aviso «IMPORTANTE» que el SIPRES muestra al abrir: datos personales sensibles; «LA CONDUSEF PUEDE SANCIONAR ESA CONDUCTA».",
+   "capturado_utc": "2026-12-21T15:53:00Z",
+   "sha256": "7a3dc39e0c0e16714cdf630232c420750e6b72a11000e48c3060a52950c508f4",
+   "publica": false
+  },
+  {
+   "pagina": "baubap-es-confiable",
+   "fuente": "https://rpca.profeco.gob.mx/getDoc?p=3990-2020",
+   "copia": "evidencia/copias/baubap/2026-12-21-rpca-contrato-3990-2020.pdf",
+   "muestra": "Contrato de crédito simple inscrito con el número 3990-2020: GEIA, S.A.P.I. de C.V.; dirección de internet www.baubap.com; CAT 1,355.19%.",
+   "capturado_utc": "2026-12-21T15:56:30Z",
+   "sha256": "f148a3f3b6e2a3fb4d17d3acf23d33f265a18b266bb55509bdaec7a434f5ce97",
+   "publica": false
+  },
+  {
+   "pagina": "baubap-es-confiable",
+   "fuente": "https://www.baubap.com/",
+   "copia": "evidencia/copias/baubap/2026-12-21-baubap-com-portada-texto-visible.txt",
+   "muestra": "Portada y pie: razón social, domicilio, montos, plazo 90 días–24 meses, APR 300%, CAT informativo 1355.2% sin IVA (junio 2024), ejemplo $500 → $874, UNE.",
+   "capturado_utc": "2026-12-21T15:50:00Z",
+   "sha256": "a31596ca327fbe9c4e91484730413cf3277a1c718186377371ede8feed1d02df",
+   "publica": false
+  },
+  {
+   "pagina": "baubap-es-confiable",
+   "fuente": "https://www.baubap.com/preguntas-frecuentes",
+   "copia": "evidencia/copias/baubap/2026-12-21-baubap-com-preguntas-frecuentes-texto-visible.txt",
+   "muestra": "Lista de preguntas frecuentes (respuestas plegadas).",
+   "capturado_utc": "2026-12-21T15:50:00Z",
+   "sha256": "bd3871ccb2313564b6256feb12210c397a2a9710c86294bda8757d7b2ef7ea38",
+   "publica": false
+  },
+  {
+   "pagina": "baubap-es-confiable",
+   "fuente": "https://www.baubap.com/preguntas-frecuentes",
+   "copia": "evidencia/copias/baubap/2026-12-21-baubap-com-preguntas-frecuentes-respuestas.txt",
+   "muestra": "Respuestas abiertas una por una: plazo 30 días, tasa 25% mensual + IVA, CAT (5 de junio de 2023), requisitos, Buró, pagos, extensión.",
+   "capturado_utc": "2026-12-21T15:52:00Z",
+   "sha256": "556541d8fbdbdd20609c43a411b51f46800fe8a1926b309fd0689b5972a449ad",
+   "publica": false
+  },
+  {
+   "pagina": "baubap-es-confiable",
+   "fuente": "https://www.baubap.com/terminos-y-condiciones",
+   "copia": "evidencia/copias/baubap/2026-12-21-baubap-com-terminos-y-condiciones-texto-visible.txt",
+   "muestra": "Términos: plazo hasta 90 días, permisos, moratorios (reserva), reporte mensual a SIC, tabla CAT («No se cobra intereses moratorios»).",
+   "capturado_utc": "2026-12-21T15:50:00Z",
+   "sha256": "2a899a03917c4587188cfc523917ace374bb4c219bdf23d03e78e95317fc9929",
+   "publica": false
+  },
+  {
+   "pagina": "baubap-es-confiable",
+   "fuente": "https://www.baubap.com/politica-de-privacidad",
+   "copia": "evidencia/copias/baubap/2026-12-21-baubap-com-politica-de-privacidad-texto-visible.txt",
+   "muestra": "Política de privacidad: responsable, permisos de la app (Read_Contacts).",
+   "capturado_utc": "2026-12-21T15:50:00Z",
+   "sha256": "78b7be2609efa85fa5ab2b6c8a4ed519103bd4ae3e7fd3ac21bfe1fa00455ce4",
+   "publica": false
+  },
+  {
+   "pagina": "baubap-es-confiable",
+   "fuente": "https://www.baubap.com/sos",
+   "copia": "evidencia/copias/baubap/2026-12-21-baubap-com-sos-texto-visible.txt",
+   "muestra": "Prevención de fraudes: contrato 3990-2020 ante PROFECO, «En 2022 pasamos a ser una SOFOM», sin departamento de cobranza.",
+   "capturado_utc": "2026-12-21T15:50:00Z",
+   "sha256": "cd3f45963fe1ea91eb28b7fa0412f55ee9bda13446df2eeee20524a3dc09df3b",
+   "publica": false
+  },
+  {
+   "pagina": "baubap-es-confiable",
+   "fuente": "https://www.baubap.com/prestamos",
+   "copia": "evidencia/copias/baubap/2026-12-21-baubap-com-prestamos-texto-visible.txt",
+   "muestra": "Página «Préstamos urgentes»: $500–$10,000, 30 días para pagar.",
+   "capturado_utc": "2026-12-21T15:50:00Z",
+   "sha256": "f8a4ff3a170394d45615a882807c15d9185a2d506afbbd9469ea9549e9875348",
+   "publica": false
+  },
+  {
+   "pagina": "baubap-es-confiable",
+   "fuente": "https://www.baubap.com/",
+   "captura_privada": "evidencia/capturas-privadas/baubap/2026-12-21-baubap-com-portada.png",
+   "muestra": "Captura de la portada completa.",
+   "capturado_utc": "2026-12-21T15:50:00Z",
+   "sha256": "dbfbdf7a1bd539878d30bc354f5b6f7814291a724067b8bdb5b49232de4c5f91",
+   "publica": false
+  },
+  {
+   "pagina": "baubap-es-confiable",
+   "fuente": "https://www.baubap.com/sos",
+   "captura_privada": "evidencia/capturas-privadas/baubap/2026-12-21-baubap-com-sos.png",
+   "muestra": "Captura de la página de prevención de fraudes.",
+   "capturado_utc": "2026-12-21T15:50:00Z",
+   "sha256": "329372d6f9987cf56622895d6262e4ca7da0ebe4fa93eb27899ebc95c4b121e0",
+   "publica": false
+  },
+  {
+   "pagina": "baubap-es-confiable",
+   "fuente": "https://www.baubap.com/terminos-y-condiciones",
+   "captura_privada": "evidencia/capturas-privadas/baubap/2026-12-21-baubap-com-terminos.png",
+   "muestra": "Captura de los términos y condiciones.",
+   "capturado_utc": "2026-12-21T15:50:00Z",
+   "sha256": "cab566888f478f0fdd8fb143a01c9ccb74b603065349d17c2b2a11e59eac5f50",
+   "publica": false
+  },
+  {
+   "pagina": "yo-te-presto-es-confiable",
+   "fuente": "https://webapps.condusef.gob.mx/SIPRES/jsp/pub/index.jsp",
+   "consulta": "«Buscar Instituciones» → «yo te presto»",
+   "resultado": "1 resultado: clave 65029, Comunidad de Préstamos, S.A.P.I. de C.V., Institución de Financiamiento Colectivo, nombre corto Yo Te Presto, «En operación», Instituciones de Financiamiento Colectivo, Jalisco, última sección actualizada 17/09/2025 (Oficios)",
+   "capturado_utc": "2026-12-22T15:54:26Z",
+   "publica": "public/assets/evidencia/yo-te-presto/2026-12-22-sipres-yo-te-presto.png",
+   "original": "evidencia/originales/yo-te-presto/2026-12-22-sipres-yo-te-presto-pagina-completa.png",
+   "sha256_original": "25a789651898de2c0523b00cf3742c9cf7516441a25dcaa9e5a995e5ee9a442e",
+   "sha256_publica": "36eb95f48b15b933171c1d19bfee6179c2d2c5df3f36b0f18a181f47fbe2b207",
+   "nota": "Captura hecha con un navegador automático (Chromium) desde el entorno de trabajo; recorte = solo la zona del resultado."
+  },
+  {
+   "pagina": "yo-te-presto-es-confiable",
+   "fuente": "https://webapps.condusef.gob.mx/SIPRES/jsp/pub/index.jsp",
+   "consulta": "«Buscar Instituciones» → «yotepresto»",
+   "resultado": "0 resultados («0 resultados buscando yotepresto»)",
+   "capturado_utc": "2026-12-22T15:54:34Z",
+   "publica": "public/assets/evidencia/yo-te-presto/2026-12-22-sipres-yotepresto.png",
+   "original": "evidencia/originales/yo-te-presto/2026-12-22-sipres-yotepresto-pagina-completa.png",
+   "sha256_original": "f8b74d679cbfd2d8af7d1eb20557e64f076a185e54e9810bcb5c0c7d40d8d9a2",
+   "sha256_publica": "c509271e0867457cbe9429bd2ee6806e83585fc5477e98990488d4aae4ab785b",
+   "nota": "Captura hecha con un navegador automático (Chromium) desde el entorno de trabajo; recorte = solo la zona del resultado."
+  },
+  {
+   "pagina": "yo-te-presto-es-confiable",
+   "fuente": "https://webapps.condusef.gob.mx/SIPRES/jsp/pub/index.jsp",
+   "consulta": "«Buscar Instituciones» → «comunidad de prestamos»",
+   "resultado": "1 resultado: clave 65029, Comunidad de Préstamos, S.A.P.I. de C.V., Institución de Financiamiento Colectivo, nombre corto Yo Te Presto, «En operación», Instituciones de Financiamiento Colectivo, Jalisco, última sección actualizada 17/09/2025 (Oficios)",
+   "capturado_utc": "2026-12-22T15:54:43Z",
+   "publica": "public/assets/evidencia/yo-te-presto/2026-12-22-sipres-comunidad-de-prestamos.png",
+   "original": "evidencia/originales/yo-te-presto/2026-12-22-sipres-comunidad-de-prestamos-pagina-completa.png",
+   "sha256_original": "f9e7dc958cc2cd0ddec275bb052f9adc35f67b56770ac482660971214fbac392",
+   "sha256_publica": "71a55c413139e33b57457678773179d866f3df7e8dfbd7f2115fd0db99993f38",
+   "nota": "Captura hecha con un navegador automático (Chromium) desde el entorno de trabajo; recorte = solo la zona del resultado."
+  },
+  {
+   "pagina": "yo-te-presto-es-confiable",
+   "fuente": "https://rpca.profeco.gob.mx/",
+   "consulta": "«Por Razón Social» → «YO TE PRESTO»",
+   "resultado": "Sin resultados (0 de 64,191 entradas)",
+   "capturado_utc": "2026-12-22T15:55:22Z",
+   "publica": "public/assets/evidencia/yo-te-presto/2026-12-22-rpca-yo-te-presto.png",
+   "original": "evidencia/originales/yo-te-presto/2026-12-22-rpca-razon-yo-te-presto-pagina-completa.png",
+   "sha256_original": "90a80d25a821cbde2471f21053f7d6119abb6b926cfb258bda968d837f8f6bc1",
+   "sha256_publica": "7b28035127f93c461690c68f44c5ee668be37ae7fb50c080c4906e77c3ae009f",
+   "nota": "Captura hecha con un navegador automático (Chromium) desde el entorno de trabajo; recorte = solo la zona del resultado."
+  },
+  {
+   "pagina": "yo-te-presto-es-confiable",
+   "fuente": "https://rpca.profeco.gob.mx/",
+   "consulta": "«Por Razón Social» → «YOTEPRESTO»",
+   "resultado": "Sin resultados (0 de 64,191 entradas)",
+   "capturado_utc": "2026-12-22T15:55:31Z",
+   "publica": "public/assets/evidencia/yo-te-presto/2026-12-22-rpca-yotepresto.png",
+   "original": "evidencia/originales/yo-te-presto/2026-12-22-rpca-razon-yotepresto-pagina-completa.png",
+   "sha256_original": "d8a667ed2cba92f55e00047dd701a456aed65959b1657d8135551f820032f999",
+   "sha256_publica": "a9b0dc40eb090f58c683096df400eb3d5513ff64a069cf55b2af1c6df622ef24",
+   "nota": "Captura hecha con un navegador automático (Chromium) desde el entorno de trabajo; recorte = solo la zona del resultado."
+  },
+  {
+   "pagina": "yo-te-presto-es-confiable",
+   "fuente": "https://rpca.profeco.gob.mx/",
+   "consulta": "«Por Razón Social» → «COMUNIDAD DE PRÉSTAMOS»",
+   "resultado": "Sin resultados (0 de 64,191 entradas)",
+   "capturado_utc": "2026-12-22T15:55:49Z",
+   "publica": "public/assets/evidencia/yo-te-presto/2026-12-22-rpca-comunidad-de-prestamos-con-acento.png",
+   "original": "evidencia/originales/yo-te-presto/2026-12-22-rpca-razon-comunidad-de-prestamos-con-acento-pagina-completa.png",
+   "sha256_original": "eb3f1c0a5b7b7ef081b164acc444e443e820e0f96eb9a897556351ee4520213c",
+   "sha256_publica": "5ad3101de28a2e169f41db7eebac1bcf227ef4801d9f2f8166d29c5a74dc615e",
+   "nota": "Captura hecha con un navegador automático (Chromium) desde el entorno de trabajo; recorte = solo la zona del resultado."
+  },
+  {
+   "pagina": "yo-te-presto-es-confiable",
+   "fuente": "https://rpca.profeco.gob.mx/",
+   "consulta": "«Por Nombre Comercial» → «YO TE PRESTO»",
+   "resultado": "Sin resultados (0 de 64,191 entradas)",
+   "capturado_utc": "2026-12-22T15:55:57Z",
+   "publica": "public/assets/evidencia/yo-te-presto/2026-12-22-rpca-comercial-yo-te-presto.png",
+   "original": "evidencia/originales/yo-te-presto/2026-12-22-rpca-comercial-yo-te-presto-pagina-completa.png",
+   "sha256_original": "a7892ff1fb8b9f14a65784546870c457c19987e9ff89c9a96b5621ef55506bf3",
+   "sha256_publica": "b06d8973884cdcaf4caf60d0ab45d9aac144c7caeb649f15ed4909f3907e10bd",
+   "nota": "Captura hecha con un navegador automático (Chromium) desde el entorno de trabajo; recorte = solo la zona del resultado."
+  },
+  {
+   "pagina": "yo-te-presto-es-confiable",
+   "fuente": "https://rpca.profeco.gob.mx/",
+   "consulta": "«Por Nombre Comercial» → «YOTEPRESTO»",
+   "resultado": "Sin resultados (0 de 64,191 entradas)",
+   "capturado_utc": "2026-12-22T15:56:06Z",
+   "publica": "public/assets/evidencia/yo-te-presto/2026-12-22-rpca-comercial-yotepresto.png",
+   "original": "evidencia/originales/yo-te-presto/2026-12-22-rpca-comercial-yotepresto-pagina-completa.png",
+   "sha256_original": "b7f3694360fe2ca20c0e2e888541c666a31aa5c179a5dab1d65de3fc6210ecee",
+   "sha256_publica": "2ff0a3111b4ea1c0caf7b48750deb1706914865f5a9d9651bf1a180638ac58d0",
+   "nota": "Captura hecha con un navegador automático (Chromium) desde el entorno de trabajo; recorte = solo la zona del resultado."
+  },
+  {
+   "pagina": "yo-te-presto-es-confiable",
+   "fuente": "https://rpca.profeco.gob.mx/",
+   "consulta": "«Por Razón Social» → «COMUNIDAD DE PRESTAMOS»",
+   "resultado": "Sin resultados (0 de 64,191 entradas)",
+   "capturado_utc": "2026-12-22T15:57:57Z",
+   "publica": "public/assets/evidencia/yo-te-presto/2026-12-22-rpca-comunidad-de-prestamos.png",
+   "original": "evidencia/originales/yo-te-presto/2026-12-22-rpca-razon-comunidad-de-prestamos-pagina-completa.png",
+   "sha256_original": "68a426759267c8788332468384993a34f683625e07a98fd8d07b2e49680e1e68",
+   "sha256_publica": "387104e745eafacd5d9baf970d9f7c63c0ac4a67d47631ff025f5d8dc93445e3",
+   "nota": "Captura hecha con un navegador automático (Chromium) desde el entorno de trabajo; recorte = solo la zona del resultado."
+  },
+  {
+   "pagina": "yo-te-presto-es-confiable",
+   "fuente": "https://webapps.condusef.gob.mx/SIPRES/jsp/pub/index.jsp",
+   "captura_privada": "evidencia/originales/yo-te-presto/2026-12-22-sipres-aviso-importante.png",
+   "muestra": "Aviso «IMPORTANTE» que el SIPRES muestra al abrir: datos personales sensibles; «LA CONDUSEF PUEDE SANCIONAR ESA CONDUCTA».",
+   "capturado_utc": "2026-12-22T15:54:15Z",
+   "sha256": "7a3dc39e0c0e16714cdf630232c420750e6b72a11000e48c3060a52950c508f4",
+   "publica": false
+  },
+  {
+   "pagina": "yo-te-presto-es-confiable",
+   "fuente": "https://www.yotepresto.com/",
+   "copia": "evidencia/copias/yo-te-presto/2026-12-22-yotepresto-com-portada-texto-visible.txt",
+   "muestra": "Portada y pie: razón social, domicilio (Av. De las Rosas 1297, Guadalajara), hasta $425,000, tasa 8.9%–38.9% sin IVA, ejemplo $425,000 a 36 meses, CAT promedio 26.3% sin IVA (15 de diciembre 2026), autorización P127/2021, atención a clientes.",
+   "capturado_utc": "2026-12-22T15:48:17Z",
+   "sha256": "8af8182b37680123af1226dddb01291ab80f1c3b22d32211fd9391bcfd455a17",
+   "publica": false
+  },
+  {
+   "pagina": "yo-te-presto-es-confiable",
+   "fuente": "https://www.yotepresto.com/prestamos-personales",
+   "copia": "evidencia/copias/yo-te-presto/2026-12-22-yotepresto-com-prestamos-personales-texto-visible.txt",
+   "muestra": "Préstamos personales: $10,000–$425,000, plazos de 6 a 36 meses, requisitos (Buró de Crédito, 2 años de experiencia crediticia, comprobantes de ingresos, cuenta bancaria e INE), pasos, tiempos (propuesta en 1 día hábil, fondeo 1–5 días en promedio).",
+   "capturado_utc": "2026-12-22T15:50:34Z",
+   "sha256": "cffacfbded2d0c1096f92bee0515e7849289954cff7fdf6a0943099bbac0d54f",
+   "publica": false
+  },
+  {
+   "pagina": "yo-te-presto-es-confiable",
+   "fuente": "https://www.yotepresto.com/prestamos-en-linea",
+   "copia": "evidencia/copias/yo-te-presto/2026-12-22-yotepresto-com-prestamos-en-linea-texto-visible.txt",
+   "muestra": "Préstamos en línea: montos, plazos, fondeo (1–5 días en promedio, 25 máximo), atraso (despachos después de 90 días, intereses moratorios), reporte a Buró de Crédito.",
+   "capturado_utc": "2026-12-22T15:51:48Z",
+   "sha256": "850bfab1c0efbeef9195c555abbdb27ba6501c725854a2bb4f2cfda141f31bec",
+   "publica": false
+  },
+  {
+   "pagina": "yo-te-presto-es-confiable",
+   "fuente": "https://www.yotepresto.com/preguntas-frec-qup",
+   "copia": "evidencia/copias/yo-te-presto/2026-12-22-yotepresto-com-preguntas-frecuentes-acreditados-texto-visible.txt",
+   "muestra": "Preguntas frecuentes de acreditados: requisitos, edad 21–69, respuesta en 5 minutos, fondeo 1–25 días, plazos, un préstamo activo, pagos por domiciliación, pago anticipado sin comisión, atraso y reporte a Buró, seguro por fallecimiento, empleados de gobierno.",
+   "capturado_utc": "2026-12-22T15:50:49Z",
+   "sha256": "9cb81e1e39a68924b4de65fc30881a0da57c419ca1c7dc5c7a32257b3d5eb4c3",
+   "publica": false
+  },
+  {
+   "pagina": "yo-te-presto-es-confiable",
+   "fuente": "https://www.yotepresto.com/tasas-comisiones",
+   "copia": "evidencia/copias/yo-te-presto/2026-12-22-yotepresto-com-tasas-comisiones-texto-visible.txt",
+   "muestra": "Tasas y comisiones: tabla A1–C7 (8.90%–38.90%), comisión por apertura 2.90%/3.90%/4.90% + IVA, comisión por administración, pago tardío $300 + IVA, gastos de cobranza hasta 20% del monto pagado, comisión de 1% a inversionistas, números RECA.",
+   "capturado_utc": "2026-12-22T15:50:54Z",
+   "sha256": "4aea3773a41f84e46bce7c9c59d8079b5ec679f5159da6cd87c49ae2e097527c",
+   "publica": false
+  },
+  {
+   "pagina": "yo-te-presto-es-confiable",
+   "fuente": "https://www.yotepresto.com/terminos-condiciones",
+   "copia": "evidencia/copias/yo-te-presto/2026-12-22-yotepresto-com-terminos-condiciones-texto-visible.txt",
+   "muestra": "Términos y condiciones de uso de la plataforma (pestaña visible al abrir).",
+   "capturado_utc": "2026-12-22T15:50:59Z",
+   "sha256": "f2274f2d2f0a985c3aa316e5cfc46bda29d6464c3abe2856cb966319f526e8c4",
+   "publica": false
+  },
+  {
+   "pagina": "yo-te-presto-es-confiable",
+   "fuente": "https://www.yotepresto.com/aviso-privacidad",
+   "copia": "evidencia/copias/yo-te-presto/2026-12-22-yotepresto-com-aviso-privacidad-texto-visible.txt",
+   "muestra": "Aviso de privacidad: responsable, domicilio (Avenida Beethoven 287, Guadalajara), datos que recaba, sociedades de información crediticia.",
+   "capturado_utc": "2026-12-22T15:51:04Z",
+   "sha256": "491a8bdc3df3b3b639a095a562035ee8bf9badb8762a18d23c741366fef386d9",
+   "publica": false
+  },
+  {
+   "pagina": "yo-te-presto-es-confiable",
+   "fuente": "https://www.yotepresto.com/une",
+   "copia": "evidencia/copias/yo-te-presto/2026-12-22-yotepresto-com-une-texto-visible.txt",
+   "muestra": "UNE: correo, teléfono y horario.",
+   "capturado_utc": "2026-12-22T15:51:13Z",
+   "sha256": "2f58ded85d138f012e9bd5922083b1941f44d02c6113f6dce0e1b0de7ab5ecf1",
+   "publica": false
+  },
+  {
+   "pagina": "yo-te-presto-es-confiable",
+   "fuente": "https://www.yotepresto.com/contacto",
+   "copia": "evidencia/copias/yo-te-presto/2026-12-22-yotepresto-com-contacto-texto-visible.txt",
+   "muestra": "Contacto: correo, teléfono y dirección.",
+   "capturado_utc": "2026-12-22T15:51:18Z",
+   "sha256": "c25de2a4198058d1c18eee58b9be4773aebd2f2790ea0f84819763763cfea12f",
+   "publica": false
+  },
+  {
+   "pagina": "yo-te-presto-es-confiable",
+   "fuente": "https://www.yotepresto.com/despachos-de-cobranza",
+   "copia": "evidencia/copias/yo-te-presto/2026-12-22-yotepresto-com-despachos-de-cobranza-texto-visible.txt",
+   "muestra": "Despachos de cobranza: aviso de que ningún despacho recibe pagos a nombre de Yotepresto; horario de gestión de 8:00 a 21:00.",
+   "capturado_utc": "2026-12-22T15:51:23Z",
+   "sha256": "221de491164d1b668b5c8c88c0cdc68ac9ffb835c2892c9c13cdb4bd9fff876f",
+   "publica": false
+  },
+  {
+   "pagina": "yo-te-presto-es-confiable",
+   "fuente": "https://www.yotepresto.com/buro-de-entidades-financieras",
+   "copia": "evidencia/copias/yo-te-presto/2026-12-22-yotepresto-com-buro-de-entidades-financieras-texto-visible.txt",
+   "muestra": "Buró de Entidades Financieras (tabla que publica el sitio).",
+   "capturado_utc": "2026-12-22T15:51:28Z",
+   "sha256": "a57844ea0c7c811469f0afa9f58dd515811981920c9822218a45a373347807af",
+   "publica": false
+  },
+  {
+   "pagina": "yo-te-presto-es-confiable",
+   "fuente": "https://www.yotepresto.com/prestamos-confiables-en-linea",
+   "copia": "evidencia/copias/yo-te-presto/2026-12-22-yotepresto-com-prestamos-confiables-en-linea-texto-visible.txt",
+   "muestra": "Préstamos confiables: «registrada en el SIPRES con número de autorización P127/2021», canal de quejas ayuda@yotepresto.com.",
+   "capturado_utc": "2026-12-22T15:51:59Z",
+   "sha256": "77cb13e22b5dc131f443de42796bd7152f21b0a8f16f96ea3dd14cb4483cde35",
+   "publica": false
+  },
+  {
+   "pagina": "yo-te-presto-es-confiable",
+   "fuente": "https://www.yotepresto.com/invertir-dinero",
+   "copia": "evidencia/copias/yo-te-presto/2026-12-22-yotepresto-com-invertir-dinero-texto-visible.txt",
+   "muestra": "Invertir: desde $200, rendimiento promedio anual 15.5%, riesgo de impago.",
+   "capturado_utc": "2026-12-22T15:50:40Z",
+   "sha256": "2dc388a77eac31a735c5d2caafb1b1a044ddb8269166c1afd5a912bbbc622f99",
+   "publica": false
+  },
+  {
+   "pagina": "yo-te-presto-es-confiable",
+   "fuente": "https://www.yotepresto.com/manejo-de-riesgos",
+   "copia": "evidencia/copias/yo-te-presto/2026-12-22-yotepresto-com-manejo-de-riesgos-texto-visible.txt",
+   "muestra": "Manejo de riesgos (inversionistas): reporte a sociedades de información crediticia.",
+   "capturado_utc": "2026-12-22T15:52:13Z",
+   "sha256": "22b8f9b97d7ccfe5202591abea46bcbd54924f613999af12bbc8a08c42ea4380",
+   "publica": false
+  },
+  {
+   "pagina": "yo-te-presto-es-confiable",
+   "fuente": "https://www.yotepresto.com/vivolibre",
+   "copia": "evidencia/copias/yo-te-presto/2026-12-22-yotepresto-com-vivolibre-texto-visible.txt",
+   "muestra": "vivolibre: préstamo para consolidar deudas.",
+   "capturado_utc": "2026-12-22T15:51:54Z",
+   "sha256": "6e23f4afe0a6426b6766d2d417cf132c11d671bb30b905514a5e84674335c111",
+   "publica": false
+  },
+  {
+   "pagina": "yo-te-presto-es-confiable",
+   "fuente": "https://www.yotepresto.com/simulador-de-prestamos",
+   "copia": "evidencia/copias/yo-te-presto/2026-12-22-yotepresto-com-simulador-de-prestamos-texto-visible.txt",
+   "muestra": "Simulador de préstamos: requisitos y tasas.",
+   "capturado_utc": "2026-12-22T15:52:04Z",
+   "sha256": "3368bab4c806091f89a55a9b1f580be2409d083d1d9d65eff7a43aef854cbe9f",
+   "publica": false
+  },
+  {
+   "pagina": "yo-te-presto-es-confiable",
+   "fuente": "https://www.yotepresto.com/",
+   "captura_privada": "evidencia/capturas-privadas/yo-te-presto/2026-12-22-yotepresto-com-portada.png",
+   "muestra": "Captura de la portada completa.",
+   "capturado_utc": "2026-12-22T15:48:17Z",
+   "sha256": "98e11fba0d447247df7d08df7b6372b722b956da3ff86102794509d79163b89e",
+   "publica": false
+  },
+  {
+   "pagina": "yo-te-presto-es-confiable",
+   "fuente": "https://www.yotepresto.com/tasas-comisiones",
+   "captura_privada": "evidencia/capturas-privadas/yo-te-presto/2026-12-22-yotepresto-com-tasas-comisiones.png",
+   "muestra": "Captura de la página de tasas y comisiones.",
+   "capturado_utc": "2026-12-22T15:50:54Z",
+   "sha256": "9dfa189ec5a943e4e44e9029f5cb78328e146d89de0c33c6cbc78ea59f505f5f",
+   "publica": false
+  },
+  {
+   "pagina": "yo-te-presto-es-confiable",
+   "fuente": "https://www.yotepresto.com/preguntas-frec-qup",
+   "captura_privada": "evidencia/capturas-privadas/yo-te-presto/2026-12-22-yotepresto-com-preguntas-frecuentes-acreditados.png",
+   "muestra": "Captura de las preguntas frecuentes de acreditados.",
+   "capturado_utc": "2026-12-22T15:50:49Z",
+   "sha256": "173be26346f61076576e68fa0d5aa0e324faa4a60b6008d22d317e91d3e2d8ba",
+   "publica": false
+  },
+  {
+   "pagina": "yo-te-presto-es-confiable",
+   "fuente": "https://www.yotepresto.com/prestamos-personales",
+   "captura_privada": "evidencia/capturas-privadas/yo-te-presto/2026-12-22-yotepresto-com-prestamos-personales.png",
+   "muestra": "Captura de la página de préstamos personales.",
+   "capturado_utc": "2026-12-22T15:50:34Z",
+   "sha256": "d46ffc8e2904b3c3dbdb7876f7cb5fad70eaeff8b60f118a7cdb07ecb301b76a",
+   "publica": false
+  },
+  {
+   "pagina": "yo-te-presto-es-confiable",
+   "fuente": "https://www.yotepresto.com/aviso-privacidad",
+   "captura_privada": "evidencia/capturas-privadas/yo-te-presto/2026-12-22-yotepresto-com-aviso-privacidad.png",
+   "muestra": "Captura del aviso de privacidad.",
+   "capturado_utc": "2026-12-22T15:51:04Z",
+   "sha256": "bb3522ca926eeda8dbb3b51b08548e4db82a556075baa27b0afd4c433c212a6a",
+   "publica": false
+  },
+  {
+   "pagina": "yo-te-presto-es-confiable",
+   "fuente": "https://cdn.prod.website-files.com/60fee83d8392d802267e7efc/6a4822657a3aff71d31a306d_ca9cf7fee0c5900c03fb94ff7e5e9652_20260702-%20Contrato%20Prestamo%20Mercantil.pdf",
+   "copia": "evidencia/copias/yo-te-presto/2026-12-22-yotepresto-contrato-prestamo-mercantil.pdf",
+   "muestra": "Contrato de Préstamo Mercantil (RECA 15876-452-036278/06-01520-0726): tasa moratoria = tasa ordinaria × 1.10; comisión por administración $149/$199/$249/$299 al mes con IVA.",
+   "capturado_utc": "2026-12-22T17:55:00Z",
+   "sha256": "83771ed90e8ac6561a6988f2125514722ffb745fcdb1bfe026c96dfd6b34d4f0",
+   "publica": false
+  },
+  {
+   "pagina": "banregio",
+   "fuente": "https://portalbanregio.s3.amazonaws.com/assets/naranja/img/Tarjetas-Credito.pdf",
+   "copia": "evidencia/copias/banregio/2026-12-22-banregio-folleto-tarjetas-de-credito.pdf",
+   "http": 200,
+   "bytes": 1407033,
+   "muestra": "Folleto informativo «Tarjetas de Crédito» (7 páginas): requisitos e ingreso mínimo por tarjeta, tabla de comisiones, CAT promedio de MÁS 39.2%, Platinum 34.6%, Win Banregio 40.3%, Acceso Gold 24.0%, Clásica 70.9% y Básica 70.9% sin IVA; cálculo del 31 de agosto de 2026, vigencia al 28 de febrero de 2027; comisión anual $0. Last-Modified del servidor: 23.11.2026.",
+   "capturado_utc": "2026-12-22T15:48:53Z",
+   "sha256": "7d6ff24e3c59180be96a6e1003f7f4977913b769c81b5ed35a60083168f09ca9",
+   "publica": false
+  },
+  {
+   "pagina": "banregio",
+   "fuente": "https://portalbanregio.s3.amazonaws.com/assets/naranja/img/Tarifario-Web.pdf",
+   "copia": "evidencia/copias/banregio/2026-12-22-banregio-tarifario-web.pdf",
+   "http": 200,
+   "bytes": 441021,
+   "muestra": "Tarifario de comisiones de Banregio (61 páginas, «Actualización diciembre 2026»): páginas de Tarjeta Básica, Clásica, Platinum, Win Banregio, Más y Acceso Gold con tasa, comisiones, CAT promedio y tasa promedio ponderada. Last-Modified del servidor: 21.12.2026.",
+   "capturado_utc": "2026-12-22T15:48:53Z",
+   "sha256": "5c44cb59bca3100ea965c32e8c550a2eb4265d4394b2c7cd7800636876f99f7c",
+   "publica": false
+  },
+  {
+   "pagina": "banregio",
+   "fuente": "https://www.banregio.com/personas/tarjetas-credito.html",
+   "copia": "evidencia/copias/banregio/2026-12-22-banregio-com-tarjetas-credito.html",
+   "http": 200,
+   "bytes": 272211,
+   "muestra": "Página «Tarjetas de crédito»: Platinum, Clásica, Win Banregio, Acceso Gold y MÁS con enlace propio; la pregunta «¿Cuáles son las tarjetas disponibles en Banregio?» añade la Tarjeta Básica; «Por fin, una tarjeta de crédito sin anualidad».",
+   "capturado_utc": "2026-12-22T15:51:01Z",
+   "sha256": "e2f6833d266b508b5af9a6073f9aec4abc8ab058076b47fd8ff982b342f6bec0",
+   "publica": false,
+   "nota": "Copia del HTML tal como quedó en el navegador (Playwright, Chromium): el servidor de banregio.com responde a un cliente sin JavaScript con una página de verificación de Imperva, no con el contenido."
+  },
+  {
+   "pagina": "banregio",
+   "fuente": "https://www.banregio.com/personas/tarjetas-credito.html",
+   "copia": "evidencia/copias/banregio/2026-12-22-banregio-com-tarjetas-credito-texto-visible.txt",
+   "http": 200,
+   "bytes": 4188,
+   "muestra": "Página «Tarjetas de crédito»: Platinum, Clásica, Win Banregio, Acceso Gold y MÁS con enlace propio; la pregunta «¿Cuáles son las tarjetas disponibles en Banregio?» añade la Tarjeta Básica; «Por fin, una tarjeta de crédito sin anualidad».",
+   "capturado_utc": "2026-12-22T15:51:01Z",
+   "sha256": "ad8ea45a45a6d2be98e02ed3a0e51a66b83dcd3ce936ced99d87e7c1fb55bb28",
+   "publica": false,
+   "nota": "Texto visible de la página (innerText) en el mismo momento."
+  },
+  {
+   "pagina": "banregio",
+   "fuente": "https://www.banregio.com/personas/tarjetas-credito.html",
+   "captura_privada": "evidencia/capturas-privadas/banregio/2026-12-22-banregio-com-tarjetas-credito.jpg",
+   "muestra": "Captura de la página completa (1280 px de ancho; guardada en JPEG). Página «Tarjetas de crédito»: Platinum, Clásica, Win Banregio, Acceso Gold y MÁS con enlace propio; la pregunta «¿Cuáles son las tarjetas disponibles en Banregio?» añade la Tarjeta Básica; «Por fin, una tarjeta de crédito sin anualidad».",
+   "capturado_utc": "2026-12-22T15:51:02Z",
+   "sha256": "e9fa6ef2cb4a4a3eb814cda9793d888e7e9eca58053356a6743acdc4b6cc3943",
+   "publica": false
+  },
+  {
+   "pagina": "banregio",
+   "fuente": "https://www.banregio.com/personas/tarjetas-credito/clasica.html",
+   "copia": "evidencia/copias/banregio/2026-12-22-banregio-com-tarjeta-clasica.html",
+   "http": 200,
+   "bytes": 289255,
+   "muestra": "Tarjeta Clásica: sin anualidad, 0.75% de recompensas, $10,000 de ingreso mínimo mensual, 18 a 79 años 11 meses, CAT promedio 70.9% sin IVA, tasa promedio ponderada 54.7%, vigencia al 28 de febrero de 2027.",
+   "capturado_utc": "2026-12-22T15:53:35Z",
+   "sha256": "8c54c7985974a8c21f0b9fb6bdd69ec4dfdcc53ebd33feb2e82c30cddbcac4f5",
+   "publica": false,
+   "nota": "Copia del HTML tal como quedó en el navegador (Playwright, Chromium): el servidor de banregio.com responde a un cliente sin JavaScript con una página de verificación de Imperva, no con el contenido."
+  },
+  {
+   "pagina": "banregio",
+   "fuente": "https://www.banregio.com/personas/tarjetas-credito/clasica.html",
+   "copia": "evidencia/copias/banregio/2026-12-22-banregio-com-tarjeta-clasica-texto-visible.txt",
+   "http": 200,
+   "bytes": 10806,
+   "muestra": "Tarjeta Clásica: sin anualidad, 0.75% de recompensas, $10,000 de ingreso mínimo mensual, 18 a 79 años 11 meses, CAT promedio 70.9% sin IVA, tasa promedio ponderada 54.7%, vigencia al 28 de febrero de 2027.",
+   "capturado_utc": "2026-12-22T15:53:35Z",
+   "sha256": "c599fa7ec4ea5dfd6cecb906fd01df879a90ca08c1a7b3d4a66b837063327825",
+   "publica": false,
+   "nota": "Texto visible de la página (innerText) en el mismo momento."
+  },
+  {
+   "pagina": "banregio",
+   "fuente": "https://www.banregio.com/personas/tarjetas-credito/clasica.html",
+   "captura_privada": "evidencia/capturas-privadas/banregio/2026-12-22-banregio-com-tarjeta-clasica.jpg",
+   "muestra": "Captura de la página completa (1280 px de ancho; guardada en JPEG). Tarjeta Clásica: sin anualidad, 0.75% de recompensas, $10,000 de ingreso mínimo mensual, 18 a 79 años 11 meses, CAT promedio 70.9% sin IVA, tasa promedio ponderada 54.7%, vigencia al 28 de febrero de 2027.",
+   "capturado_utc": "2026-12-22T15:53:36Z",
+   "sha256": "0798631ab1bc23da001846c306b94b72fbaa719a81b0d611313e736139a16187",
+   "publica": false
+  },
+  {
+   "pagina": "banregio",
+   "fuente": "https://www.banregio.com/personas/tarjetas-credito/mas.html",
+   "copia": "evidencia/copias/banregio/2026-12-22-banregio-com-tarjeta-mas.html",
+   "http": 200,
+   "bytes": 281981,
+   "muestra": "Tarjeta MÁS: sin anualidad, 1% de recompensas, $25,000 de ingreso mínimo mensual, diferimiento a tasa fija de 18% anual, CAT promedio 39.2% sin IVA, tasa promedio ponderada 33.2%.",
+   "capturado_utc": "2026-12-22T15:51:47Z",
+   "sha256": "f80ddfad9d18e96e1113ebf005837d095b13823d8fdf1c20f4cd9626a1524a98",
+   "publica": false,
+   "nota": "Copia del HTML tal como quedó en el navegador (Playwright, Chromium): el servidor de banregio.com responde a un cliente sin JavaScript con una página de verificación de Imperva, no con el contenido."
+  },
+  {
+   "pagina": "banregio",
+   "fuente": "https://www.banregio.com/personas/tarjetas-credito/mas.html",
+   "copia": "evidencia/copias/banregio/2026-12-22-banregio-com-tarjeta-mas-texto-visible.txt",
+   "http": 200,
+   "bytes": 10432,
+   "muestra": "Tarjeta MÁS: sin anualidad, 1% de recompensas, $25,000 de ingreso mínimo mensual, diferimiento a tasa fija de 18% anual, CAT promedio 39.2% sin IVA, tasa promedio ponderada 33.2%.",
+   "capturado_utc": "2026-12-22T15:51:47Z",
+   "sha256": "f9ab8c67d8a759c07a6c873490d76a69cd2e19de7ab1eaf287782d5dc18a3813",
+   "publica": false,
+   "nota": "Texto visible de la página (innerText) en el mismo momento."
+  },
+  {
+   "pagina": "banregio",
+   "fuente": "https://www.banregio.com/personas/tarjetas-credito/mas.html",
+   "captura_privada": "evidencia/capturas-privadas/banregio/2026-12-22-banregio-com-tarjeta-mas.jpg",
+   "muestra": "Captura de la página completa (1280 px de ancho; guardada en JPEG). Tarjeta MÁS: sin anualidad, 1% de recompensas, $25,000 de ingreso mínimo mensual, diferimiento a tasa fija de 18% anual, CAT promedio 39.2% sin IVA, tasa promedio ponderada 33.2%.",
+   "capturado_utc": "2026-12-22T15:51:47Z",
+   "sha256": "9bcd301a42f2a6da9712fb2de0780c50561b6316ca896b74dfb6776dbd121705",
+   "publica": false
+  },
+  {
+   "pagina": "banregio",
+   "fuente": "https://www.banregio.com/personas/tarjetas-credito/win.html",
+   "copia": "evidencia/copias/banregio/2026-12-22-banregio-com-tarjeta-win-banregio.html",
+   "http": 200,
+   "bytes": 283429,
+   "muestra": "Tarjeta Win Banregio: sin anualidad, 2% de recompensas en línea con la tarjeta virtual y 1% con la física, $50,000 de ingreso mínimo mensual, CAT promedio 40.3% sin IVA, tasa promedio ponderada 34.1%.",
+   "capturado_utc": "2026-12-22T15:51:41Z",
+   "sha256": "ac1cbe8f6556177bba6d29c0776f99e4c6b7588cccbf75a72bf8307f417df764",
+   "publica": false,
+   "nota": "Copia del HTML tal como quedó en el navegador (Playwright, Chromium): el servidor de banregio.com responde a un cliente sin JavaScript con una página de verificación de Imperva, no con el contenido."
+  },
+  {
+   "pagina": "banregio",
+   "fuente": "https://www.banregio.com/personas/tarjetas-credito/win.html",
+   "copia": "evidencia/copias/banregio/2026-12-22-banregio-com-tarjeta-win-banregio-texto-visible.txt",
+   "http": 200,
+   "bytes": 10631,
+   "muestra": "Tarjeta Win Banregio: sin anualidad, 2% de recompensas en línea con la tarjeta virtual y 1% con la física, $50,000 de ingreso mínimo mensual, CAT promedio 40.3% sin IVA, tasa promedio ponderada 34.1%.",
+   "capturado_utc": "2026-12-22T15:51:41Z",
+   "sha256": "27d314e785a6d060450e23e093d5edc7c1bc93799cad166fbc6e8ff35d22d351",
+   "publica": false,
+   "nota": "Texto visible de la página (innerText) en el mismo momento."
+  },
+  {
+   "pagina": "banregio",
+   "fuente": "https://www.banregio.com/personas/tarjetas-credito/win.html",
+   "captura_privada": "evidencia/capturas-privadas/banregio/2026-12-22-banregio-com-tarjeta-win-banregio.jpg",
+   "muestra": "Captura de la página completa (1280 px de ancho; guardada en JPEG). Tarjeta Win Banregio: sin anualidad, 2% de recompensas en línea con la tarjeta virtual y 1% con la física, $50,000 de ingreso mínimo mensual, CAT promedio 40.3% sin IVA, tasa promedio ponderada 34.1%.",
+   "capturado_utc": "2026-12-22T15:51:41Z",
+   "sha256": "0e4fe70c8bbe7658d81f6e8a354118c576de29d4946bebe2be43cb7d23688f6d",
+   "publica": false
+  },
+  {
+   "pagina": "banregio",
+   "fuente": "https://www.banregio.com/personas/tarjetas-credito/platinum.html",
+   "copia": "evidencia/copias/banregio/2026-12-22-banregio-com-tarjeta-platinum.html",
+   "http": 200,
+   "bytes": 295597,
+   "muestra": "Tarjeta Platinum: sin anualidad, 1.25% y 1.5% de recompensas, $75,000.00 de ingreso mínimo mensual y experiencia con una tarjeta bancaria con línea de $50,000, CAT promedio 34.6% sin IVA, tasa promedio ponderada 30.0%.",
+   "capturado_utc": "2026-12-22T15:55:42Z",
+   "sha256": "de24b31143d0844f6f0459342ff83e1174d9048a129d65a4eb5593af8e514c07",
+   "publica": false,
+   "nota": "Copia del HTML tal como quedó en el navegador (Playwright, Chromium): el servidor de banregio.com responde a un cliente sin JavaScript con una página de verificación de Imperva, no con el contenido."
+  },
+  {
+   "pagina": "banregio",
+   "fuente": "https://www.banregio.com/personas/tarjetas-credito/platinum.html",
+   "copia": "evidencia/copias/banregio/2026-12-22-banregio-com-tarjeta-platinum-texto-visible.txt",
+   "http": 200,
+   "bytes": 11714,
+   "muestra": "Tarjeta Platinum: sin anualidad, 1.25% y 1.5% de recompensas, $75,000.00 de ingreso mínimo mensual y experiencia con una tarjeta bancaria con línea de $50,000, CAT promedio 34.6% sin IVA, tasa promedio ponderada 30.0%.",
+   "capturado_utc": "2026-12-22T15:55:42Z",
+   "sha256": "7a773a99269d1f9e1ee140aa607c41fff50d057cd57f1be7028df2b58083ef40",
+   "publica": false,
+   "nota": "Texto visible de la página (innerText) en el mismo momento."
+  },
+  {
+   "pagina": "banregio",
+   "fuente": "https://www.banregio.com/personas/tarjetas-credito/platinum.html",
+   "captura_privada": "evidencia/capturas-privadas/banregio/2026-12-22-banregio-com-tarjeta-platinum.jpg",
+   "muestra": "Captura de la página completa (1280 px de ancho; guardada en JPEG). Tarjeta Platinum: sin anualidad, 1.25% y 1.5% de recompensas, $75,000.00 de ingreso mínimo mensual y experiencia con una tarjeta bancaria con línea de $50,000, CAT promedio 34.6% sin IVA, tasa promedio ponderada 30.0%.",
+   "capturado_utc": "2026-12-22T15:55:43Z",
+   "sha256": "53d9f36bbc0acdf89e104c129b7dbc3e43d26009f8be8a4b703924a2d4384889",
+   "publica": false
+  },
+  {
+   "pagina": "banregio",
+   "fuente": "https://www.banregio.com/personas/tarjetas-credito/acceso-gold.html",
+   "copia": "evidencia/copias/banregio/2026-12-22-banregio-com-tarjeta-acceso-gold.html",
+   "http": 200,
+   "bytes": 293438,
+   "muestra": "Tarjeta Acceso Gold: saldo bloqueado de $10,000 a $300,000 en la cuenta de cheques, línea de hasta 70% de ese saldo, tasa TIIE + 15%, 18 a 84 años 11 meses, CAT promedio 24.0% sin IVA, tasa promedio ponderada 21.7%.",
+   "capturado_utc": "2026-12-22T15:54:53Z",
+   "sha256": "f136943e2c9e70e6178a3818961490e23b2d61e13a98e95ef4e5c128f471f1c6",
+   "publica": false,
+   "nota": "Copia del HTML tal como quedó en el navegador (Playwright, Chromium): el servidor de banregio.com responde a un cliente sin JavaScript con una página de verificación de Imperva, no con el contenido."
+  },
+  {
+   "pagina": "banregio",
+   "fuente": "https://www.banregio.com/personas/tarjetas-credito/acceso-gold.html",
+   "copia": "evidencia/copias/banregio/2026-12-22-banregio-com-tarjeta-acceso-gold-texto-visible.txt",
+   "http": 200,
+   "bytes": 10839,
+   "muestra": "Tarjeta Acceso Gold: saldo bloqueado de $10,000 a $300,000 en la cuenta de cheques, línea de hasta 70% de ese saldo, tasa TIIE + 15%, 18 a 84 años 11 meses, CAT promedio 24.0% sin IVA, tasa promedio ponderada 21.7%.",
+   "capturado_utc": "2026-12-22T15:54:53Z",
+   "sha256": "cafc24d9046f8edb30e871ef3153cdfb70e8f5e8671f2f039ddacf9720552911",
+   "publica": false,
+   "nota": "Texto visible de la página (innerText) en el mismo momento."
+  },
+  {
+   "pagina": "banregio",
+   "fuente": "https://www.banregio.com/personas/tarjetas-credito/acceso-gold.html",
+   "captura_privada": "evidencia/capturas-privadas/banregio/2026-12-22-banregio-com-tarjeta-acceso-gold.jpg",
+   "muestra": "Captura de la página completa (1280 px de ancho; guardada en JPEG). Tarjeta Acceso Gold: saldo bloqueado de $10,000 a $300,000 en la cuenta de cheques, línea de hasta 70% de ese saldo, tasa TIIE + 15%, 18 a 84 años 11 meses, CAT promedio 24.0% sin IVA, tasa promedio ponderada 21.7%.",
+   "capturado_utc": "2026-12-22T15:54:54Z",
+   "sha256": "d5634340c9ecba90f8fb17c17b411940d766a565a9a91dcde797c3fd4d226f6c",
+   "publica": false
+  },
+  {
+   "pagina": "banregio",
+   "fuente": "https://www.banregio.com/conoce-mas/folletos.html",
+   "copia": "evidencia/copias/banregio/2026-12-22-banregio-com-folletos.html",
+   "http": 200,
+   "bytes": 180555,
+   "muestra": "Página «Folletos»: el enlace «Tarjetas de crédito» lleva a portalbanregio.s3.amazonaws.com/assets/naranja/img/Tarjetas-Credito.pdf y «Consulta los Costos y las Comisiones de nuestros productos», a Tarifario-Web.pdf.",
+   "capturado_utc": "2026-12-22T15:58:50Z",
+   "sha256": "cdc8ed983b8305e6e28b2953fafa15d333bdbdd8110e7f4228d1aa7263061bc5",
+   "publica": false,
+   "nota": "Copia del HTML tal como quedó en el navegador (Playwright, Chromium): el servidor de banregio.com responde a un cliente sin JavaScript con una página de verificación de Imperva, no con el contenido."
+  },
+  {
+   "pagina": "banregio",
+   "fuente": "https://www.banregio.com/conoce-mas/folletos.html",
+   "copia": "evidencia/copias/banregio/2026-12-22-banregio-com-folletos-texto-visible.txt",
+   "http": 200,
+   "bytes": 2418,
+   "muestra": "Página «Folletos»: el enlace «Tarjetas de crédito» lleva a portalbanregio.s3.amazonaws.com/assets/naranja/img/Tarjetas-Credito.pdf y «Consulta los Costos y las Comisiones de nuestros productos», a Tarifario-Web.pdf.",
+   "capturado_utc": "2026-12-22T15:58:50Z",
+   "sha256": "14dbcb84dd8933b8d19b68dd0a59c617f87fde8c5d8505b844a11f331e859aa7",
+   "publica": false,
+   "nota": "Texto visible de la página (innerText) en el mismo momento."
+  },
+  {
+   "pagina": "banregio",
+   "fuente": "https://www.banregio.com/conoce-mas/transparencia/aviso-de-privacidad",
+   "copia": "evidencia/copias/banregio/2026-12-22-banregio-com-aviso-de-privacidad.html",
+   "http": 200,
+   "bytes": 169498,
+   "muestra": "Aviso de privacidad: Banco Regional, S.A., Institución de Banca Múltiple, Banregio Grupo Financiero; domicilio en Ave. Pedro Ramírez Vázquez número 200-12, colonia Parque Corporativo Uccaly, San Pedro Garza García, Nuevo León, CP 66278.",
+   "capturado_utc": "2026-12-22T15:56:19Z",
+   "sha256": "28ca7df542dc313c76a305bb45098f528111a579ac765b1483aaf77a15c1003f",
+   "publica": false,
+   "nota": "Copia del HTML tal como quedó en el navegador (Playwright, Chromium): el servidor de banregio.com responde a un cliente sin JavaScript con una página de verificación de Imperva, no con el contenido."
+  },
+  {
+   "pagina": "banregio",
+   "fuente": "https://www.banregio.com/conoce-mas/transparencia/aviso-de-privacidad",
+   "copia": "evidencia/copias/banregio/2026-12-22-banregio-com-aviso-de-privacidad-texto-visible.txt",
+   "http": 200,
+   "bytes": 20814,
+   "muestra": "Aviso de privacidad: Banco Regional, S.A., Institución de Banca Múltiple, Banregio Grupo Financiero; domicilio en Ave. Pedro Ramírez Vázquez número 200-12, colonia Parque Corporativo Uccaly, San Pedro Garza García, Nuevo León, CP 66278.",
+   "capturado_utc": "2026-12-22T15:56:19Z",
+   "sha256": "2850b68869cd1cc6d9b18d1484ee85105e9394f91d14df460015b01778c329e3",
+   "publica": false,
+   "nota": "Texto visible de la página (innerText) en el mismo momento."
+  },
+  {
+   "pagina": "banregio",
+   "nota": "Las direcciones /personas/terjetas-credito/… que lista el sitemap.xml de banregio.com (clasica, gold, basica, mas, platinum, acceso-gold, tarjeta-banregio) no son las páginas del menú: el 22.12.2026 todas mostraban el mismo texto de Acceso Gold con un CAT de 2024 (29.4%, vigencia al 28 de febrero de 2025). No se usaron como fuente; valen las páginas /personas/tarjetas-credito/… del menú, el folleto y el tarifario. Copias archivadas en web.archive.org: pendientes (ARCH_1…ARCH_9 en la ficha)."
+  }
+ ]
+}

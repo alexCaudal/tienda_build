@@ -1,0 +1,187 @@
+{
+ "_nota": "Хабы по продуктам: /tarjetas/, /prestamos/, /cuentas/ и под-хабы займов. Файл вне админки. Цифры и состав берутся из карточек content/empresas/*.json; здесь только тексты. В текстах можно писать {n} (сколько продуктов) и {lista} (их названия).",
+ "hubs": [
+  {
+   "tipo": "tarjeta",
+   "slug": "tarjetas",
+   "publicar": true,
+   "crumb": "Tarjetas de crédito",
+   "h1": "Tarjetas de crédito en México: CAT, anualidad y comisión por apertura de cada una",
+   "titulo": "Tarjetas de crédito: compara CAT y anualidad · FinTienda",
+   "descripcion": "Tarjetas de crédito del catálogo de FinTienda con su CAT promedio, su anualidad y su comisión por apertura, según lo que publica cada emisor, con fuente y fecha.",
+   "lead": "Una tarjeta de crédito se compara por lo que cuesta (CAT promedio, anualidad y comisión por apertura) y por sus condiciones; los requisitos de cada una están en su ficha. Aquí están las {n} tarjetas de crédito del catálogo de FinTienda, con los datos que publica cada emisor y la fecha en que los revisamos.",
+   "remate": "El CAT promedio es informativo: el tuyo lo define el emisor según tu perfil.",
+   "pregunta": "¿Qué tarjetas de crédito puedes comparar en FinTienda?",
+   "pregunta_faq": "¿Qué tarjetas de crédito compara FinTienda?",
+   "criterio": "Incluimos todas las tarjetas de crédito con ficha publicada en FinTienda.",
+   "revisar_titulo": "¿Qué revisar antes de solicitar una tarjeta de crédito?",
+   "revisar": [
+    "El CAT promedio resume intereses y comisiones y sirve para comparar. Si pagas el total de tu estado de cuenta cada mes, tus compras no generan intereses; disponer de efectivo puede generarlos desde el día del retiro.",
+    "La anualidad y la comisión por apertura: cuando el emisor las publica, están en la ficha de cada tarjeta, con la condición para no pagarlas si existe.",
+    "Los requisitos: cada emisor define los suyos y evalúa tu solicitud. En la ficha de cada tarjeta están los que encontramos en su sitio, con su fuente."
+   ],
+   "faq": [
+    {
+     "q": "¿Qué es el CAT de una tarjeta de crédito?",
+     "a": "El CAT (Costo Anual Total) es una medida en porcentaje anual que reúne los intereses y las comisiones de un crédito para poder compararlo con otros. El CAT promedio que publica cada emisor es informativo: no es una cotización. Lo explicamos en [¿Qué es el CAT de publicidad y qué cambia en 2027?](/blog/cat-de-publicidad-2027/)."
+    },
+    {
+     "q": "¿Qué necesito para solicitar una tarjeta de crédito?",
+     "a": "Cada emisor define sus requisitos y los publica en su sitio; en la ficha de cada tarjeta están los que encontramos, con su fuente. Si todavía no tienes historial crediticio, revisa [¿Qué tarjeta de crédito puedo sacar sin historial?](/blog/tarjeta-de-credito-sin-historial/)."
+    }
+   ],
+   "relacionados": [
+    {
+     "href": "/blog/tarjeta-de-credito-sin-historial/",
+     "txt": "¿Qué tarjeta de crédito puedo sacar sin historial?"
+    },
+    {
+     "href": "/blog/comision-por-apertura-tarjeta/",
+     "txt": "¿Vale la pena una tarjeta con comisión por apertura?"
+    },
+    {
+     "href": "/blog/cat-de-publicidad-2027/",
+     "txt": "¿Qué es el CAT de publicidad y qué cambia en 2027?"
+    },
+    {
+     "href": "/blog/vexi-es-confiable/",
+     "txt": "¿Vexi es confiable?"
+    }
+   ]
+  },
+  {
+   "tipo": "prestamo",
+   "slug": "prestamos",
+   "publicar": true,
+   "crumb": "Préstamos",
+   "h1": "Préstamos en línea en México: monto, plazo, CAT y requisitos de cada uno",
+   "titulo": "Préstamos en línea: compara monto, plazo y CAT · FinTienda",
+   "descripcion": "Préstamos en línea del catálogo de FinTienda: monto, plazo, CAT y requisitos que publica cada empresa, con fuente y fecha, y cómo verificar a quien presta.",
+   "lead": "Un préstamo en línea se compara por cuánto presta, a qué plazo y cuánto cuesta en total (CAT). Aquí están los {n} préstamos en línea del catálogo de FinTienda, con los datos y los requisitos que publica cada empresa y la fecha en que los revisamos.",
+   "remate": "Antes de aceptar, revisa el costo total y el contrato.",
+   "pregunta": "¿Qué préstamos en línea puedes comparar en FinTienda?",
+   "pregunta_faq": "¿Qué préstamos en línea compara FinTienda?",
+   "criterio": "Incluimos todos los préstamos con ficha publicada en FinTienda.",
+   "revisar_titulo": "¿Qué revisar antes de pedir un préstamo en línea?",
+   "revisar": [
+    "Quién presta. La marca no siempre es el nombre legal de la empresa: en la tabla está la razón social de cada una, y en [¿Cómo saber si un préstamo en línea es confiable?](/prestamos/confiables/) lo que mostraron los registros públicos cuando las buscamos.",
+    "Cuánto vas a pagar. El CAT, las comisiones y el total a pagar deben estar claros antes de aceptar. Pide el contrato y su carátula; si no te los muestran, no firmes.",
+    "Qué pasa si te atrasas. Cuando la empresa publica su tasa moratoria o su penalización por atraso, está en la tabla y en su ficha."
+   ],
+   "faq": [
+    {
+     "q": "¿Dónde veo si la empresa aparece en un registro público?",
+     "a": "En [¿Cómo saber si un préstamo en línea es confiable?](/prestamos/confiables/) está lo que mostraron el SIPRES y el RPCA sobre cada empresa de esta lista, con la fecha de la consulta."
+    },
+    {
+     "q": "¿Qué pasa si una empresa no publica su CAT?",
+     "a": "Lo decimos en la tabla y en su ficha, junto con el costo que sí publique. En ese caso, pide el CAT y el total a pagar en la carátula del contrato antes de aceptar."
+    }
+   ],
+   "relacionados": [
+    {
+     "href": "/prestamos/confiables/",
+     "txt": "¿Cómo saber si un préstamo en línea es confiable? Qué mostraron los registros públicos"
+    },
+    {
+     "href": "/blog/app-de-prestamos-legal-mexico/",
+     "txt": "¿Cómo saber si una app de préstamos es legal en México?"
+    },
+    {
+     "href": "/blog/crezu-es-confiable/",
+     "txt": "Crezu: qué publica su sitio"
+    },
+    {
+     "href": "/blog/solcredito-es-confiable/",
+     "txt": "Solcredito: qué publica su sitio"
+    },
+    {
+     "href": "/blog/finmercado-es-confiable/",
+     "txt": "Finmercado: qué publica su sitio"
+    }
+   ]
+  },
+  {
+   "tipo": "cuenta",
+   "slug": "cuentas",
+   "publicar": true,
+   "crumb": "Cuentas",
+   "h1": "Cuentas digitales en México: comisiones y condiciones de cada una",
+   "titulo": "Cuentas digitales: comisiones y condiciones · FinTienda",
+   "descripcion": "Cuentas digitales del catálogo de FinTienda: comisiones y condiciones que publica cada empresa, con fuente y fecha.",
+   "lead": "Una cuenta digital se compara por sus comisiones, por sus condiciones y por quién la ofrece. Aquí están las {n} cuentas del catálogo de FinTienda, con los datos que publica cada empresa y la fecha en que los revisamos.",
+   "remate": "",
+   "pregunta": "¿Qué cuentas digitales puedes comparar en FinTienda?",
+   "pregunta_faq": "¿Qué cuentas digitales compara FinTienda?",
+   "criterio": "Incluimos todas las cuentas con ficha publicada en FinTienda.",
+   "revisar_titulo": "",
+   "revisar": [],
+   "faq": [],
+   "relacionados": []
+  }
+ ],
+ "subhubs": [
+  {
+   "padre": "prestamos",
+   "slug": "personales",
+   "publicar": false,
+   "marcas": [
+    "alvos",
+    "credmex",
+    "finpay",
+    "lanu",
+    "prestomin"
+   ],
+   "producto_empieza": "Préstamo personal",
+   "crumb": "Préstamos personales",
+   "h1": "Préstamos personales en línea: monto, plazo, CAT y requisitos de cada uno",
+   "titulo": "Préstamos personales en línea: compara costos · FinTienda",
+   "descripcion": "Préstamos personales en línea del catálogo de FinTienda: monto, plazo, CAT promedio y requisitos que publica cada empresa, con fuente y fecha.",
+   "lead": "En el catálogo de FinTienda hay {n} préstamos personales en línea: {lista}. Abajo están el monto, el plazo, el CAT promedio y los requisitos que publica cada empresa, con la fecha en que los revisamos.",
+   "remate": "Antes de aceptar, revisa el costo total y el contrato.",
+   "pregunta": "¿Qué préstamos personales en línea puedes comparar?",
+   "pregunta_faq": "¿Qué préstamos personales en línea compara FinTienda?",
+   "criterio": "Incluimos los productos que en el catálogo de FinTienda figuran como préstamo personal; los demás préstamos están en la lista general.",
+   "revisar_titulo": "¿Qué revisar antes de pedir un préstamo personal?",
+   "revisar": [
+    "Cuánto vas a pagar. El CAT, las comisiones y el total a pagar deben estar claros antes de aceptar. Pide el contrato y su carátula; si no te los muestran, no firmes.",
+    "Quién presta. En [¿Cómo saber si un préstamo en línea es confiable?](/prestamos/confiables/) está lo que mostraron los registros públicos cuando buscamos a estas empresas."
+   ],
+   "faq": [
+    {
+     "q": "¿Qué piden para un préstamo personal en línea?",
+     "a": "Cada empresa define sus requisitos y evalúa tu solicitud. Los que publica cada una están en la tabla de esta página y en su ficha, con su fuente."
+    }
+   ],
+   "relacionados": [
+    {
+     "href": "/prestamos/confiables/",
+     "txt": "¿Cómo saber si un préstamo en línea es confiable? Qué mostraron los registros públicos"
+    },
+    {
+     "href": "/blog/app-de-prestamos-legal-mexico/",
+     "txt": "¿Cómo saber si una app de préstamos es legal en México?"
+    }
+   ],
+   "motivo": "Выключен 19.12 по независимой проверке: 5 из 6 тех же займов, что в /prestamos/, — почти дубль родителя. Строка «Requisitos» перенесена в /prestamos/. Включать, когда займов с типом «préstamo personal» будет не больше 70% от всех займов каталога (правило HUB_SUB_MAX)."
+  },
+  {
+   "padre": "prestamos",
+   "slug": "rapidos",
+   "publicar": false,
+   "motivo": "В карточках срок выдачи записан только у Lanu («Su sitio indica depósito en 5 minutos»). Нужно 3+ займа с фактом о сроке выдачи и источником."
+  },
+  {
+   "padre": "prestamos",
+   "slug": "solo-con-ine",
+   "publicar": false,
+   "motivo": "Ни одна карточка не говорит, что достаточно одной INE: у всех в requisitos есть ещё счёт в банке, CURP, почта или подключение банка."
+  },
+  {
+   "padre": "prestamos",
+   "slug": "sin-buro",
+   "publicar": false,
+   "motivo": "Ни одна карточка не говорит, что Buró de Crédito не проверяют (у Prestomin, наоборот: частая причина отказа — ответ sociedades de información crediticia)."
+  }
+ ]
+}

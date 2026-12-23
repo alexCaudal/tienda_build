@@ -1,0 +1,42 @@
+{
+  "seo_titulo": "FinTienda · Tarjetas, préstamos y cuentas: costos a la vista",
+  "seo_descripcion": "Compara tarjetas de crédito, préstamos en línea y cuentas digitales con su CAT, comisiones y requisitos a la vista. FinTienda es gratis para ti.",
+  "h1": "Tarjetas, préstamos y cuentas con los costos a la vista",
+  "lead": "Te mostramos productos financieros con su CAT, comisiones y requisitos claros, y quién los ofrece. Gratis para ti.",
+  "nota": "FinTienda no es un banco ni otorga créditos. Cada empresa aprueba sus solicitudes.",
+  "hero_imagen": "/assets/tarjeta-vexi-amex.webp",
+  "hero_etiqueta": "Cero Anualidad",
+  "hero_etiqueta_small": "de por vida",
+  "buscar_titulo": "¿Qué buscas?",
+  "tarjetas_titulo": "Tarjetas de crédito",
+  "tarjetas_nota": "",
+  "prestamos_titulo": "Préstamos en línea",
+  "prestamos_nota": "Ordenados por nombre. Son préstamos de corto plazo con costos altos: compara el CAT y revisa el total a pagar en la carátula del contrato antes de aceptar.",
+  "cuentas_titulo": "Cuentas digitales",
+  "cuentas_nota": "",
+  "pronto": [
+    "más tarjetas de crédito"
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es FinTienda?",
+      "a": "Un marketplace de productos financieros: te mostramos tarjetas de crédito, préstamos en línea y cuentas digitales con sus costos claros y quién los ofrece, y te ayudamos a solicitarlos. No somos un banco y no otorgamos créditos."
+    },
+    {
+      "q": "¿Cuánto cuesta usar FinTienda?",
+      "a": "Nada. Comparar y solicitar aquí es gratis."
+    },
+    {
+      "q": "¿FinTienda aprueba mi solicitud?",
+      "a": "No. Cada empresa evalúa tu solicitud y decide. En FinTienda dejas tu nombre, celular y correo (para la Tarjeta Vexi, también tu CURP) y terminas la solicitud en el sitio de la empresa."
+    },
+    {
+      "q": "¿Me van a llamar?",
+      "a": "Solo si dejaste tus datos en una solicitud en FinTienda, para ayudarte con ella, por ejemplo si se quedó a medias. Si la empresa no te aprueba, te llamamos con otras opciones únicamente si nos diste permiso. Puedes pedirnos que dejemos de llamarte cuando quieras."
+    },
+    {
+      "q": "¿Qué hacen con mis datos?",
+      "a": "Los que dejas en FinTienda los usamos para darte seguimiento y, si marcas la casilla, para mostrarte otras opciones. Solo los compartimos con una empresa cuando tu solicitud lo necesita, como en la Tarjeta Vexi; con otra empresa, únicamente si tú nos lo pides. Cuando terminas tu solicitud en el sitio de una empresa, los datos que ahí escribes los recibe esa empresa directamente. Los detalles están en el [Aviso de Privacidad](/privacidad/)."
+    }
+  ]
+}
