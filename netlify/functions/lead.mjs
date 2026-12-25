@@ -5,6 +5,7 @@
 //   - any other product → the application ends here → { siguiente: "redirigir", redirect }.
 // Every submission creates its own lead: an earlier lead with the same e-mail is linked (repeat_of), never overwritten.
 import crypto from "node:crypto";
+import { enroll } from "../lib/flametree.mjs";
 import { CONFIG } from "../lib/config.mjs";
 import { json, originAllowed, readJson, background } from "../lib/http.mjs";
 import { validateStep1, pickAttribution, pickProfile } from "../lib/validate.mjs";
@@ -46,6 +47,7 @@ export default async (req, context) => {
     created_at: now,
     status: "paso1",
     product: producto,
+    ...(enroll(producto) ? { ft_followup: true } : {}),
     provider: prov.id,
     contact: v.value,
     consent: prov.def.pregunta_rechazo

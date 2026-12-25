@@ -41,6 +41,10 @@ const REDIRIGIDO = { motivo: "seguimiento", espera_min: 24 * 60 };
 /** → { motivo, espera_min } or null (no call) */
 export function callPlan(lead) {
   if (!lead || lead.consent?.accepted !== true) return null;
+  if (lead.ft_followup) {
+    return ["paso1", "redirigido", "pendiente_api", "error_api", "enviado", "iniciada"].includes(lead.status)
+      ? { motivo: "ft_followup", espera_min: 5 } : null;
+  }
   if (lead.status === "redirigido") return CC.incluirRedirigidos() ? REDIRIGIDO : null;
   if (!lead.provider || lead.provider === "redirect") return null; // products without an API: nothing to help with
   const p = PLAN[lead.status];

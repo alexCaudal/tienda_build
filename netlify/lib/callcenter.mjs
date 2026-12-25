@@ -49,6 +49,7 @@ function item(row) {
 // who may be called at $1: due, not on the exclusion list, and nobody is calling (or just called) that phone
 // about another application. $2 = only this reason (or null), $4 = pause between two applications, hours.
 const DUE = `l.cc_proximo <= $1::timestamptz AND l.celular IS NOT NULL
+  AND l.cc_motivo IS DISTINCT FROM 'ft_followup'
   AND (l.cc_estado = 'pendiente' OR (l.cc_estado = 'exportado' AND l.cc_bloqueo < $1::timestamptz))
   AND ($2::text IS NULL OR l.cc_motivo = $2::text)
   AND NOT EXISTS (SELECT 1 FROM no_llamar x WHERE x.tel_hash = encode(sha256(convert_to(l.celular, 'UTF8')), 'hex'))
