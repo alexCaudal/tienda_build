@@ -5,6 +5,7 @@
 //   - any other product → the application ends here → { siguiente: "redirigir", redirect }.
 // Every submission creates its own lead: an earlier lead with the same e-mail is linked (repeat_of), never overwritten.
 import crypto from "node:crypto";
+import { staging } from "../lib/phone.mjs";
 import { enroll } from "../lib/flametree.mjs";
 import { CONFIG } from "../lib/config.mjs";
 import { json, originAllowed, readJson, background } from "../lib/http.mjs";
@@ -66,6 +67,7 @@ export default async (req, context) => {
   await createLead(lead);
   await Promise.all([setIndex("email", lead.contact.email, lead.id), setIndex("phone", lead.contact.celular, lead.id), retireOlder(lead)]);
 
+  if (staging()) return json({ ok: true, lead_id: lead.id, staging: true });
   if (two) {
     await background(context, upsertLeadRow(lead));
     console.log("lead_paso1", lead.id, producto, lead.repeat_of ? "repeat" : "new");

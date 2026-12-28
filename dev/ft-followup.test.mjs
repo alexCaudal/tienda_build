@@ -62,3 +62,35 @@ test("non-Mexican input cannot be sent to the direct dial API",async()=>{
   const celular=normalizePhone("+7 938 411 77 12");
   assert.deepEqual(await dispatch({env,now,db:async()=>[{...row,celular}],request:assert.fail}),["invalid"]);
 });
+
+import { validateStep1 } from "../netlify/lib/validate.mjs";
+import { tel10 } from "../netlify/lib/store.mjs";
+import { formatPhone } from "../netlify/lib/llamadas.mjs";
+
+test("only the Netlify pilot preserves full international numbers through dispatch", async t => {
+  const original = process.env.SITE_ID;
+  t.after(() => {
+    if (original == null) delete process.env.SITE_ID;
+    else process.env.SITE_ID = original;
+  });
+  const body = { nombres:"Ana", ap_paterno:"Lopez", consent:true, email:"ana@example.org" };
+  process.env.SITE_ID = "other";
+  assert.equal(validateStep1({...body,celular:"+44 20 7946 0123"}).ok,false);
+  assert.equal(normalizePhone("+52 55 1234 5678"), "5512345678");
+  process.env.SITE_ID = "d0792aa5-e7d7-41e4-b3ff-c9c304809985";
+  for (const celular of ["1234567890","+0123456789","+1234567","+1234567890123456","+12+34567890","+12345678x"])
+    assert.ok(validateStep1({...body,celular}).errors.celular);
+  for (const raw of ["+7 (999) 123-45-67","+52 55 1234 5678","+44 20 7946 0123","+123456789012345"]) {
+    const canonical = raw.replace(/[^+0-9]/g,"");
+    const celular = validateStep1({...body,celular:raw}).value.celular;
+    assert.equal(celular,canonical);
+    assert.equal(tel10(celular),canonical);
+    assert.equal(formatPhone(celular),canonical);
+    const db = async () => [{...row,celular}];
+    const request = async (_,opts) => {
+      assert.equal(JSON.parse(opts.body).phone,canonical.slice(1));
+      return Response.json({bot_id:agent});
+    };
+    assert.deepEqual(await dispatch({env:{...env,SITE_ID:process.env.SITE_ID},now,db,request}),["accepted"]);
+  }
+});

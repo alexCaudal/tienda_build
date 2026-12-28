@@ -1,3 +1,4 @@
+import { staging, international } from "./phone.mjs";
 // Input normalization + validation for the two form steps. Error texts are shown to the user.
 const NAME_RE = /^[A-Za-zÁÉÍÓÚÜÑáéíóúüñ' .-]+$/;
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
@@ -5,6 +6,7 @@ const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const clean = (v, max = 200) => String(v ?? "").replace(/\s+/g, " ").trim().slice(0, max);
 
 export function normalizePhone(v) {
+  if (staging()) return international(v);
   let d = String(v ?? "").replace(/\D/g, "");
   if (d.length === 13 && d.startsWith("521")) d = d.slice(3);
   else if (d.length === 12 && d.startsWith("52")) d = d.slice(2);
@@ -22,7 +24,9 @@ export function validateStep1(body) {
   if (nombres.length < 2 || !NAME_RE.test(nombres)) errors.nombres = "Escribe tu nombre.";
   if (ap_paterno.length < 2 || !NAME_RE.test(ap_paterno)) errors.ap_paterno = "Escribe tu apellido paterno.";
   if (ap_materno && !NAME_RE.test(ap_materno)) errors.ap_materno = "Revisa tu apellido materno.";
-  if (!/^\d{10}$/.test(celular) || /^(\d)\1{9}$/.test(celular)) errors.celular = "Escribe tu celular a 10 dígitos.";
+  if (staging()) {
+    if (!celular) errors.celular = "Incluye + y el código de país (8 a 15 dígitos).";
+  } else if (!/^\d{10}$/.test(celular) || /^(\d)\1{9}$/.test(celular)) errors.celular = "Escribe tu celular a 10 dígitos.";
   if (email.length < 6 || !EMAIL_RE.test(email)) errors.email = "Escribe un correo válido.";
   if (body.consent !== true) errors.consent = "Necesitamos tu autorización para continuar.";
 

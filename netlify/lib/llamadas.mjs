@@ -1,3 +1,4 @@
+import { staging, international } from "./phone.mjs";
 // Call-center rules, with no storage in them: who should be called and why, what a reported result means,
 // and the CSV formats used to exchange lists with a call platform (FlameReach takes a CSV/Excel upload and
 // gives back a file of outcomes per contact).
@@ -17,6 +18,7 @@ export const CC = {
   telFormato: () => env("CC_TEL_FORMATO", "+52"),
 };
 export function formatPhone(celular) {
+  if (staging()) return international(celular);
   const d = String(celular ?? "").replace(/\D/g, "").slice(-10);
   if (d.length !== 10) return "";
   const f = CC.telFormato();

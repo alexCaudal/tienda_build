@@ -1,3 +1,4 @@
+import { staging, international } from "./phone.mjs";
 import { q } from "./db.mjs";
 import { OFERTAS } from "./ofertas.gen.mjs";
 
@@ -30,7 +31,7 @@ WITH candidates AS (
    AND l.product = ANY(string_to_array($1::text, ','))
    AND l.status IN ('paso1','redirigido','pendiente_api','error_api','enviado','iniciada')
    AND l.data->'consent'->>'accepted' = 'true'
-   AND l.celular ~ '^[0-9]{10}$'
+   AND l.celular ~ $2::text
    AND NOT EXISTS (SELECT 1 FROM no_llamar x WHERE x.tel_hash = encode(sha256(convert_to(l.celular,'UTF8')),'hex'))
    AND NOT EXISTS (SELECT 1 FROM leads o WHERE o.celular=l.celular AND o.id<>l.id AND
      ((o.created_at,o.id) > (l.created_at,l.id) OR o.cc_estado='no_llamar'
@@ -49,15 +50,17 @@ WITH candidates AS (
 )
 SELECT r.* FROM reserved r JOIN logged h ON h.lead_id=r.id`;
 
-async function dial(row, token, request) {
+async function dial(row, token, request, pilot) {
   const first = row.nombre?.trim().split(/\s+/)[0];
-  if (!/^\d{10}$/.test(row.celular) || !first || !/^[\p{L}'-]+$/u.test(first)) return "invalid";
+  const phone = pilot ? international(row.celular).slice(1)
+    : (/^\d{10}$/.test(row.celular) ? "52" + row.celular : "");
+  if (!phone || !first || !/^[\p{L}'-]+$/u.test(first)) return "invalid";
   try {
     const res = await request(endpoint, {
       method: "POST", redirect: "error", signal: AbortSignal.timeout(8000),
       headers: { authorization: "Bearer " + token, "content-type": "application/json" },
       body: JSON.stringify({
-        phone: "52" + row.celular, name: first,
+        phone, name: first,
         start_phrase: "Hola, soy Valeria, asistente virtual de FinTienda. ¿Hablo con " + first + "?",
         env_info: { client_name: first, product: OFERTAS[row.product].marca, source: "FinTienda" }
       })
@@ -72,9 +75,10 @@ export async function dispatch({ env = process.env, now = new Date(), db = q, re
   if (!active(env) || !withinHours(now)) return [];
   const products = Object.keys(OFERTAS).filter(p => enroll(p, env));
   if (!products.length) return [];
-  const rows = await db(claim, [products.join(",")]);
+  const pilot = staging(env);
+  const rows = await db(claim, [products.join(","), pilot ? "^[+][1-9][0-9]{7,14}$" : "^[0-9]{10}$"]);
   return Promise.all(rows.map(async row => {
-    const result = await dial(row, env.FT_VOICE_TOKEN.trim(), request);
+    const result = await dial(row, env.FT_VOICE_TOKEN.trim(), request, pilot);
     await db(`WITH logged AS (
       UPDATE calls SET resultado=$2 WHERE clave='ft:' || $1 RETURNING lead_id
     ) UPDATE leads SET cc_resultado=$2, cc_estado=CASE WHEN $2='ft_accepted' THEN 'hecho' ELSE 'humano' END
