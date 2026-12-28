@@ -1,89 +1,87 @@
-import { staging, international } from "./phone.mjs";
+// One consented Vexi form on the private staging site -> one Flow participant.
+// Scheduling, call attempts and their outcomes belong to FlameReach.
+import { createHash } from "node:crypto";
 import { q } from "./db.mjs";
-import { OFERTAS } from "./ofertas.gen.mjs";
+import { staging, international } from "./phone.mjs";
+import buildPilot from "./ft-pilot-config.mjs";
 
-const agent = "007708c5-10a4-4906-8e35-665c14d963e3";
-const endpoint = "https://portal.flametree.ai/api/v1/bots/" + agent + "/voice-call";
-const active = env => env.FT_CALLS_ENABLED === "true" && !!env.FT_VOICE_TOKEN?.trim()
-  && (!env.CONTEXT || env.CONTEXT === "production");
+const digest = s => createHash("sha256").update(s).digest("hex");
+const campaign = /^[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}$/i;
 
-// Set only on new submissions. Enabling the worker must never call a historical list.
-export function enroll(product, env = process.env) {
-  return active(env) && Object.hasOwn(OFERTAS, product)
-    && (env.FT_PRODUCTS === "*" || (env.FT_PRODUCTS || "vexi").split(",").map(x => x.trim()).includes(product));
+export function pilotFor(lead, env = process.env, now = Date.now()) {
+  if (!staging(env) || (env.CONTEXT && env.CONTEXT !== "production") ||
+      lead.product !== "vexi" || lead.origen || lead.status !== "paso1" ||
+      lead.consent?.accepted !== true || !lead.id) return null;
+  let cfg;
+  try { cfg = env.FT_REACH_PILOT == null ? buildPilot : JSON.parse(env.FT_REACH_PILOT); } catch { return null; }
+  const phone = international(lead.contact?.celular);
+  const email = lead.contact?.email?.trim().toLowerCase();
+  const expires = Date.parse(cfg?.expires);
+  if (!phone || !email || !campaign.test(cfg?.flow) || !Number.isFinite(expires) ||
+      expires <= now || expires - now > 3600000 ||
+      digest(phone + "\n" + email) !== cfg.contact) return null;
+  return { flow:cfg.flow, phone, key:cfg.contact, expires:cfg.expires };
 }
 
-export function withinHours(date) {
-  const hour = Number(new Intl.DateTimeFormat("en-GB", {
-    timeZone: "America/Mexico_City", hour: "2-digit", hourCycle: "h23"
-  }).format(date));
-  return hour >= 10 && hour < 20;
-}
-
-// Reserve before the network request. A timeout can mean the call already started.
-// Never automatically replay an ambiguous request. Only the latest form per phone wins.
-const claim = `
-WITH candidates AS (
- SELECT l.id FROM leads l
- WHERE l.cc_motivo = 'ft_followup' AND l.cc_estado = 'pendiente'
-   AND l.cc_intentos = 0 AND l.cc_proximo <= now()
-   AND l.created_at BETWEEN now() - interval '24 hours' AND now() - interval '5 minutes'
-   AND l.product = ANY(string_to_array($1::text, ','))
-   AND l.status IN ('paso1','redirigido','pendiente_api','error_api','enviado','iniciada')
-   AND l.data->'consent'->>'accepted' = 'true'
-   AND l.celular ~ $2::text
-   AND NOT EXISTS (SELECT 1 FROM no_llamar x WHERE x.tel_hash = encode(sha256(convert_to(l.celular,'UTF8')),'hex'))
-   AND NOT EXISTS (SELECT 1 FROM leads o WHERE o.celular=l.celular AND o.id<>l.id AND
-     ((o.created_at,o.id) > (l.created_at,l.id) OR o.cc_estado='no_llamar'
-      OR (o.cc_estado='exportado' AND o.cc_bloqueo >= now())))
-   AND NOT EXISTS (SELECT 1 FROM calls c JOIN leads o ON o.id=c.lead_id
-     WHERE o.celular=l.celular AND c.at > now() - interval '12 hours')
- ORDER BY l.created_at, l.id LIMIT 10 FOR UPDATE OF l SKIP LOCKED
-), reserved AS (
- UPDATE leads l SET cc_estado='humano', cc_resultado='ft_unknown', cc_proximo=NULL,
-   cc_intentos=1 FROM candidates WHERE l.id=candidates.id
- RETURNING l.id,l.celular,l.product,l.data->'contact'->>'nombres' AS nombre
-), logged AS (
- INSERT INTO calls(lead_id,origen,motivo,resultado,clave)
- SELECT id,'flametree','ft_followup','ft_unknown','ft:' || id FROM reserved
- RETURNING lead_id
+// A single statement reserves the test across simultaneous requests and restarts.
+// Use a dedicated lookup namespace. Do not write a fictitious phone call to calls.
+// The claim stays in place even if the response is lost after the remote upsert.
+const reserve = `
+WITH held AS (
+  INSERT INTO lookups(kind,key,lead_id)
+  SELECT 'ft_reach_pilot', $2, l.id FROM leads l
+  WHERE l.id=$1 AND l.product='vexi' AND l.status='paso1' AND l.celular=$3
+    AND l.created_at > now() - interval '5 minutes' AND now() < $4::timestamptz
+    AND l.data->'consent'->>'accepted' = 'true'
+    AND l.cc_estado IS DISTINCT FROM 'no_llamar'
+    AND NOT EXISTS (SELECT 1 FROM no_llamar WHERE tel_hash IN ($5,$6))
+    AND NOT EXISTS (SELECT 1 FROM leads other WHERE other.celular=$3
+      AND (other.cc_estado='no_llamar' OR (other.cc_estado='exportado' AND other.cc_bloqueo >= now())))
+    AND NOT EXISTS (SELECT 1 FROM calls c JOIN leads o ON o.id=c.lead_id
+      WHERE o.celular=$3 AND c.at > now() - interval '12 hours')
+  ON CONFLICT (kind,key) DO NOTHING RETURNING lead_id
 )
-SELECT r.* FROM reserved r JOIN logged h ON h.lead_id=r.id`;
+UPDATE leads SET cc_resultado='ft_pending', cc_proximo=NULL
+WHERE id IN (SELECT lead_id FROM held) RETURNING id`;
 
-async function dial(row, token, request, pilot) {
-  const first = row.nombre?.trim().split(/\s+/)[0];
-  const phone = pilot ? international(row.celular).slice(1)
-    : (/^\d{10}$/.test(row.celular) ? "52" + row.celular : "");
-  if (!phone || !first || !/^[\p{L}'-]+$/u.test(first)) return "invalid";
+export async function uploadParticipant(lead, pilot, apiKey, request = fetch) {
+  const attributes = { phone: pilot.phone, client_name: lead.contact.primer_nombre, is_test: true };
+  const url = "https://portal.flametree.ai/api/v1/private/campaigns_v2/" + pilot.flow + "/participants";
   try {
-    const res = await request(endpoint, {
-      method: "POST", redirect: "error", signal: AbortSignal.timeout(8000),
-      headers: { authorization: "Bearer " + token, "content-type": "application/json" },
-      body: JSON.stringify({
-        phone, name: first,
-        start_phrase: "Hola, soy Valeria, asistente virtual de FinTienda. ¿Hablo con " + first + "?",
-        env_info: { client_name: first, product: OFERTAS[row.product].marca, source: "FinTienda" }
-      })
+    const res = await request(url, {
+      method:"POST", redirect:"error", signal:AbortSignal.timeout(8000),
+      headers:{ "Content-Type":"application/json", "X-API-Key":apiKey },
+      body: JSON.stringify({ items:[{ object_id:lead.id, attributes }] })
     });
-    if (res.status >= 400 && res.status < 500 && res.status !== 408) return "rejected";
-    if (res.status === 200 && (await res.json()).bot_id === agent) return "accepted";
-  } catch { /* Do not log tokens, phone numbers or provider response bodies. */ }
-  return "unknown";
+    if ([401,403].includes(res.status)) return "auth_" + res.status;
+    if ([400,404,422].includes(res.status)) return "rejected";
+    if (res.status !== 200) return "unknown";
+    const data = await res.json();
+    if (data.total_records !== 1) return "unknown";
+    if (data.error_records === 1) return "rejected";
+    if (data.uploaded_records !== 1 || data.error_records !== 0) return "unknown";
+    if (data.created === 1 && data.updated === 0) return "created";
+    if (data.updated === 1 && data.created === 0) return "updated";
+    return "unknown";
+  } catch { return "unknown"; }
 }
 
-export async function dispatch({ env = process.env, now = new Date(), db = q, request = fetch } = {}) {
-  if (!active(env) || !withinHours(now)) return [];
-  const products = Object.keys(OFERTAS).filter(p => enroll(p, env));
-  if (!products.length) return [];
-  const pilot = staging(env);
-  const rows = await db(claim, [products.join(","), pilot ? "^[+][1-9][0-9]{7,14}$" : "^[0-9]{10}$"]);
-  return Promise.all(rows.map(async row => {
-    const result = await dial(row, env.FT_VOICE_TOKEN.trim(), request, pilot);
-    await db(`WITH logged AS (
-      UPDATE calls SET resultado=$2 WHERE clave='ft:' || $1 RETURNING lead_id
-    ) UPDATE leads SET cc_resultado=$2, cc_estado=CASE WHEN $2='ft_accepted' THEN 'hecho' ELSE 'humano' END
-      WHERE id IN (SELECT lead_id FROM logged) AND cc_motivo='ft_followup'
-      AND cc_estado='humano' AND cc_resultado='ft_unknown'`, [row.id, "ft_" + result]);
-    return result;
-  }));
+export async function handoff(lead, {env = process.env, db = q, request = fetch} = {}) {
+  const pilot = pilotFor(lead, env);
+  if (!pilot) return "disabled";
+  const apiKey = env.FT_API_KEY?.trim();
+  if (!apiKey) return "no_key";
+  let result;
+  try {
+    const { key, phone, expires } = pilot;
+    const rows = await db(reserve, [lead.id, key, phone, expires, digest(phone), digest(phone.slice(1))]);
+    if (rows.length !== 1) return "skipped";
+    result = await uploadParticipant(lead, pilot, apiKey, request);
+    await db(`UPDATE leads SET cc_resultado=$2 WHERE id=$1 AND cc_resultado='ft_pending'`,
+      [lead.id, "ft_" + result]);
+  } catch {
+    // The form is saved. Never ask the browser to repeat a possibly accepted request.
+    return result || "storage_error";
+  }
+  return result;
 }

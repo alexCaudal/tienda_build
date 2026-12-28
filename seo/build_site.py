@@ -581,6 +581,7 @@ PAGE_JS = """(function () {
   }
   function toStep1() { f2.hidden = true; form.hidden = false; step(1); $("apply-title").textContent = TITLE0; $("apply-sub").textContent = SUB0; }
   function send1() {
+    if (pilot && $("b1").disabled) return;
     $("m1").textContent = "";
     var f = {};
     STEP1.forEach(function (k) { var x = FIELD_CHECKS[k]($(k).value); setErr(k, x); if (x) f[k] = x; });
@@ -596,7 +597,19 @@ PAGE_JS = """(function () {
       busy(b, false);
       if (r._status === 200 && r.lead_id) {
         if (pilot && r.staging) {
-          $("m1").textContent = "Solicitud de prueba guardada.";
+          var notes = {
+            created: "FlameReach registró al participante.",
+            updated: "FlameReach actualizó al participante.",
+            disabled: "Sin envío a FlameReach.",
+            skipped: "Envío omitido por duplicado o exclusión.",
+            no_key: "Falta la clave de la API de FlameReach.",
+            auth_401: "FlameReach rechazó el acceso (401).",
+            auth_403: "FlameReach rechazó el acceso (403).",
+            rejected: "FlameReach rechazó la solicitud.",
+            storage_error: "No se pudo reservar el envío."
+          };
+          $("m1").textContent = "Solicitud de prueba guardada. " +
+            (notes[r.flow] || "Envío sin confirmar. Revisa FlameReach antes de volver a intentarlo.");
           b.disabled = true;
           return;
         }
@@ -608,8 +621,13 @@ PAGE_JS = """(function () {
           var first = f2.querySelector("input"); if (first) first.focus();
         } else leave(r.redirect || goUrl({ l: leadId, v: "f" }));
       } else if (r._status === 400 && r.fields) showErrors(r.fields);
+      else if (pilot) $("m1").textContent = "No se confirmó el registro de prueba (HTTP " + r._status + ").";
       else directLink($("m1"), r.message || "No pudimos guardar tus datos.");
-    }).catch(function () { busy(b, false); directLink($("m1"), "Hubo un problema de conexión."); });
+    }).catch(function () {
+      busy(b, false);
+      if (pilot) { b.disabled = true; $("m1").textContent = "Conexión interrumpida. Verifica el registro antes de repetir."; }
+      else directLink($("m1"), "Hubo un problema de conexión.");
+    });
   }
   function send2() {
     $("m2").textContent = "";
@@ -3110,7 +3128,8 @@ def main() -> int:
     hub_nav()
     measurement(str(load_settings().get("gtm_id") or ""))
     seo_files(entries, po)
-    indexnow()
+    if not STAGING:
+        indexnow()
     admin_access()
     version_css()
     status_page(entries)

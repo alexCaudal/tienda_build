@@ -1,39 +1,58 @@
-# FinTienda application follow-up
+# FinTienda Vexi pilot on the private staging site
 
-The lead handler marks only new consented forms. The Netlify scheduled function
-checks the same PostgreSQL queue every minute. At 5 minutes or later, during
-10:00–20:00 America/Mexico_City, it can dispatch up to 10 calls per tick.
-Overnight submissions wait for opening. Submissions older than 24 hours are
-ignored. The clock starts on the first saved form, independent of redirects.
-The latest application per phone wins. The worker respects no_llamar and a
-12-hour call history window. A submitted form does not prove phone ownership.
+The Vexi form posts to the site's own `/api/lead` function. After validation,
+consent and database storage, the function submits one participant to the
+configured FlameReach Flow. FlameTree controls the voice agent, dialing time,
+retry policy and results. The site has no dialer or scheduled import job.
+It sends no historical leads, marketing preferences, last names or email.
 
-## Production settings
+## Enable one test
 
-Keep FT_CALLS_ENABLED unset until testing and approval. In Netlify scope these
-variables to production Functions only. Never use a personal MCP login token.
+1. Deploy only the `lead` function to the private `tienda-build-valeria-staging`
+   project. Its primary deployment context in Netlify is called `production`.
+   Site identity is checked separately. Keep the public FinTienda site unchanged.
+2. Set `FT_API_KEY` as a server-side Functions secret in the staging project.
+   Use the tenant key authorized for the private Flow participants API.
+3. Choose a fresh random test address under example.com. Configure
+   `FT_REACH_PILOT` for the private project with a JSON object containing
+   `flow` (campaign UUID), `contact` (hex SHA-256 of E.164 phone, newline and
+   lowercase trimmed test email) and `expires` (UTC ISO timestamp within one
+   hour). For manual staging builds, a temporary copy of
+   `netlify/lib/ft-pilot-config.mjs` may export that object instead.
+   The runtime setting takes priority. Keep the repository default null.
+   Never commit the contact, its digest, a credential or a live test setting.
+4. Use the actual Vexi form and mandatory consent. No other offer, number,
+   email or deploy preview can trigger the test. The Flow should import
+   `phone`, `client_name` and `is_test`. The site's lead UUID is the stable
+   `object_id`. Omit `call_immediately` and schedule overrides.
 
-- FT_VOICE_TOKEN: server-side bearer credential authorized for voice calls
-  to agent 007708c5-10a4-4906-8e35-665c14d963e3. Rotate before expiry.
-- FT_PRODUCTS: comma-separated product slugs (default vexi). An explicit *
-  selects all product forms. The separate contact form is excluded.
-- FT_CALLS_ENABLED: true to enable. Switch off to pause. Existing pending
-  requests younger than 24 hours may be picked up when re-enabled.
+## Verify the result
 
-Before enabling, verify the agent identifies itself as FinTienda throughout
-the conversation and supports every enabled product. The first phrase is
-overridden per call. The shared agent currently has card-specific instructions.
-Verify caller ID, capacity and authorization for billable direct outbound calls.
-A direct call bypasses the campaign. Maintain exclusions in no_llamar as well.
-Only Mexican national 10-digit numbers are sent, prefixed with 52.
+Check the form response and the site's `vexi_pilot` log with the lead UUID.
+`created` or `updated` indicates one confirmed participant import. Check
+the active Flow's uploads, participant and communication history separately
+for dialing and completion. The site records the import in `leads.cc_resultado`.
+It never fabricates a call record.
 
-The worker writes an attempt to calls before dialing. ft_accepted means API
-acceptance only. Investigate ft_rejected, ft_invalid and ft_unknown manually.
-An interrupted worker will not redial. No call outcome webhook is installed.
-Use the lead ID in calls to reconcile. No customer fields go into worker logs.
+- `disabled` means the form was saved outside the pilot criteria.
+- `no_key` means the server credential is missing. For `auth_401` or
+  `auth_403`, check the tenant key and permission for the chosen Flow.
+- `skipped` covers an existing reservation, opt-out or recent call.
+- `rejected` indicates a refusal. `unknown`, `ft_pending` or a dropped response
+  require reconciliation using the original object ID before any new test.
 
-## Tests
+The unique `ft_reach_pilot` lookup reserves a test before transmission and
+prevents replays across concurrent requests. Never release it automatically.
+A fresh test requires an intentional new configuration. Expiration stops new
+imports. A participant already accepted is managed in FlameReach.
 
-Run node dev/ft-followup.test.mjs. For the PostgreSQL concurrency test, install
-the existing dependencies at root and in dev, then run from dev:
-node ft-postgres.mjs. Both suites use mock HTTP and never call a customer.
+## Local checks
+
+With the root and dev dependencies installed, run the following from the root.
+All external requests in these tests are simulated.
+
+```sh
+node --test dev/ft-followup.test.mjs
+(cd dev && node ft-postgres.mjs && FT_DRIVER=neon-http node ft-postgres.mjs)
+(cd dev && node run-tests.mjs && node test-sheets.mjs)
+```
