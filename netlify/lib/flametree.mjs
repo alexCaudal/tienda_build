@@ -45,7 +45,12 @@ UPDATE leads SET cc_resultado='ft_pending', cc_proximo=NULL
 WHERE id IN (SELECT lead_id FROM held) RETURNING id`;
 
 export async function uploadParticipant(lead, pilot, apiKey, request = fetch) {
-  const attributes = { phone: pilot.phone, client_name: lead.contact.primer_nombre, is_test: true };
+  const attributes = {
+    phone: pilot.phone,
+    client_name: lead.contact.primer_nombre,
+    is_test: true,
+    call_immediately: true
+  };
   const url = "https://portal.flametree.ai/api/v1/private/campaigns_v2/" + pilot.flow + "/participants";
   try {
     const res = await request(url, {
