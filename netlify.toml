@@ -1,42 +1,7 @@
 # Каждый коммит в main (в том числе из админки /admin/) → Netlify запускает сборку и публикует public/.
 # Перезаливать сайт руками не нужно.
 [build]
-  command = """
-python3 seo/build_site.py || exit 1
-node --input-type=module <<'CHECK'
-const key = process.env.FT_API_KEY?.trim();
-const config = JSON.parse(process.env.FT_REACH_PILOT || "{}");
-if (process.env.SITE_ID === "d0792aa5-e7d7-41e4-b3ff-c9c304809985" && process.env.CONTEXT === "production" && key && /^[a-f0-9-]{36}$/.test(config.flow)) {
-  console.log("FT_FORMAT", /^[!-~]{32}$/.test(key) && key === process.env.FT_API_KEY ? "clean" : "unexpected");
-  async function check(path, authenticated, body) {
-    const headers = { Accept: "application/json" };
-    if (authenticated) headers["X-API-Key"] = key;
-    if (body) headers["Content-Type"] = "application/json";
-    const label = path.split("/")[0] + (authenticated ? " keyed" : " anonymous");
-    try {
-      const response = await fetch("https://portal.flametree.ai/api/v1/private/" + path, {
-        method: body ? "POST" : "GET", headers, body,
-        signal: AbortSignal.timeout(8000), redirect: "manual"
-      });
-      const type = response.headers.get("content-type")?.split(";")[0];
-      const detail = response.ok ? "" : (await response.text()).slice(0, 500);
-      const reason = detail.match(/unauthorized|forbidden|not authenticated|invalid api key|permission denied|access denied|insufficient permissions|missing api key/i)?.[0];
-      const id = response.headers.get("x-request-id") || response.headers.get("cf-ray") || "";
-      console.log("FT_CHECK", label, response.status, type, reason || "-", /^[a-z0-9-]{6,70}$/i.test(id) ? id : "-", new Date().toISOString());
-      if (response.ok) await response.body?.cancel();
-    } catch (error) {
-      console.log("FT_CHECK", label, error.name);
-    }
-  }
-  await check("campaigns", false);
-  await check("campaigns", true);
-  await check("sessions", true);
-  await check("campaigns_v2/" + config.flow + "/participants", true, JSON.stringify({items: []}));
-} else {
-  console.log("FT_CHECK skipped");
-}
-CHECK
-"""
+  command = "python3 seo/build_site.py"
   publish = "public"
   functions = "netlify/functions"
 
