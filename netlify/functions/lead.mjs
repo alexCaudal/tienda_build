@@ -5,6 +5,8 @@
 //   - any other product → the application ends here → { siguiente: "redirigir", redirect }.
 // Every submission creates its own lead: an earlier lead with the same e-mail is linked (repeat_of), never overwritten.
 import crypto from "node:crypto";
+import { staging } from "../lib/phone.mjs";
+import { handoff } from "../lib/flametree.mjs";
 import { CONFIG } from "../lib/config.mjs";
 import { json, originAllowed, readJson, background } from "../lib/http.mjs";
 import { validateStep1, pickAttribution, pickProfile } from "../lib/validate.mjs";
@@ -27,6 +29,7 @@ export default async (req, context) => {
 
   // Bots: honeypot field filled or form sent impossibly fast → pretend success, store nothing.
   if (body.website || (typeof body.t_ms === "number" && body.t_ms < 1200)) {
+    if (staging()) return json({ error: "invalid_test_submission" }, 400);
     return json({ ok: true, lead_id: crypto.randomUUID(), ...(two ? { siguiente: "paso2" } : { siguiente: "redirigir", redirect: `/go/${producto}/?v=f` }) });
   }
 
@@ -64,6 +67,11 @@ export default async (req, context) => {
   await createLead(lead);
   await Promise.all([setIndex("email", lead.contact.email, lead.id), setIndex("phone", lead.contact.celular, lead.id), retireOlder(lead)]);
 
+  if (staging()) {
+    const flow = await handoff(lead);
+    console.log("vexi_pilot", lead.id, flow);
+    return json({ ok: true, lead_id: lead.id, staging: true, flow });
+  }
   if (two) {
     await background(context, upsertLeadRow(lead));
     console.log("lead_paso1", lead.id, producto, lead.repeat_of ? "repeat" : "new");

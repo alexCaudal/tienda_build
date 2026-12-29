@@ -1,3 +1,4 @@
+import { staging, international } from "./phone.mjs";
 // Lead storage: Postgres (tables in netlify/database/migrations/, connection in db.mjs).
 //
 // Everything that touches the database for leads is in this file. A lead is one row: the whole lead as JSON
@@ -11,8 +12,10 @@ import { callPlan } from "./llamadas.mjs";
 
 export const sha = (v) => crypto.createHash("sha256").update(String(v).trim().toLowerCase()).digest("hex");
 const now = () => new Date().toISOString();
-/** the last 10 digits of a Mexican mobile number, or "" */
-export const tel10 = (v) => { const d = String(v ?? "").replace(/\D/g, "").slice(-10); return d.length === 10 ? d : ""; };
+/** Canonical lookup key. Keep the full country code on the pilot site. */
+export const tel10 = (v) => {
+  if (staging()) return international(v);
+  const d = String(v ?? "").replace(/\D/g, "").slice(-10); return d.length === 10 ? d : ""; };
 
 // columns copied out of the lead on every write
 function columns(lead) {

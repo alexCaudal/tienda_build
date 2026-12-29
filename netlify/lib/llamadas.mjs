@@ -1,3 +1,4 @@
+import { staging, international } from "./phone.mjs";
 // Call-center rules, with no storage in them: who should be called and why, what a reported result means,
 // and the CSV formats used to exchange lists with a call platform (FlameReach takes a CSV/Excel upload and
 // gives back a file of outcomes per contact).
@@ -17,6 +18,7 @@ export const CC = {
   telFormato: () => env("CC_TEL_FORMATO", "+52"),
 };
 export function formatPhone(celular) {
+  if (staging()) return international(celular);
   const d = String(celular ?? "").replace(/\D/g, "").slice(-10);
   if (d.length !== 10) return "";
   const f = CC.telFormato();
@@ -41,6 +43,8 @@ const REDIRIGIDO = { motivo: "seguimiento", espera_min: 24 * 60 };
 /** → { motivo, espera_min } or null (no call) */
 export function callPlan(lead) {
   if (!lead || lead.consent?.accepted !== true) return null;
+  // Stage is isolated. Never requeue the retired direct-dial worker's leads.
+  if (staging() || lead.ft_followup) return null;
   if (lead.status === "redirigido") return CC.incluirRedirigidos() ? REDIRIGIDO : null;
   if (!lead.provider || lead.provider === "redirect") return null; // products without an API: nothing to help with
   const p = PLAN[lead.status];

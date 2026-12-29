@@ -392,7 +392,9 @@ def cta_attrs(o: dict, place: str) -> str:
 # One template for every product. The form is built from the card and from the integration manifest:
 #   no API            → one step (name, surname, phone, e-mail) → /go/<slug>/ with our lead id
 #   API integration   → step 1 + the fields of manifest "paso2" (and the explicit question) → the company's API
+STAGING = os.getenv("SITE_ID") == "d0792aa5-e7d7-41e4-b3ff-c9c304809985"
 PAGE_JS = """(function () {
+  var pilot = __PILOT__;
   var $ = function (id) { return document.getElementById(id); };
   function track(ev, extra) { var o = { event: ev }; for (var k in extra || {}) o[k] = extra[k]; (window.dataLayer = window.dataLayer || []).push(o); }
   var main = document.querySelector("main[data-producto]"); if (!main) return;
@@ -416,7 +418,7 @@ PAGE_JS = """(function () {
     if (arm !== "f" && arm !== "d") { arm = Math.random() < 0.5 ? "f" : "d"; try { localStorage.setItem("ft_ab_" + P, arm); } catch (e) {} }
     track("ab_arm", { offer: P, arm: arm });
   }
-  var direct = !form || pick("mode") === "redirect" || arm === "d";
+  var direct = !form || (!pilot && (pick("mode") === "redirect" || arm === "d"));
   // Google Ads click ids: this URL's, or the ones kept on this device (head script, ft_gclk); none if measurement is off
   var gk = { gclid: pick("gclid"), gbraid: pick("gbraid"), wbraid: pick("wbraid") };
   if (window.ftGclk) gk = window.ftGclk(gk);
@@ -526,7 +528,9 @@ PAGE_JS = """(function () {
     nombres: function (v) { return NAME.test(v.trim()) ? "" : "Escribe tu nombre."; },
     ap_paterno: function (v) { return NAME.test(v.trim()) ? "" : "Escribe tu apellido paterno."; },
     ap_materno: function (v) { return !v.trim() || NAME.test(v.trim()) ? "" : "Revisa tu apellido materno."; },
-    celular: function (v) { var d = phone10(v); return /^\\d{10}$/.test(d) && !/^(\\d)\\1{9}$/.test(d) ? "" : "Escribe tu celular a 10 dígitos."; },
+    celular: function (v) {
+      if (pilot) return /^[+][1-9][0-9]{7,14}$/.test(v.replace(/[\\s().-]/g, "")) ? "" : "Incluye + y el código de país (8 a 15 dígitos).";
+      var d = phone10(v); return /^\\d{10}$/.test(d) && !/^(\\d)\\1{9}$/.test(d) ? "" : "Escribe tu celular a 10 dígitos."; },
     email: function (v) { return EMAIL.test(v.trim()) ? "" : "Escribe un correo válido, por ejemplo nombre@gmail.com."; },
     curp: function (v) { return curpError(v.toUpperCase().replace(/\\s/g, "")); },
     cp: function (v) { var c = digits(v); return /^\\d{5}$/.test(c) && c.indexOf("00") !== 0 ? "" : "Escribe un código postal de 5 dígitos."; }
@@ -540,7 +544,12 @@ PAGE_JS = """(function () {
   });
   $("consent").addEventListener("change", function () { setErr("consent", ""); });
   document.querySelectorAll('input[name="ofertas"][type="radio"]').forEach(function (r) { r.addEventListener("change", function () { setErr("ofertas", ""); track("ofertas_choice", { offer: P, value: r.value }); }); });
-  $("celular").addEventListener("input", function (ev) {
+  if (pilot) {
+    var tel = $("celular");
+    tel.inputMode = "tel"; tel.autocomplete = "tel"; tel.maxLength = 40;
+    tel.placeholder = "+52 55 1234 5678";
+    tel.labels[0].textContent = "Celular con código de país (+)";
+  } else $("celular").addEventListener("input", function (ev) {
     var d = digits(ev.target.value).slice(0, 12);
     if (d.length > 10 && d.indexOf("52") === 0) d = d.slice(d.length - 10);
     d = d.slice(0, 10);
@@ -572,6 +581,7 @@ PAGE_JS = """(function () {
   }
   function toStep1() { f2.hidden = true; form.hidden = false; step(1); $("apply-title").textContent = TITLE0; $("apply-sub").textContent = SUB0; }
   function send1() {
+    if (pilot && $("b1").disabled) return;
     $("m1").textContent = "";
     var f = {};
     STEP1.forEach(function (k) { var x = FIELD_CHECKS[k]($(k).value); setErr(k, x); if (x) f[k] = x; });
@@ -586,6 +596,23 @@ PAGE_JS = """(function () {
     post("/api/lead", body).then(function (r) {
       busy(b, false);
       if (r._status === 200 && r.lead_id) {
+        if (pilot && r.staging) {
+          var notes = {
+            created: "FlameReach registró al participante.",
+            updated: "FlameReach actualizó al participante.",
+            disabled: "Sin envío a FlameReach.",
+            skipped: "Envío omitido por duplicado o exclusión.",
+            no_key: "Falta la clave de la API de FlameReach.",
+            auth_401: "FlameReach rechazó el acceso (401).",
+            auth_403: "FlameReach rechazó el acceso (403).",
+            rejected: "FlameReach rechazó la solicitud.",
+            storage_error: "No se pudo reservar el envío."
+          };
+          $("m1").textContent = "Solicitud de prueba guardada. " +
+            (notes[r.flow] || "Envío sin confirmar. Revisa FlameReach antes de volver a intentarlo.");
+          b.disabled = true;
+          return;
+        }
         leadId = r.lead_id; track("form_step1", { offer: P, angle: ang, ofertas: !!body.ofertas });
         if ((r.siguiente || (f2 ? "paso2" : "redirigir")) === "paso2" && f2) {
           form.hidden = true; f2.hidden = false; step(2);
@@ -594,8 +621,13 @@ PAGE_JS = """(function () {
           var first = f2.querySelector("input"); if (first) first.focus();
         } else leave(r.redirect || goUrl({ l: leadId, v: "f" }));
       } else if (r._status === 400 && r.fields) showErrors(r.fields);
+      else if (pilot) $("m1").textContent = "No se confirmó el registro de prueba (HTTP " + r._status + ").";
       else directLink($("m1"), r.message || "No pudimos guardar tus datos.");
-    }).catch(function () { busy(b, false); directLink($("m1"), "Hubo un problema de conexión."); });
+    }).catch(function () {
+      busy(b, false);
+      if (pilot) { b.disabled = true; $("m1").textContent = "Conexión interrumpida. Verifica el registro antes de repetir."; }
+      else directLink($("m1"), "Hubo un problema de conexión.");
+    });
   }
   function send2() {
     $("m2").textContent = "";
@@ -631,7 +663,7 @@ PAGE_JS = """(function () {
     $("b2").addEventListener("click", send2); onEnter(f2, send2);
     $("back1").addEventListener("click", function () { toStep1(); $("nombres").focus(); });
   }
-})();"""
+})();""".replace("__PILOT__", json.dumps(STAGING))
 
 TRUST_ICONS = ['<svg viewBox="0 0 24 24" fill="none" stroke="#0E6B4E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 12.5 12.5 20.5a2 2 0 0 1-2.8 0L3.5 14.3a2 2 0 0 1 0-2.8L11.5 3.5H19a1.5 1.5 0 0 1 1.5 1.5z"/><circle cx="15.5" cy="8.5" r="1.4"/></svg>', '<svg viewBox="0 0 24 24" fill="none" stroke="#0E6B4E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13.5V12a8 8 0 0 1 16 0v1.5"/><rect x="3" y="13" width="4.5" height="6.5" rx="1.6"/><rect x="16.5" y="13" width="4.5" height="6.5" rx="1.6"/></svg>', '<svg viewBox="0 0 24 24" fill="none" stroke="#0E6B4E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg>']
 
@@ -3096,7 +3128,8 @@ def main() -> int:
     hub_nav()
     measurement(str(load_settings().get("gtm_id") or ""))
     seo_files(entries, po)
-    indexnow()
+    if not STAGING:
+        indexnow()
     admin_access()
     version_css()
     status_page(entries)
