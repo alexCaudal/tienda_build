@@ -7,6 +7,8 @@ node --input-type=module <<'CHECK'
 const key = process.env.FT_API_KEY?.trim();
 const config = JSON.parse(process.env.FT_REACH_PILOT || "{}");
 if (process.env.SITE_ID === "d0792aa5-e7d7-41e4-b3ff-c9c304809985" && process.env.CONTEXT === "production" && key && /^[a-f0-9-]{36}$/.test(config.flow)) {
+  const formatOK = /^[!-~]{32}$/.test(key) && !/^["']|["']$/.test(key);
+  console.log("FT_FORMAT", formatOK ? "matches tenant key format" : "unexpected format", key === process.env.FT_API_KEY ? "clean" : "trimmed");
   async function check(path, authenticated, body) {
     const headers = { Accept: "application/json" };
     if (authenticated) headers["X-API-Key"] = key;
@@ -27,10 +29,7 @@ if (process.env.SITE_ID === "d0792aa5-e7d7-41e4-b3ff-c9c304809985" && process.en
       console.log("FT_CHECK", label, error.name);
     }
   }
-  await check("campaigns", false);
   await check("campaigns", true);
-  await check("sessions", true);
-  await check("campaigns_v2/" + config.flow + "/participants", true, JSON.stringify({items: []}));
 } else {
   console.log("FT_CHECK skipped");
 }
